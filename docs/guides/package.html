@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Package a mod · Factorio Development Environment</title><meta name="description" content="Build a Factorio mod ZIP from the selected module and inspect it locally before sharing a release.">
+<link rel="stylesheet" href="../assets/site.css"><link rel="icon" href="../assets/favicon.png"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="../" aria-label="Factorio Development Environment home"><span class="mark" aria-hidden="true"></span><strong>FDE</strong><span class="edition">Documentation</span></a>
+<nav class="topnav" aria-label="Main navigation"><a href="../#guides">Guides</a><a href="../guides/workspace.html#example">Example project</a><a href="https://github.com/hgschmie/intellij-factorio">GitHub</a></nav></div></header>
+<div class="wrap doc-layout"><aside class="sidebar"><nav aria-label="Guide navigation"><h2>Guides</h2><a href="install.html">Install and configure</a>
+<a href="workspace.html">Set up a multi-mod project</a>
+<a href="debug.html">Debug a running mod</a>
+<a href="profile.html">Profile Lua execution</a>
+<a href="package.html" aria-current="page">Package a mod</a></nav></aside>
+<main class="article" id="main"><a class="crumb" href="../#guides">Documentation</a><h1>Package a mod</h1><p class="deck">Build a Factorio mod ZIP from the selected module and inspect it locally before sharing a release.</p>
+
+<h2>Build the workshop ZIPs</h2>
+<ol><li>In the Project view, select <code>workshop-lib/info.json</code>. Choose <strong>Tools → Factorio → Build Mod ZIP</strong>.</li>
+<li>Open the <strong>Factorio</strong> tool window for the build output. With the example’s default package options, locate <code>workshop-lib_0.1.0.zip</code> in the mod folder.</li>
+<li>Repeat for <code>signal-workshop</code>. Its ZIP includes the command handler and locale file. The library remains a separately installable dependency.</li>
+<li>To test the packaged pair, place both ZIPs in a fresh test mod directory, select it in your Factorio run configuration, enable both mods and run <code>/fde-count</code> in a test map.</li></ol>
+<h2>Prepare a portal release</h2>
+<p><strong>Build Mod ZIP</strong> is a local packaging action. FDE also offers <strong>Increment Mod Version</strong> and <strong>Datestamp Changelog</strong>. Select a file belonging to the intended mod before using these actions in a multi-module project.</p>
+<p>For an existing portal mod, <strong>Upload Mod ZIP…</strong> uploads a chosen archive. <strong>Synchronize Mod Portal Details…</strong> updates the listing’s metadata and configured images. <strong>Publish Mod…</strong> runs the configured release workflow and can also create Git commits, tags, and pushes. Review the confirmation for the selected mod and operation.</p>
+
+<a class="doc-next" href="../#guides">Back to all guides</a></main></div>
+<footer><div class="wrap foot"><span>Factorio Development Environment</span><a href="https://github.com/hgschmie/intellij-factorio/issues">Report a plugin issue</a></div></footer>
+</body></html>

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Debug a running mod · Factorio Development Environment</title><meta name="description" content="Use a Factorio run configuration to launch the game and inspect the Lua state at a breakpoint. This walkthrough uses the workshop counter.">
+<link rel="stylesheet" href="../assets/site.css"><link rel="icon" href="../assets/favicon.png"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="../" aria-label="Factorio Development Environment home"><span class="mark" aria-hidden="true"></span><strong>FDE</strong><span class="edition">Documentation</span></a>
+<nav class="topnav" aria-label="Main navigation"><a href="../#guides">Guides</a><a href="../guides/workspace.html#example">Example project</a><a href="https://github.com/hgschmie/intellij-factorio">GitHub</a></nav></div></header>
+<div class="wrap doc-layout"><aside class="sidebar"><nav aria-label="Guide navigation"><h2>Guides</h2><a href="install.html">Install and configure</a>
+<a href="workspace.html">Set up a multi-mod project</a>
+<a href="debug.html" aria-current="page">Debug a running mod</a>
+<a href="profile.html">Profile Lua execution</a>
+<a href="package.html">Package a mod</a></nav></aside>
+<main class="article" id="main"><a class="crumb" href="../#guides">Documentation</a><h1>Debug a running mod</h1><p class="deck">Use a Factorio run configuration to launch the game and inspect the Lua state at a breakpoint. This walkthrough uses the workshop counter.</p>
+
+<h2>Prepare a test game</h2>
+<p>Use a spare save or start a new map. For the <a href="workspace.html#example">workshop example</a>, pass the extracted <code>workshop</code> directory as the game’s mod directory. It contains both mod folders. Enable <strong>Signal Workshop</strong> and <strong>Workshop Library</strong> in Factorio’s Mods screen, apply, and load the test map.</p>
+<h2>Create the launch configuration</h2>
+<ol><li>Choose <strong>Run → Edit Configurations… → Add New Configuration (+) → Factorio</strong>. Name it <strong>Workshop</strong>.</li>
+<li>Choose <strong>signal-workshop</strong> as the <strong>Mod module</strong> and select your Factorio executable. Set <strong>Mod directory</strong> to the parent <code>workshop</code> folder. This field is passed to the game as <code>--mod-directory</code>.</li>
+<li>Choose a <strong>Save ZIP</strong> to load at launch, or leave it empty and load a map in-game. If you maintain a separate Factorio test profile, point <strong>Config file</strong> at its <code>config.ini</code>. A separate <code>write-data</code> directory keeps test saves and settings together.</li>
+<li>Apply, then start <strong>Debug ‘Workshop’</strong>. FDE launches Factorio’s native debug adapter. The <strong>Console</strong> tab shows game output.</li></ol>
+<figure><a href="../assets/launch-fields.webp" aria-label="Open full-size image: Factorio run configuration with the signal-workshop module, game executable, save ZIP and workshop mod directory"><img loading="lazy" width="1520" height="270" src="../assets/launch-fields.webp" alt="Factorio run configuration with the signal-workshop module, game executable, save ZIP and workshop mod directory"></a><figcaption>Example launch fields. Select the corresponding paths on your own machine.</figcaption></figure>
+<h2>Pause in the counter</h2>
+<ol><li>Open <code>signal-workshop/control.lua</code>. Click the gutter beside <code>local total = counter.next(previous)</code> to set a line breakpoint.</li>
+<li>In the running game, open the console and enter <code>/fde-count</code>. IntelliJ pauses before the call. In <strong>Threads &amp; Variables</strong>, <code>previous</code> is <code>0</code> on a fresh save.</li>
+<li>Choose <strong>Step Into</strong> to follow the call into the library. <strong>Step Out</strong> returns to the command handler. <strong>Resume Program</strong> lets Factorio print <code>Workshop count: 1</code>. Call the command again to see the stored count advance.</li></ol>
+<h2>Evaluate Lua in the paused frame</h2>
+<p>In the Debug window, select the command handler frame and open <strong>Lua REPL</strong>. Enter <code>previous + 1</code> and press Enter. At the first breakpoint the result is <code>1</code>. Expand table results to inspect their fields. Resuming or stepping clears the old results because their runtime references belong to the paused frame.</p>
+<figure><a href="../assets/lua-repl.webp" aria-label="Open full-size image: A live IntelliJ Lua REPL showing an expandable table result from a paused Factorio mod"><img loading="lazy" width="2630" height="630" src="../assets/lua-repl.webp" alt="A live IntelliJ Lua REPL showing an expandable table result from a paused Factorio mod"></a><figcaption>A paused sample mod with a table result in the Lua REPL. Use Console to read game output.</figcaption></figure>
+<details><summary>My breakpoint stays inactive</summary><p>Check that you launched with <strong>Debug</strong>, both mods are enabled, and the selected mod directory contains the sources open in IntelliJ. A second installed or packaged copy can cause the game to execute different files. For this example the command runs only when a player enters <code>/fde-count</code>.</p></details>
+
+<a class="doc-next" href="profile.html"><small>Next guide</small>Profile Lua execution</a></main></div>
+<footer><div class="wrap foot"><span>Factorio Development Environment</span><a href="https://github.com/hgschmie/intellij-factorio/issues">Report a plugin issue</a></div></footer>
+</body></html>

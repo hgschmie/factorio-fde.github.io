@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factorio mod development in IntelliJ IDEA · Factorio Development Environment</title><meta name="description" content="Installation, multi-module workspaces, debugging, profiling, and packaging for Factorio mod authors.">
+<link rel="stylesheet" href="./assets/site.css"><link rel="icon" href="./assets/favicon.png"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="./" aria-label="Factorio Development Environment home"><span class="mark" aria-hidden="true"></span><strong>FDE</strong><span class="edition">Documentation</span></a>
+<nav class="topnav" aria-label="Main navigation"><a href="./#guides">Guides</a><a href="./guides/workspace.html#example">Example project</a><a href="https://github.com/hgschmie/intellij-factorio">GitHub</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap hero-inner"><div>
+<p class="product">Factorio Development Environment</p>
+<h1>Develop Factorio mods in <em>IntelliJ IDEA.</em></h1>
+<p class="intro">Edit Lua against the game’s API, work on several mods in one project, and pause Factorio at a breakpoint in your editor.</p>
+<div class="hero-actions"><a class="button" href="guides/install.html">Install the plugins</a><a class="on-dark" href="guides/workspace.html#example">Try the example</a></div>
+</div><figure class="terminal"><header>control.lua</header><img src="assets/breakpoint.webp" width="1724" height="820" alt="IntelliJ’s Lua editor paused on a call to helper.add inside a Factorio on_tick handler"><figcaption>Factorio’s native debugger, paused inside a Lua event handler.</figcaption></figure></div></section>
+<section class="wrap guide-overview" id="guides"><div class="section-top"><h2>Start building</h2></div>
+<div class="guide-grid"><a class="guide-card" href="guides/install.html"><span aria-hidden="true" class="symbol">↓</span><h3>Install and configure</h3><p>Choose your IntelliJ version, install the three plugins, and connect the game’s API.</p></a>
+<a class="guide-card" href="guides/workspace.html"><span aria-hidden="true" class="symbol">⌘</span><h3>Set up your workspace</h3><p>Give each mod its own module and follow a Lua import into a sibling mod.</p></a>
+<a class="guide-card" href="guides/debug.html"><span aria-hidden="true" class="symbol">●</span><h3>Debug a running mod</h3><p>Launch a test save, stop in a command handler, and inspect its live Lua values.</p></a></div>
+<p class="more">Also in the guide &nbsp; <a href="guides/profile.html">Profile Lua execution</a> &nbsp;·&nbsp; <a href="guides/package.html">Build a mod ZIP</a></p></section>
+<section class="wrap example-strip"><div><h2>A two-mod workshop</h2><p>One mod registers the in-game command <code>/fde-count</code>. The other supplies the counter it calls. Use the pair to try module imports, completion, and the debugger on just a few lines of Lua.</p><a href="guides/workspace.html#example">Open the workshop guide</a></div>
+<div class="tree-box"><p class="filename">workshop/</p><pre>├── signal-workshop/
+│   ├── info.json
+│   ├── control.lua
+│   └── locale/en/workshop.cfg
+└── workshop-lib/
+    ├── info.json
+    └── lib/counter.lua</pre></div></section></main>
+<footer><div class="wrap foot"><span>Factorio Development Environment</span><a href="https://github.com/hgschmie/intellij-factorio/issues">Report a plugin issue</a></div></footer>
+</body></html>

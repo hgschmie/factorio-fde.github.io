@@ -1,0 +1,8 @@
+{
+  "name": "signal-workshop",
+  "version": "0.1.0",
+  "title": "Signal Workshop",
+  "author": "FDE documentation",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1.0", "workshop-lib >= 0.1.0"]
+}
