@@ -4,14 +4,17 @@
 <link rel="stylesheet" href="../assets/site.css"><link rel="icon" href="../assets/favicon.png"></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar"><a class="brand" href="../" aria-label="Factorio Development Environment home"><span class="mark" aria-hidden="true"></span><strong>FDE</strong><span class="edition">Documentation</span></a>
-<nav class="topnav" aria-label="Main navigation"><a href="../#guides">Guides</a><a href="../guides/workspace.html#example">Example project</a><a href="https://github.com/hgschmie/intellij-factorio">GitHub</a></nav></div></header>
+<nav class="topnav" aria-label="Main navigation"><a href="../#guides">Guides</a><a href="../guides/downloads.html">Downloads</a><a href="../patches.html">Patch dashboard</a></nav></div></header>
 <div class="wrap doc-layout"><aside class="sidebar"><nav aria-label="Guide navigation"><h2>Guides</h2><a href="install.html">Install and configure</a>
 <a href="workspace.html">Set up a multi-mod project</a>
 <a href="debug.html">Debug a running mod</a>
 <a href="profile.html">Profile Lua execution</a>
-<a href="package.html" aria-current="page">Package a mod</a></nav></aside>
+<a href="package.html" aria-current="page">Package a mod</a>
+<a href="analysis.html">Lua analyzer improvements</a>
+<a href="downloads.html">Downloads</a></nav></aside>
 <main class="article" id="main"><a class="crumb" href="../#guides">Documentation</a><h1>Package a mod</h1><p class="deck">Build a Factorio mod ZIP from the selected module and inspect it locally before sharing a release.</p>
 
+<p>FDE runs the packaging commands from its bundled, patched <a href="https://github.com/hgschmie/vscode-factoriomod-debug/commit/73d44dcd4d0d128a51947393c71c55c632806722">Factorio Modding Tool Kit (FMTK)</a>.</p>
 <h2>Build the workshop ZIPs</h2>
 <ol><li>In the Project view, select <code>workshop-lib/info.json</code>. Choose <strong>Tools → Factorio → Build Mod ZIP</strong>.</li>
 <li>Open the <strong>Factorio</strong> tool window for the build output. With the example’s default package options, locate <code>workshop-lib_0.1.0.zip</code> in the mod folder.</li>

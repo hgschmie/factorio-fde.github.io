@@ -4,14 +4,16 @@
 <link rel="stylesheet" href="./assets/site.css"><link rel="icon" href="./assets/favicon.png"></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar"><a class="brand" href="./" aria-label="Factorio Development Environment home"><span class="mark" aria-hidden="true"></span><strong>FDE</strong><span class="edition">Documentation</span></a>
-<nav class="topnav" aria-label="Main navigation"><a href="./#guides">Guides</a><a href="./guides/workspace.html#example">Example project</a><a href="https://github.com/hgschmie/intellij-factorio">GitHub</a></nav></div></header>
+<nav class="topnav" aria-label="Main navigation"><a href="./#guides">Guides</a><a href="./guides/downloads.html">Downloads</a><a href="./patches.html">Patch dashboard</a></nav></div></header>
 <main id="main">
 <section class="hero"><div class="wrap hero-inner"><div>
 <p class="product">Factorio Development Environment</p>
 <h1>Develop Factorio mods in <em>IntelliJ IDEA.</em></h1>
 <p class="intro">Edit Lua against the game’s API, work on several mods in one project, and pause Factorio at a breakpoint in your editor.</p>
-<div class="hero-actions"><a class="button" href="guides/install.html">Install FDE 1.0.0</a><a class="on-dark" href="https://github.com/hgschmie/intellij-factorio/releases/tag/v1.0.0">Release notes</a></div>
-</div><figure class="terminal"><header>control.lua</header><img src="assets/breakpoint.webp" width="1724" height="820" alt="IntelliJ’s Lua editor paused on a call to helper.add inside a Factorio on_tick handler"><figcaption>Factorio’s native debugger, paused inside a Lua event handler.</figcaption></figure></div></section>
+<div class="hero-actions"><a class="button" href="guides/downloads.html">Download FDE 1.0.0</a><a class="on-dark" href="guides/install.html">Installation guide</a></div>
+<p class="hero-platform">Tested only on macOS with Apple silicon.</p>
+</div><figure class="terminal"><a href="assets/workshop-debugger.webp"><img src="assets/workshop-debugger.webp" width="1720" height="1200" alt="IntelliJ IDEA on macOS paused at the workshop command registration with the Lua stack frame and locals visible"></a><figcaption>The workshop running in Factorio’s native debugger on macOS. Open the full-size screenshot.</figcaption></figure></div></section>
+<!-- Insert the maintainer’s motivation document here when supplied. -->
 <section class="wrap guide-overview" id="guides"><div class="section-top"><h2>Start building</h2></div>
 <div class="guide-grid"><a class="guide-card" href="guides/install.html"><span aria-hidden="true" class="symbol">↓</span><h3>Install and configure</h3><p>Choose your IntelliJ version, install the three plugins, and connect the game’s API.</p></a>
 <a class="guide-card" href="guides/workspace.html"><span aria-hidden="true" class="symbol">⌘</span><h3>Set up your workspace</h3><p>Give each mod its own module and follow a Lua import into a sibling mod.</p></a>
@@ -24,6 +26,17 @@
 │   └── locale/en/workshop.cfg
 └── workshop-lib/
     ├── info.json
-    └── lib/counter.lua</pre></div></section></main>
+    └── lib/counter.lua</pre></div></section>
+<section class="wrap feature-section" id="features"><div class="section-top"><h2>What FDE adds to IntelliJ IDEA</h2></div>
+<dl class="feature-grid">
+<div><dt>Mod projects and dependencies</dt><dd>Create a Factorio mod or import existing sources. Give each mod a module, its own Lua settings and its own dependencies. <a href="guides/workspace.html">Workspace guide</a>.</dd></div>
+<div><dt>Game API in the editor</dt><dd>Generate runtime and prototype definitions from the installed game. Complete names, read API documentation on hover and follow declarations into a sibling mod or library. <a href="guides/analysis.html">Analyzer improvements</a>.</dd></div>
+<div><dt>Project diagnostics</dt><dd>Inspect Lua, locale and changelog problems by module or severity. Jump from the Factorio Problems tab directly to the offending line. <a href="guides/workspace.html#diagnostics">Check diagnostics</a>.</dd></div>
+<div><dt>Live Lua debugging</dt><dd>Launch a test save, pause at source breakpoints, step across mod boundaries and evaluate expressions in the selected Lua frame. <a href="guides/debug.html">Debugger guide</a>.</dd></div>
+<div><dt>Lua profiling</dt><dd>Capture an interval in the running game. Find expensive calls in a flame graph, call tree or method list, filter by mod and navigate to Lua source. <a href="guides/profile.html">Profiler guide</a>.</dd></div>
+<div><dt>Packaging and release</dt><dd>Build a mod ZIP, synchronize portal metadata, upload an archive or run the publishing workflow for the selected mod. <a href="guides/package.html">Packaging guide</a>.</dd></div>
+</dl></section>
+<section class="wrap underhood"><h2>Under the hood</h2><p>FDE bundles parts of a forked and patched <strong>Factorio Modding Tool Kit (FMTK)</strong>. It generates the Factorio API definitions, provides locale and changelog language services, and packages mods. EmmyLua2 supplies Lua editing and the companion analyzer. LSP4IJ connects the tools to IntelliJ. <a href="https://github.com/justarandomgeek/vscode-factoriomod-debug">Original FMTK</a> · <a href="https://github.com/hgschmie/vscode-factoriomod-debug/commit/73d44dcd4d0d128a51947393c71c55c632806722">Bundled FMTK source</a>.</p><p>Explore the <a href="guides/analysis.html">changes beyond the official Lua analyzer</a> or use the <a href="patches.html">patch dashboard</a> to check a particular fix and its upstream status.</p></section>
+</main>
 <footer><div class="wrap foot"><span>Factorio Development Environment</span><a href="https://github.com/hgschmie/intellij-factorio/issues">Report a plugin issue</a></div></footer>
 </body></html>

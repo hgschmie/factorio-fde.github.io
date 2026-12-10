@@ -4,12 +4,14 @@
 <link rel="stylesheet" href="../assets/site.css"><link rel="icon" href="../assets/favicon.png"></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar"><a class="brand" href="../" aria-label="Factorio Development Environment home"><span class="mark" aria-hidden="true"></span><strong>FDE</strong><span class="edition">Documentation</span></a>
-<nav class="topnav" aria-label="Main navigation"><a href="../#guides">Guides</a><a href="../guides/workspace.html#example">Example project</a><a href="https://github.com/hgschmie/intellij-factorio">GitHub</a></nav></div></header>
+<nav class="topnav" aria-label="Main navigation"><a href="../#guides">Guides</a><a href="../guides/downloads.html">Downloads</a><a href="../patches.html">Patch dashboard</a></nav></div></header>
 <div class="wrap doc-layout"><aside class="sidebar"><nav aria-label="Guide navigation"><h2>Guides</h2><a href="install.html">Install and configure</a>
 <a href="workspace.html" aria-current="page">Set up a multi-mod project</a>
 <a href="debug.html">Debug a running mod</a>
 <a href="profile.html">Profile Lua execution</a>
-<a href="package.html">Package a mod</a></nav></aside>
+<a href="package.html">Package a mod</a>
+<a href="analysis.html">Lua analyzer improvements</a>
+<a href="downloads.html">Downloads</a></nav></aside>
 <main class="article" id="main"><a class="crumb" href="../#guides">Documentation</a><h1>Set up a multi-mod project</h1><p class="deck">Keep one IntelliJ project for your workspace and one module for each mod. Each module gets its own Lua analysis scope and can declare the other mods it uses.</p>
 
 <h2 id="example">Try the workshop</h2>
@@ -28,7 +30,7 @@
 <li>Choose <strong>File → New → Module from Existing Sources…</strong>. Select <code>workshop/signal-workshop</code> and choose the <strong>Factorio Mod</strong> import model. Complete the wizard.</li>
 <li>Repeat for <code>workshop/workshop-lib</code>. Each module should have one content root with its own <code>info.json</code> directly inside.</li>
 <li>Open <strong>Tools → Factorio → Configure Factorio Project…</strong>. Both names should appear under <strong>Mod Modules</strong>.</li></ol>
-<figure><a href="../assets/mod-modules.webp" aria-label="Open full-size image: FDE lists signal-workshop and workshop-lib in separate rows above Edit Module Overrides"><img loading="lazy" width="1520" height="378" src="../assets/mod-modules.webp" alt="FDE lists signal-workshop and workshop-lib in separate rows above Edit Module Overrides"></a><figcaption>The workshop imported into FDE. The displayed paths are shortened to show the two content roots.</figcaption></figure>
+<figure><a href="../assets/mod-modules.webp"><img loading="lazy" width="1510" height="500" src="../assets/mod-modules.webp" alt="The Mod Modules table lists signal-workshop and workshop-lib with separate content roots"></a><figcaption>Both source mods appear under <strong>Mod Modules</strong>. Select the consuming mod to edit its dependency overrides.</figcaption></figure>
 <h2>Connect the dependency</h2>
 <p>The game reads <code>signal-workshop/info.json</code> to decide which mods to load. Its <code>dependencies</code> list includes <code>workshop-lib &gt;= 0.1.0</code>. The IDE also needs the location of that library’s files.</p>
 <ol><li>Under <strong>Mod Modules</strong>, select <strong>signal-workshop</strong> and choose <strong>Edit Module Overrides…</strong>.</li>
@@ -36,10 +38,11 @@
 <li>Open <code>signal-workshop/control.lua</code> and use <strong>Go to Declaration</strong> on <code>counter.next</code>. It should open <code>workshop-lib/lib/counter.lua</code>. Hover over <code>next</code> to see its integer parameter and return type.</li></ol>
 <pre><code>local counter = require("__workshop-lib__.lib.counter")</code></pre>
 <p>Use project-level dependencies only for libraries every module needs. A dependency entry points to a mod directory or a mod ZIP. Selecting the parent <code>workshop</code> folder would mix unrelated sources.</p>
-<h2>Check diagnostics</h2>
+<figure><a href="../assets/workshop-editor.webp"><img loading="lazy" width="1950" height="574" src="../assets/workshop-editor.webp" alt="The workshop project open in native IntelliJ with both mod folders, the cross-mod require and the command handler in control.lua"></a><figcaption>The workshop’s command handler imports the counter from the sibling mod.</figcaption></figure>
+<h2 id="diagnostics">Check diagnostics</h2>
 <p>Open <strong>View → Tool Windows → Problems</strong> and select <strong>Factorio</strong>. Expand a module and double-click a diagnostic to jump to its source. Mod-specific analyzer settings, such as <code>.emmyrc.json</code>, belong alongside that mod’s <code>info.json</code>.</p>
 <details><summary>Start a new mod instead</summary><p>Choose <strong>Factorio Mod</strong> in New Project or New Module. Enter its internal name, title, author, and target Factorio version. The wizard creates <code>info.json</code>, the Lua entry points, a changelog, and directories for scripts, prototypes, and graphics.</p>
-<figure><a href="../assets/new-mod.webp" aria-label="Open full-size image: Factorio Mod wizard with mod name, title, author and Factorio version fields"><img loading="lazy" width="620" height="330" src="../assets/new-mod.webp" alt="Factorio Mod wizard with mod name, title, author and Factorio version fields"></a><figcaption>The Factorio Mod wizard creates one mod per module.</figcaption></figure></details>
+<figure><a href="../assets/new-mod.webp"><img loading="lazy" width="1400" height="1166" src="../assets/new-mod.webp" alt="IntelliJ New Project window with Factorio Mod selected and fields for mod name, title, author and Factorio version"></a><figcaption>The Factorio Mod generator creates one mod per module.</figcaption></figure></details>
 
 <a class="doc-next" href="debug.html"><small>Next guide</small>Debug a running mod</a></main></div>
 <footer><div class="wrap foot"><span>Factorio Development Environment</span><a href="https://github.com/hgschmie/intellij-factorio/issues">Report a plugin issue</a></div></footer>

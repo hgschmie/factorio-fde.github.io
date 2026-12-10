@@ -4,12 +4,14 @@
 <link rel="stylesheet" href="../assets/site.css"><link rel="icon" href="../assets/favicon.png"></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar"><a class="brand" href="../" aria-label="Factorio Development Environment home"><span class="mark" aria-hidden="true"></span><strong>FDE</strong><span class="edition">Documentation</span></a>
-<nav class="topnav" aria-label="Main navigation"><a href="../#guides">Guides</a><a href="../guides/workspace.html#example">Example project</a><a href="https://github.com/hgschmie/intellij-factorio">GitHub</a></nav></div></header>
+<nav class="topnav" aria-label="Main navigation"><a href="../#guides">Guides</a><a href="../guides/downloads.html">Downloads</a><a href="../patches.html">Patch dashboard</a></nav></div></header>
 <div class="wrap doc-layout"><aside class="sidebar"><nav aria-label="Guide navigation"><h2>Guides</h2><a href="install.html" aria-current="page">Install and configure</a>
 <a href="workspace.html">Set up a multi-mod project</a>
 <a href="debug.html">Debug a running mod</a>
 <a href="profile.html">Profile Lua execution</a>
-<a href="package.html">Package a mod</a></nav></aside>
+<a href="package.html">Package a mod</a>
+<a href="analysis.html">Lua analyzer improvements</a>
+<a href="downloads.html">Downloads</a></nav></aside>
 <main class="article" id="main"><a class="crumb" href="../#guides">Documentation</a><h1>Install and configure</h1><p class="deck">Set up IntelliJ IDEA, the Lua language service, and the Factorio toolchain before opening your first mod.</p>
 
 <h2>What you need</h2>
@@ -17,23 +19,23 @@
 <li><strong>A local Factorio installation.</strong> The workshop uses Factorio 2.1, including its native Lua debugger. Keep the game executable and the API documentation from the same installation.</li>
 <li><strong>Node.js 22.7 or newer.</strong> FDE runs the bundled Factorio Modding Tool Kit (FMTK) with your Node executable. <a href="https://nodejs.org/en/download">Get Node.js</a>.</li></ul>
 <h2>Get the three plugins</h2>
-<p class="note"><strong>FDE 1.0.0 for macOS on Apple silicon.</strong> The customized analyzer was built for arm64. The plugin set was tested with IntelliJ IDEA 2026.2 and 2026.3.1. <a href="https://github.com/hgschmie/intellij-factorio/releases/tag/v1.0.0">Read the 1.0.0 release notes</a>.</p>
-<table><thead><tr><th scope="col">Plugin</th><th scope="col">Download</th></tr></thead><tbody>
-<tr><td>LSP4IJ</td><td><a href="https://github.com/redhat-developer/lsp4ij/releases/download/0.30.3/lsp4ij-0.30.3.zip">LSP4IJ 0.30.3 ZIP</a>. Connects the IDE to the language servers and the debug adapter.</td></tr>
-<tr><td>EmmyLua2</td><td><a href="https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.0/IntelliJ-EmmyLua2-0.30.0-223.zip">EmmyLua2 0.30.0-223 ZIP</a>. Provides Lua editing and includes the customized analyzer.</td></tr>
-<tr><td>Factorio Development Environment</td><td><a href="https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.0/intellij-factorio-1.0.0.zip">FDE 1.0.0 ZIP</a>. Adds Factorio modules, API definitions, locale and changelog support, debugging, profiling, and packaging.</td></tr></tbody></table>
-<p>If you use a separate language-server client, you can also <a href="https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.0/emmylua_ls-macos-arm64.tar.gz">download the standalone analyzer for macOS arm64</a>. IntelliJ uses the copy inside the EmmyLua2 ZIP.</p>
+<p class="note"><strong>Tested only on macOS with Apple silicon.</strong> The customized analyzer is built for arm64. The FDE plugin set has been exercised on IntelliJ IDEA 2026.2 and 2026.3.1. Windows, Linux and Intel Macs are unverified.</p>
+<table><thead><tr><th scope="col">Plugin</th><th scope="col">Where to get it</th></tr></thead><tbody>
+<tr><td>LSP4IJ</td><td>Install the official Red Hat plugin from <a href="https://plugins.jetbrains.com/plugin/23257-lsp4ij">JetBrains Marketplace</a>. FDE was tested with 0.30.3.</td></tr>
+<tr><td>EmmyLua2</td><td>Get the <a href="https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.0/IntelliJ-EmmyLua2-0.30.0-223.zip">EmmyLua2 0.30.0-223 companion ZIP</a> for FDE. It includes the customized Lua analyzer.</td></tr>
+<tr><td>Factorio Development Environment</td><td>Get the <a href="https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.0/intellij-factorio-1.0.0.zip">FDE 1.0.0 plugin ZIP</a> from the same release as the companion.</td></tr></tbody></table>
+<p>For the standalone language server, release notes or file checksums, see <a href="downloads.html">all downloads</a>.</p>
 <h2>Install from disk</h2>
 <ol><li>Keep the plugin ZIPs intact. Open <strong>Settings → Plugins</strong> in IntelliJ.</li>
-<li>Open the settings menu on the Plugins page and choose <strong>Install Plugin from Disk…</strong>. Select the LSP4IJ ZIP, then repeat for EmmyLua2 and FDE. If the specified LSP4IJ release is already enabled, start with EmmyLua2.</li>
+<li>Open the settings menu on the Plugins page and choose <strong>Install Plugin from Disk…</strong>. Select the EmmyLua2 ZIP, then repeat for FDE.</li>
 <li>Apply the changes and restart the IDE when prompted. Under <strong>Settings → Plugins → Installed</strong>, check that all three plugins are enabled and that the versions match.</li></ol>
-<figure><a href="https://www.jetbrains.com/help/idea/managing-plugins.html#install_plugin_from_disk"><img loading="lazy" src="https://resources.jetbrains.com/help/img/idea/2026.3/py_install_plugin_from_disk.png" alt="IntelliJ Plugins settings with Install Plugin from Disk in the open settings menu"></a><figcaption>Choose <strong>Install Plugin from Disk…</strong> in the Plugins settings menu. <a href="https://www.jetbrains.com/help/idea/managing-plugins.html">Screenshot courtesy of the JetBrains installation guide.</a></figcaption></figure>
+<figure><a href="../assets/install-menu.webp"><img loading="lazy" width="1560" height="471" src="../assets/install-menu.webp" alt="Plugins settings in IntelliJ on macOS with the gear menu open and Install Plugin from Disk visible"></a><figcaption>The gear next to the Plugins search field opens <strong>Install Plugin from Disk…</strong>. Use it for each downloaded ZIP.</figcaption></figure>
 <h2>Connect Factorio and Node</h2>
 <ol><li>Open or create an IntelliJ project. Choose <strong>Tools → Factorio → Configure Factorio Project…</strong>.</li>
 <li>Set <strong>Node</strong> to your Node executable and <strong>Factorio</strong> to the game executable. On macOS the latter is usually <code>/Applications/factorio.app/Contents/MacOS/factorio</code>.</li>
 <li>Leave <strong>Toolkit CLI</strong> empty to use the bundled tool. FDE detects the <strong>API docs</strong> folder from the game installation. If detection fails, select the directory containing both <code>runtime-api.json</code> and <code>prototype-api.json</code>.</li>
 <li>Keep <strong>Services</strong> on <strong>Automatic</strong>, apply, then run <strong>Tools → Factorio → Check Factorio Toolchain</strong>. The Factorio tool window shows the results. After correcting the API paths, choose <strong>Regenerate Factorio API Definitions</strong>.</li></ol>
-<figure><a href="../assets/toolchain.webp" aria-label="Open full-size image: The FDE Toolchain section showing the Node and Factorio executables and automatic API docs and Toolkit CLI fields"><img loading="lazy" width="1520" height="235" src="../assets/toolchain.webp" alt="The FDE Toolchain section showing the Node and Factorio executables and automatic API docs and Toolkit CLI fields"></a><figcaption>The toolchain belongs to the project. All its mod modules use these paths.</figcaption></figure>
+<figure><a href="../assets/toolchain.webp"><img loading="lazy" width="1600" height="671" src="../assets/toolchain.webp" alt="Factorio settings in IntelliJ with the Node and Factorio executables and automatically detected API docs"></a><figcaption>Configure these paths once for the project. All its Factorio modules share the toolchain.</figcaption></figure>
 <details><summary>FDE is missing after restarting</summary><p>Check your IDEA build under <strong>Help → About</strong> and the two dependencies under <strong>Settings → Plugins → Installed</strong>. An incompatible build or a disabled dependency prevents FDE from loading.</p></details>
 
 <a class="doc-next" href="workspace.html"><small>Next guide</small>Set up a multi-mod project</a></main></div>

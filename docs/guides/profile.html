@@ -4,12 +4,14 @@
 <link rel="stylesheet" href="../assets/site.css"><link rel="icon" href="../assets/favicon.png"></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar"><a class="brand" href="../" aria-label="Factorio Development Environment home"><span class="mark" aria-hidden="true"></span><strong>FDE</strong><span class="edition">Documentation</span></a>
-<nav class="topnav" aria-label="Main navigation"><a href="../#guides">Guides</a><a href="../guides/workspace.html#example">Example project</a><a href="https://github.com/hgschmie/intellij-factorio">GitHub</a></nav></div></header>
+<nav class="topnav" aria-label="Main navigation"><a href="../#guides">Guides</a><a href="../guides/downloads.html">Downloads</a><a href="../patches.html">Patch dashboard</a></nav></div></header>
 <div class="wrap doc-layout"><aside class="sidebar"><nav aria-label="Guide navigation"><h2>Guides</h2><a href="install.html">Install and configure</a>
 <a href="workspace.html">Set up a multi-mod project</a>
 <a href="debug.html">Debug a running mod</a>
 <a href="profile.html" aria-current="page">Profile Lua execution</a>
-<a href="package.html">Package a mod</a></nav></aside>
+<a href="package.html">Package a mod</a>
+<a href="analysis.html">Lua analyzer improvements</a>
+<a href="downloads.html">Downloads</a></nav></aside>
 <main class="article" id="main"><a class="crumb" href="../#guides">Documentation</a><h1>Profile Lua execution</h1><p class="deck">Record a repeatable piece of gameplay, then use the flame graph and call tree to find where your mod spent its time.</p>
 
 <h2>Capture an interval</h2>
@@ -19,7 +21,7 @@
 <p class="note">To capture startup too, choose <strong>Profile with Factorio Lua</strong> from the Profile menu. Recording starts at launch. Use <strong>Stop Lua Profiling</strong> before quitting Factorio or stopping the IDE session so the game can finish writing the snapshot.</p>
 <h2>Read the recording</h2>
 <p><strong>Flame Graph</strong> shows which call paths consumed the most recorded time. Select a wide frame, then switch to <strong>Call Tree</strong> for its callers and callees or <strong>Method List</strong> to compare functions. Use <strong>Modules: All</strong> to focus the views on one mod. Choose a Lua source location to navigate back to the code.</p>
-<figure><a href="../assets/flame-graph.webp" aria-label="Open full-size image: IntelliJ Profiler showing a Factorio Lua flame graph with module filter and Call Tree and Method List tabs"><img loading="lazy" width="1100" height="700" src="../assets/flame-graph.webp" alt="IntelliJ Profiler showing a Factorio Lua flame graph with module filter and Call Tree and Method List tabs"></a><figcaption>The width of each frame shows its share of recorded time. The module filter applies across the views.</figcaption></figure>
+<figure><a href="../assets/flame-graph.webp"><img loading="lazy" width="2020" height="479" src="../assets/flame-graph.webp" alt="IntelliJ Profiler displaying a native Factorio Lua recording in Flame Graph, alongside the Call Tree and Method List tabs"></a><figcaption>A native Lua recording open in IntelliJ. Select a frame to inspect a call, or use <strong>Modules</strong> to narrow the view.</figcaption></figure>
 <p>Choose <strong>Tools → Factorio → Open Factorio Profile…</strong> to revisit a saved <code>.cpuprofile</code>. The unified free IDE exposes the common Profiler UI used by FDE. On an IDE distribution without that component, FDE can still save and reveal the snapshot file.</p>
 
 <a class="doc-next" href="package.html"><small>Next guide</small>Package a mod</a></main></div>
