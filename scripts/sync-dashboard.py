@@ -31,7 +31,7 @@ def public_row(row):
         "local_unsubmitted": "Maintained in the fork. No open upstream proposal is recorded.",
         "open_pr": "Proposed upstream. See the pull request for its current discussion.",
         "merged": "Merged upstream.",
-        "rejected": "Closed upstream without merging. The toolkit fork retains the change.",
+        "rejected": "Closed upstream without merging. The FMTK fork retains the change.",
         "superseded": "Superseded by a later change.",
         "absorbed": "The behavior is supplied by another change.",
         "internal": "Used by the development build.",
@@ -49,7 +49,7 @@ def public_row(row):
     public["internal_reviews"] = [fields(review, "number url state draft readiness branch branch_url merged_at")
                                   for review in row.get("internal_reviews", [])]
     if row.get("local_retention"):
-        public["local_retention"] = {"reason": "Retained indefinitely in the local toolkit fork."}
+        public["local_retention"] = {"reason": "Retained indefinitely in the local FMTK fork."}
     if row.get("pr"):
         public["pr"] = fields(row["pr"], "number url state ready_at verified_at")
         public["pr"]["source"] = "GitHub"
