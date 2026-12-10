@@ -8,7 +8,7 @@ Run `python3 -m http.server 8000 --directory docs` from this checkout and open <
 
 ## Update the guides
 
-The guides live in `docs/guides/`. Keep installation requirements, archive availability, and tested versions in `install.html` together. When the first release is published, replace its preview notice with the actual release and companion download links and verified platform coverage. This repository distributes the example source, not the plugins.
+The guides live in `docs/guides/`. For each release, update the installation requirements, tested platforms and direct GitHub Release download links in `install.html`. Update the release links on the home page at the same time. The example project is hosted here alongside the guides.
 
 The example mod folders live under `docs/examples/workshop/`. After editing the example, run `python3 scripts/package-example.py` to refresh its download. The archive expands to a single `workshop/` folder containing both mods.
 

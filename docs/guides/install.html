@@ -17,11 +17,12 @@
 <li><strong>A local Factorio installation.</strong> The workshop uses Factorio 2.1, including its native Lua debugger. Keep the game executable and the API documentation from the same installation.</li>
 <li><strong>Node.js 22.7 or newer.</strong> FDE runs the bundled Factorio Modding Tool Kit (FMTK) with your Node executable. <a href="https://nodejs.org/en/download">Get Node.js</a>.</li></ul>
 <h2>Get the three plugins</h2>
-<p class="note"><strong>First public release in preparation.</strong> FDE and its companion EmmyLua2 archive have not yet been published as a release set. If you already have the preview ZIPs, use the versions below. Public release files will be listed on <a href="https://github.com/hgschmie/intellij-factorio/releases">FDE Releases</a>.</p>
-<table><thead><tr><th scope="col">Plugin</th><th scope="col">Version used in this guide</th></tr></thead><tbody>
-<tr><td>LSP4IJ</td><td>Official <a href="https://github.com/redhat-developer/lsp4ij/releases/tag/0.30.3">0.30.3 release</a>. Connects the IDE to the language servers and the debug adapter.</td></tr>
-<tr><td>EmmyLua2</td><td>Companion build <strong>0.30.0-222</strong>. Provides Lua editing and the per-mod analyzer. This preview ships the customized analyzer for <strong>macOS on Apple silicon</strong>.</td></tr>
-<tr><td>Factorio Development Environment</td><td><strong>0.9.10-dev</strong>. Adds Factorio modules, API definitions, locale and changelog support, debugging, profiling, and packaging.</td></tr></tbody></table>
+<p class="note"><strong>FDE 1.0.0 for macOS on Apple silicon.</strong> The customized analyzer was built for arm64. The plugin set was tested with IntelliJ IDEA 2026.2 and 2026.3.1. <a href="https://github.com/hgschmie/intellij-factorio/releases/tag/v1.0.0">Read the 1.0.0 release notes</a>.</p>
+<table><thead><tr><th scope="col">Plugin</th><th scope="col">Download</th></tr></thead><tbody>
+<tr><td>LSP4IJ</td><td><a href="https://github.com/redhat-developer/lsp4ij/releases/download/0.30.3/lsp4ij-0.30.3.zip">LSP4IJ 0.30.3 ZIP</a>. Connects the IDE to the language servers and the debug adapter.</td></tr>
+<tr><td>EmmyLua2</td><td><a href="https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.0/IntelliJ-EmmyLua2-0.30.0-223.zip">EmmyLua2 0.30.0-223 ZIP</a>. Provides Lua editing and includes the customized analyzer.</td></tr>
+<tr><td>Factorio Development Environment</td><td><a href="https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.0/intellij-factorio-1.0.0.zip">FDE 1.0.0 ZIP</a>. Adds Factorio modules, API definitions, locale and changelog support, debugging, profiling, and packaging.</td></tr></tbody></table>
+<p>If you use a separate language-server client, you can also <a href="https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.0/emmylua_ls-macos-arm64.tar.gz">download the standalone analyzer for macOS arm64</a>. IntelliJ uses the copy inside the EmmyLua2 ZIP.</p>
 <h2>Install from disk</h2>
 <ol><li>Keep the plugin ZIPs intact. Open <strong>Settings → Plugins</strong> in IntelliJ.</li>
 <li>Open the settings menu on the Plugins page and choose <strong>Install Plugin from Disk…</strong>. Select the LSP4IJ ZIP, then repeat for EmmyLua2 and FDE. If the specified LSP4IJ release is already enabled, start with EmmyLua2.</li>
