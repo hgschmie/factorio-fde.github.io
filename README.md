@@ -4,7 +4,7 @@ This repository contains the public installation guide, multi-module workshop, d
 
 ## Preview and publish
 
-Run `python3 -m http.server 8000 --directory docs` from this checkout and open <http://localhost:8000/>. The pages are static HTML and CSS. GitHub Pages serves `/docs` on `main`. All local links resolve relative to the publishing root so the same files work at an account or project Pages address.
+Run `python3 -m http.server 8000 --directory docs` from this checkout and open <http://localhost:8000/>. The pages are static HTML and CSS. GitHub Pages publishes `/docs` on `main` at [factorio-fde.software-forge.com](https://factorio-fde.software-forge.com/). Keep the custom domain in `docs/CNAME`. All local links resolve relative to the publishing root so the same files work at an account or project Pages address.
 
 ## Update the guides
 
