@@ -57,7 +57,7 @@ Use project-level dependencies only for libraries every module needs. A dependen
 ## Check diagnostics
 {: #diagnostics}
 
-Open **View → Tool Windows → Problems** and select **Factorio**. Expand a module and double-click a diagnostic to jump to its source. Mod-specific analyzer settings, such as `.emmyrc.json`, belong alongside that mod’s `info.json`.
+Open **View → Tool Windows → Problems** and select **Factorio**. Expand a module and double-click a diagnostic to jump to its source. Put mod-specific analyzer settings in `.luarc.json` alongside that mod’s `info.json`.
 
 <details markdown="1">
 <summary>Start a new mod instead</summary>

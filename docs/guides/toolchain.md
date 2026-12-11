@@ -12,7 +12,7 @@ These examples apply to **FDE 1.0.0** and **EmmyLua2 0.30.0-223**. Install the [
 
 ### Treat a missing dictionary key as nil
 
-In the FDE analyzer, `strict.tableIndex` is **off by default**. Enable it when a dictionary can be missing keys. Save this as `.emmyrc.json` next to the mod’s `info.json`. If the mod already has a `.luarc.json`, add the same setting there.
+In the FDE analyzer, `strict.tableIndex` is **off by default**. To enable it, set `tableIndex` to `true` in the `strict` section of your mod’s `.luarc.json`, next to `info.json`.
 
 ```json
 {
@@ -22,7 +22,7 @@ In the FDE analyzer, `strict.tableIndex` is **off by default**. Enable it when a
 }
 ```
 
-For example, in the data stage Factorio’s `mods` table maps enabled mod names to version strings. With the setting enabled, the lookup below has type `string | nil`. Inside the guard, `version` has type `string`. With the setting disabled the analyzer infers `string` at the lookup and can flag that guard as unnecessary.
+In Factorio’s data stage, `mods["nullius"]` contains a version string if Nullius is enabled. With `strict.tableIndex` enabled, the lookup has type `string?`. Inside the guard, `version` narrows to `string`. With the setting disabled, the analyzer infers `string` at the lookup and can flag the guard as unnecessary.
 
 ```lua
 local version = mods["nullius"]
@@ -62,12 +62,12 @@ When writing a library definition, declare a pair of fields with the same name. 
 ---@field (write) item? string|ItemHandle
 ```
 
-Code using a `Slot` can assign `slot.item = "coal"`. A later read has type `ItemHandle | nil`. The FMTK generator supplies these annotations for applicable game API properties. [Field syntax and examples](https://github.com/hgschmie/emmylua-analyzer-rust/blob/4917ce6c760a609241131de0a498289f7f75d7ba/docs/emmylua_doc/annotations_EN/field.md#different-read-and-write-types).
+Code using a `Slot` can assign `slot.item = "coal"`. A later read has type `ItemHandle?`. The FMTK generator supplies these annotations for applicable game API properties. [Field syntax and examples](https://github.com/hgschmie/emmylua-analyzer-rust/blob/4917ce6c760a609241131de0a498289f7f75d7ba/docs/emmylua_doc/annotations_EN/field.md#different-read-and-write-types).
 
 ## EmmyLua2 in IntelliJ IDEA
 {: #emmylua2}
 
-**Configure one mod at a time.** Import each mod as a Factorio module. The companion routes the file you open to that mod’s analyzer. Its working directory is the folder containing `info.json`. A `.emmyrc.json` in one mod affects that mod. Sibling mods have their own settings. Saving the file restarts the affected analyzer, so you can try the dictionary option above in one mod first.
+**Configure one mod at a time.** Import each mod as a Factorio module. The companion routes the file you open to that mod’s analyzer. Its working directory is the folder containing `info.json`. Saving a mod’s `.luarc.json` restarts that mod’s analyzer, so you can try `strict.tableIndex` in one mod while its siblings keep their own settings.
 
 **Leave game-specific settings with FDE.** FDE supplies Lua 5.2, the game API definitions, module roots and `__mod-name__` imports. To add another mod as a dependency, use **Tools → Factorio → Configure Factorio Project… → Mod Modules → Edit Module Overrides…**. Put diagnostics, completion and hint preferences in the mod’s analyzer configuration. [Two-mod workshop](workspace.html#example) · [Per-mod configuration in FDE 1.0.0](https://github.com/hgschmie/intellij-factorio/blob/v1.0.0/docs/PER_MOD_SERVERS.md).
 
