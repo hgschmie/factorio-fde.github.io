@@ -1,0 +1,10 @@
+title: Factorio Development Environment
+url: https://factorio-fde.software-forge.com
+repository: hgschmie/factorio-fde.github.io
+markdown: kramdown
+license_url: https://github.com/hgschmie/intellij-factorio/blob/main/LICENSE
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: article

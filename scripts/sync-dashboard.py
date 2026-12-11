@@ -1,6 +1,5 @@
 """Publish a portable copy of the workspace dashboard and its active analyzer list."""
 import argparse
-from html import escape
 import json
 from pathlib import Path
 import re
@@ -8,7 +7,6 @@ from urllib.parse import urlsplit
 
 DOCS = Path(__file__).resolve().parents[1] / "docs"
 DATA = re.compile(r'(<script id="dashboard-data" type="application/json">)(.*?)(</script>)', re.S)
-LIST = re.compile(r'(<!-- analyzer-list:start -->).*?(<!-- analyzer-list:end -->)', re.S)
 
 
 def fields(record, names):
@@ -44,7 +42,7 @@ def public_row(row):
     public["retirement_date_source"] = "Verified upstream merge" if status == "merged" else "Maintained inventory"
     public["retirement_date_unknown_reason"] = "No retirement date recorded"
     # Some older titles retain a Markdown link to the same branch.
-    public["title"] = re.sub(r"\[([^\]]+)\]\(https://[^)]+\)", r"\1", row["title"])
+    public["title"] = re.sub(r"^\[(.+)\]\(https://[^)]+\)$", r"\1", row["title"])
     public["evidence_links"] = public_urls(row["evidence_links"])
     public["internal_reviews"] = [fields(review, "number url state draft readiness branch branch_url merged_at")
                                   for review in row.get("internal_reviews", [])]
@@ -85,9 +83,10 @@ def main():
     counts = snapshot["maintenance_summary"]
     if not active or len(active) != counts["active_behavior_count"]:
         parser.error("Analyzer list and maintenance summary disagree")
-    # Keep the build's interactive renderer and snapshot. Local audit receipts live outside Pages.
-    data = json.dumps(snapshot, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
-    rendered = DATA.sub(lambda m: m[1] + data + m[3], original, count=1)
+    # The dashboard and the Markdown analyzer guide share this public snapshot.
+    data = json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n"
+    rendered = DATA.sub(lambda m: m[1] + "{{ site.data.patches | jsonify | replace: '<', '\\u003c' }}" + m[3],
+                        original, count=1)
     # Fail on a changed template so a future refresh cannot publish an offline-only navigation target.
     def adapt_once(before, after):
         nonlocal rendered
@@ -101,21 +100,17 @@ def main():
     adapt_once("['Canonical inventory','FIX_INVENTORY.md'],", "")
     adapt_once("function link(url,label){if(!url)return null;", "function link(url,label){if(!url || !url.startsWith('https://github.com/'))return null;")
     adapt_once('render();\n</script>', "render();\nconst requested = location.hash.slice(5);\nif (location.hash.startsWith('#fix-') && byId.has(requested)) focusFix(requested);\n</script>")
-    analysis = DOCS / "guides" / "analysis.html"
-    date = snapshot["generated_at"][:10]
-    listing = [f'<p>Snapshot dated {escape(date)} (UTC). The build tracks <strong>{len(active)} active analyzer changes</strong> across {counts["maintained_head_count"]} maintained branches. Open an ID for its source and review history.</p>',
-               '<table class="patch-list"><thead><tr><th scope="col">Patch</th><th scope="col">Analyzer change</th></tr></thead><tbody>']
-    for row in active:
-        key = escape(row["id"])
-        listing.append(f'<tr><td><a href="../patches.html#fix-{key}">{key}</a></td><td>{escape(row["title"])}</td></tr>')
-    listing.append("</tbody></table>")
-    updated, matches = LIST.subn(lambda m: m[1] + "\n" + "\n".join(listing) + "\n" + m[2], analysis.read_text())
-    if matches != 1:
-        parser.error("Missing or duplicate analyzer list")
-    if re.search(r'(?:/Users/|\.\./memory/|href="(?:FIX_INVENTORY|fix-dashboard/))', rendered):
+    adapt_once("<h1>Upstream fixes</h1>", "<h1>{{ page.title | escape }}</h1>")
+    adapt_once('<footer class="foot">', '<div class="foot">')
+    adapt_once('</span></footer>', '</span></div>')
+    adapt_once('<p class="lede">Every fix, from first implementation to upstream resolution.<br>Explore current work and the history behind it.</p>',
+               '<div class="lede">{{ content }}</div>')
+    adapt_once("</head>", '<link rel="stylesheet" href="{{ \'/assets/footer.css\' | relative_url }}">\n</head>')
+    adapt_once("</body>", "{% include footer.html %}\n</body>")
+    if re.search(r'(?:/Users/|\.\./memory/|href="(?:FIX_INVENTORY|fix-dashboard/))', rendered + data):
         parser.error("A workspace-only path remains in the public dashboard")
-    (DOCS / "patches.html").write_text(rendered)
-    analysis.write_text(updated)
+    (DOCS / "_data" / "patches.json").write_text(data)
+    (DOCS / "_layouts" / "dashboard.html").write_text(rendered)
     print(f'Published {len(snapshot["rows"])} dashboard records and {len(active)} active analyzer changes.')
 
 

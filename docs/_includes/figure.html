@@ -1,0 +1,5 @@
+{% assign src = '/assets/' | append: include.file | relative_url %}
+<figure>
+  <a href="{{ src }}"><img src="{{ src }}" loading="lazy" width="{{ include.width }}" height="{{ include.height }}" alt="{{ include.alt | escape }}"></a>
+  <figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>
+</figure>

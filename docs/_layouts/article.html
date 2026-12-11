@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<div class="wrap doc-layout">
+  <aside class="sidebar"><nav aria-label="Guide navigation">
+    <h2>Documentation</h2>
+    {% for item in site.data.navigation %}
+    <a href="{{ item.path | relative_url }}"{% if page.url == item.path %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
+    {% endfor %}
+    <a href="https://github.com/hgschmie/intellij-factorio/issues">Report a plugin issue</a>
+  </nav></aside>
+  <main class="article" id="main">
+    <a class="crumb" href="{{ '/' | relative_url }}#guides">Documentation</a>
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.description %}<p class="deck">{{ page.description | escape }}</p>{% endif %}
+    {{ content }}
+    {% if page.next_url %}<a class="doc-next" href="{{ page.next_url | relative_url }}"><small>{{ page.next_label | default: 'Next guide' }}</small>{{ page.next_title }}</a>{% endif %}
+  </main>
+</div>

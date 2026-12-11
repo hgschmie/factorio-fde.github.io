@@ -1,0 +1,13 @@
+{% assign snapshot = site.data.patches %}
+<p>Snapshot dated {{ snapshot.generated_at | slice: 0, 10 }} (UTC). The build tracks <strong>{{ snapshot.maintenance_summary.active_behavior_count }} active analyzer changes</strong> across {{ snapshot.maintenance_summary.maintained_head_count }} maintained branches. Open an ID for its source and review history.</p>
+<table class="patch-list">
+  <thead><tr><th scope="col">Patch</th><th scope="col">Analyzer change</th></tr></thead>
+  <tbody>
+    {% assign rows = snapshot.rows | where: 'repository', 'Analyzer' | sort: 'id' %}
+    {% for row in rows %}
+      {% if row.normalized_status == 'local_unsubmitted' or row.normalized_status == 'open_pr' %}
+        <tr><td><a href="{{ '/patches.html' | relative_url }}#fix-{{ row.id }}">{{ row.id }}</a></td><td>{{ row.title | escape }}</td></tr>
+      {% endif %}
+    {% endfor %}
+  </tbody>
+</table>

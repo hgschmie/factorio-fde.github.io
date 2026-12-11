@@ -24,3 +24,14 @@ footer{padding:1.35rem 0;border-top:1px solid var(--line);color:var(--muted);fon
 .terminal a:focus-visible{display:block;outline-offset:-4px}.article figure a{display:block;width:fit-content;max-width:100%}
 @media(max-width:900px){.feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.feature-grid{grid-template-columns:1fr;gap:1rem}.feature-section{padding-bottom:2rem}}
+
+.home-copy{padding-block:1.75rem 3.5rem}
+.home-copy h2{font:700 clamp(2.3rem,4vw,3.65rem)/1.04 var(--display);margin:2.4rem 0 1rem}
+.home-copy h3{margin:1.6rem 0 .5rem}
+.home-copy p{max-width:80ch;margin:.7rem 0}
+.home-copy ul{padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem 2rem}
+.home-copy li{border-top:1px solid var(--line);padding-top:.8rem}
+.start-guides li a{font:700 1.65rem/1.2 var(--display)}
+.article .highlighter-rouge pre{white-space:pre;overflow:auto}
+@media(max-width:680px){.home-copy ul{grid-template-columns:1fr}.home-copy h2{margin-top:1.8rem}}
+.start-guides li>a:first-child{display:block;margin-bottom:.35rem}

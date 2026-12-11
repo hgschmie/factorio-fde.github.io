@@ -2,16 +2,21 @@
 
 This repository publishes the [FDE documentation](https://factorio-fde.software-forge.com/). In the FDE workspace its checkout is `~/ai/fde/site`. The plugin source and release assets live in [hgschmie/intellij-factorio](https://github.com/hgschmie/intellij-factorio). A push to a plugin or an upstream fork does not update these pages.
 
+## Editing the documentation
+
+GitHub Pages builds the Markdown under `docs/` with Jekyll. Each page has a small YAML header for its title, optional introduction and layout. The shared header, navigation, screenshots and license footer live in `docs/_layouts/`, `docs/_includes/` and `docs/_data/navigation.yml`. Link to a page’s rendered `.html` URL. The home page links to the maintainer’s [Motivation](docs/motivation.md) and [Overview](docs/overview.md). Preserve the Overview’s Limitations section and feature groups when updating it.
+
 ## Where a code change belongs
 
-| When this changes | Update these files in `docs/` |
+| When this changes | Update these source files in `docs/` |
 | --- | --- |
-| FDE features, menu names, module setup or dependency routing | `index.html` feature list and the affected instructions in `guides/install.html` or `guides/workspace.html`. |
-| Game launch, native debugger, Lua REPL, profiler, packaging or portal actions | The walkthrough in `guides/debug.html`, `guides/profile.html` or `guides/package.html`, plus screenshots or workshop steps that show the changed behavior. |
-| FDE or EmmyLua2 downloads, official LSP4IJ version, prerequisites or tested platforms | `guides/downloads.html`, `guides/install.html` and the version or platform text on `index.html`. |
-| Analyzer behavior or the analyzer included in EmmyLua2 | The release comparison, upstream reference, packaged source link and affected examples in `guides/analysis.html`. The patch list on that page comes from the dashboard export. |
-| Bundled FMTK revision or a change in the services FMTK provides | The FMTK credit, pinned source links and feature descriptions on `index.html` and `guides/package.html`, plus the guide for the affected service. |
-| An upstream patch is added, merged, absorbed or retired, or its branch or review status changes | At the next major refresh, export `patches.html` and the active list in `guides/analysis.html` together. |
+| FDE features, limitations or module setup | `overview.md`, the summary in `index.md` and the affected walkthrough under `guides/`. |
+| Game launch, native debugger, profiler, packaging or portal actions | `guides/debug.md`, `guides/profile.md` or `guides/package.md`, including screenshots and workshop steps. |
+| FDE or EmmyLua2 downloads, official LSP4IJ version, prerequisites or validated platforms | `guides/downloads.md`, `guides/install.md`, `overview.md` and the version or platform in `index.md`. |
+| A user-facing analyzer setting, annotation, EmmyLua2 setting, FMTK CLI option or packaging default | `guides/toolchain.md`. Verify names, defaults and examples against the shipped revisions. |
+| Analyzer behavior or a different packaged analyzer | The release comparison, source links and examples in `guides/analysis.md` and `guides/toolchain.md`. |
+| Bundled FMTK revision or responsibilities | The FMTK credit and pinned source links in `index.md`, `guides/package.md` and `guides/toolchain.md`. |
+| Upstream patch status, source or reviews | Export the dashboard at a major milestone. Its public snapshot also supplies the table in `guides/analysis.md`. |
 
 For a change still in development, put the affected page names and the behavior to document in the build or release handoff. The installation guide describes what a reader can download today. The dated patch dashboard can reflect newer development work.
 
@@ -27,10 +32,10 @@ The canonical inventory is `upstream/FIX_INVENTORY.md` in the FDE workspace. Fol
 
 ```sh
 python3 scripts/sync-dashboard.py ../upstream/FIX_DASHBOARD.html
-git diff --stat -- docs/patches.html docs/guides/analysis.html
+git diff --stat -- docs/_data/patches.json docs/_layouts/dashboard.html
 ```
 
-The exporter retains the dashboard renderer, selects public fields and links, and replaces the table between the `analyzer-list` markers. Edit the explanatory text outside those markers. Check the reported total and active-analyzer counts against the workspace dashboard, then open a changed `UP-###` link from the list and check its status, source and review. If the exporter reports a changed renderer or a workspace-only path, reconcile the exporter with the reviewed source before publishing. Commit both generated outputs together.
+The exporter writes the public records to `docs/_data/patches.json` and the interactive renderer to `docs/_layouts/dashboard.html`. Jekyll uses the same records for `patches.md` and the active list included by `guides/analysis.md`. Edit prose in those Markdown files. Reconcile any renderer changes in the exporter, then verify the reported counts, filters and a changed `UP-###` deep link. Commit any changed generated files together.
 
 ## Screenshots and workshop
 
@@ -40,20 +45,30 @@ The 1.0.0 screenshots used IDEA 2026.3.1 with the free feature set, FDE 0.9.11-d
 
 Edit the example mods under `docs/examples/workshop/`, then run `python3 scripts/package-example.py` and `python3 -m zipfile -t docs/examples/workshop.zip` from this checkout. Check that the ZIP opens with the two documented mod folders under `workshop/`. Keep the source, ZIP and walkthrough together in the change.
 
-The maintainer’s motivation document belongs at the marked place between the hero and the guides in `docs/index.html`.
-
 ## Preview and publish
 
-1. From the site checkout run `python3 -m http.server 8000 --bind 127.0.0.1 --directory docs` and open <http://127.0.0.1:8000/>. Check the affected navigation, links, images and downloads. For layout changes, check a desktop and a phone-sized viewport. For a dashboard export, also exercise the repository/status filters and a patch deep link.
-2. Review the diff and run `git diff --cached --check` after staging the intended files. Commit and push the reviewed site change to `origin/main` in [hgschmie/factorio-fde.github.io](https://github.com/hgschmie/factorio-fde.github.io). GitHub Pages serves the static files in `main:/docs`. Keep `docs/.nojekyll` and the custom hostname in `docs/CNAME`.
-3. Find the Pages run for the pushed commit and watch it finish. Then open the changed page on the custom domain. For example, after a dashboard refresh, run the following from the checkout holding the published revision. The final command compares the deployed HTML with the local file.
+From the site checkout, build with the GitHub Pages Jekyll image and serve the generated files locally. These commands use the image from the Pages build action, including its Jekyll and kramdown versions. Rerun the build after editing a page.
+
+```sh
+mkdir -p _site
+docker run --rm --platform linux/amd64 --network none \
+  -e PAGES_REPO_NWO=hgschmie/factorio-fde.github.io \
+  -v "$PWD/docs:/source:ro" -v "$PWD/_site:/preview" \
+  --entrypoint github-pages ghcr.io/actions/jekyll-build-pages:v1.0.13 \
+  build --source /source --destination /preview
+python3 -m http.server 8000 --bind 127.0.0.1 --directory _site
+```
+
+Open <http://127.0.0.1:8000/>. Check the affected navigation, images and downloads. For layout changes, check a desktop and a phone-sized viewport, including the shared footer on the dashboard. After a dashboard export, also check the repository/status filters, active analyzer count and a patch deep link.
+
+GitHub Pages serves the `main` branch from `/docs`. The custom hostname lives in `docs/CNAME`. Stage the intended sources, run `git diff --cached --check`, then commit and push to `origin/main`. Find the Pages run for the exact commit and verify the public result.
 
 ```sh
 site_commit=$(git rev-parse HEAD)
 gh run list --repo hgschmie/factorio-fde.github.io --commit "$site_commit" --json databaseId,workflowName,status,conclusion
 # Substitute the databaseId of the pages-build-deployment run.
 gh run watch RUN_ID --repo hgschmie/factorio-fde.github.io --exit-status
-curl -fsSL "https://factorio-fde.software-forge.com/patches.html?rev=$site_commit" | cmp - docs/patches.html
+curl -fsSL "https://factorio-fde.software-forge.com/patches.html?rev=$site_commit"
 ```
 
 Record the site commit and verified public page in the release or dashboard handoff. To inspect the publishing configuration, use `gh api repos/hgschmie/factorio-fde.github.io/pages --jq '{source,cname,https_enforced}'`. For a domain problem, `dig +short CNAME factorio-fde.software-forge.com` should return the Pages owner host, `hgschmie.github.io.`.

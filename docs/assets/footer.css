@@ -1,0 +1,9 @@
+.fde-footer {
+  box-sizing: border-box;
+  padding: 1.35rem max(5vw, calc((100% - 1240px) / 2));
+  border-top: 1px solid #cdd2c9;
+  color: #515e59;
+  font: .82rem/1.55 system-ui, sans-serif;
+}
+.fde-footer small { display: block; max-width: 110ch; font: inherit; }
+.fde-footer a { color: #1c6056; text-underline-offset: .18em; }

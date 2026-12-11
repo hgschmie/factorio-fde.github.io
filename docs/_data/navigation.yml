@@ -1,0 +1,20 @@
+- title: Overview and limitations
+  path: /overview.html
+- title: Motivation
+  path: /motivation.html
+- title: Install and configure
+  path: /guides/install.html
+- title: Set up a multi-mod project
+  path: /guides/workspace.html
+- title: Debug a running mod
+  path: /guides/debug.html
+- title: Profile Lua execution
+  path: /guides/profile.html
+- title: Package a mod
+  path: /guides/package.html
+- title: Using FDE’s patched tools
+  path: /guides/toolchain.html
+- title: Lua analyzer improvements
+  path: /guides/analysis.html
+- title: Downloads
+  path: /guides/downloads.html

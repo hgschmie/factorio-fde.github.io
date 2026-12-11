@@ -1,4 +1,6 @@
-# Motivation
+---
+title: Motivation
+---
 
 ## Preface and AI disclaimer
 
