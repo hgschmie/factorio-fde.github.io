@@ -4,6 +4,8 @@
   path: /motivation.html
 - title: Install and configure
   path: /guides/install.html
+- title: Factorio project settings
+  path: /guides/settings.html
 - title: Set up a multi-mod project
   path: /guides/workspace.html
 - title: Debug a running mod

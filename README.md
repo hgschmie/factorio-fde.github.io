@@ -11,6 +11,7 @@ GitHub Pages builds the Markdown under `docs/` with Jekyll. Each page has a smal
 | When this changes | Update these source files in `docs/` |
 | --- | --- |
 | FDE features, limitations or module setup | `overview.md`, the summary in `index.md` and the affected walkthrough under `guides/`. |
+| A control or default in IntelliJ’s Factorio Development Environment settings | `guides/settings.md`. Check labels, defaults and module inheritance against the released plugin. |
 | Game launch, native debugger, profiler, packaging or portal actions | `guides/debug.md`, `guides/profile.md` or `guides/package.md`, including screenshots and workshop steps. |
 | FDE or EmmyLua2 downloads, official LSP4IJ version, prerequisites or validated platforms | `guides/downloads.md`, `guides/install.md`, `overview.md` and the version or platform in `index.md`. |
 | A user-facing analyzer setting, annotation, EmmyLua2 setting, FMTK CLI option or packaging default | `guides/toolchain.md`. Verify names, defaults and examples against the shipped revisions. |
@@ -39,7 +40,7 @@ The exporter writes the public records to `docs/_data/patches.json` and the inte
 
 ## Screenshots and workshop
 
-Capture the real IntelliJ IDEA window on macOS in an isolated profile with the relevant plugins and the two-mod workshop. Capture a paused game and an evaluated expression for the debugger, and open a real recording for the profiler. Store the resulting WebP under `docs/assets/`, update the image dimensions, alt text and caption on the page, and check legibility on a narrow screen.
+Capture the real IntelliJ IDEA window on macOS in an isolated profile with the relevant plugins and the two-mod workshop. Capture a paused game and an evaluated expression for the debugger, and open a real recording for the profiler. Inspect the full-size image for personal path prefixes, including paths in the project tree and dialog fields. Blur those prefixes in the image itself before committing it. Keep the project names and useful path suffixes legible. Store the resulting WebP under `docs/assets/`, update the image dimensions, alt text and caption on the page, and check legibility on a narrow screen.
 
 The 1.0.0 screenshots used IDEA 2026.3.1 with the free feature set, FDE 0.9.11-dev, EmmyLua2 0.30.0-223 and LSP4IJ 0.30.3. The workshop debugger ran Factorio 2.1.27. Update this record with the next capture.
 

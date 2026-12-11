@@ -47,6 +47,8 @@ For the standalone language server, release notes or file checksums, see [all do
    alt="Factorio settings in IntelliJ with the Node and Factorio executables and automatically detected API docs"
    caption="Configure these paths once for the project. All its Factorio modules share the toolchain." %}
 
+The [Factorio project settings reference](settings.html) covers every field, including the command search path, per-mod overrides, publishing author and debugger display.
+
 <details markdown="1">
 <summary>FDE is missing after restarting</summary>
 
