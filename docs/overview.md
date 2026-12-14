@@ -2,6 +2,20 @@
 title: FDE overview
 ---
 
+FDE is based on [IntelliJ-EmmyLua2](https://github.com/EmmyLua/Intellij-EmmyLua2) and the [EmmyLua analyzer](https://github.com/EmmyLuaLs/emmylua-analyzer-rust). It uses [FMTK](https://github.com/justarandomgeek/vscode-factoriomod-debug) under the hood and integrates with IntelliJ using [lsp4ij](https://github.com/redhat-developer/lsp4ij).
+
+There are a number of patches applied to all of those that will be slowly funneled back upstream, depending on their willingness and ability to absorb patches. There is a [patch dashboard](patches.html) which tracks the state of all patches.
+
+| Dependency | Our revision | Upstream base | Base date | Closest upstream release | Our patches |
+| --- | --- | --- | --- | --- | --- |
+| IntelliJ EmmyLua2 | [ee5fd7e](https://github.com/hgschmie/Intellij-EmmyLua2/commit/ee5fd7ec22368a39a5381eba176ccf360442bd5e) | [6d766fc](https://github.com/EmmyLua/Intellij-EmmyLua2/commit/6d766fc62c2b7bcb24dc8d162c25007746977816) | Nov 20 | [0.25.1.124-IDEA262](https://plugins.jetbrains.com/plugin/25076-emmylua2/versions/stable/1224852) · Nov 20 | 3 commits |
+| EmmyLua analyzer | [4917ce6c7](https://github.com/hgschmie/emmylua-analyzer-rust/commit/4917ce6c760a609241131de0a498289f7f75d7ba) | [2d2374fac](https://github.com/EmmyLuaLs/emmylua-analyzer-rust/commit/2d2374facd9a6cdad073a32e8b9beb376dac7f58) | Dec 3 | [0.25.1](https://github.com/EmmyLuaLs/emmylua-analyzer-rust/releases/tag/0.25.1) · Aug 14 | 101 fixes, 100 still active |
+| FMTK | [73d44dc](https://github.com/hgschmie/vscode-factoriomod-debug/commit/73d44dcd4d0d128a51947393c71c55c632806722) | [44a5ab3](https://github.com/justarandomgeek/vscode-factoriomod-debug/commit/44a5ab3e6c8fbd6b284207743846a068db33fc02) (`next`) | Sep 1 | [2.1.9](https://github.com/justarandomgeek/vscode-factoriomod-debug/releases/tag/2.1.9) · Aug 13 | 13 fixes, including one test-only |
+| LSP4IJ | [320410dd](https://github.com/redhat-developer/lsp4ij/commit/320410dd86330cc11646058d06d5c7e1f7fce037) | [320410dd](https://github.com/redhat-developer/lsp4ij/commit/320410dd86330cc11646058d06d5c7e1f7fce037) | Dec 7 | [0.30.3](https://github.com/redhat-developer/lsp4ij/releases/tag/0.30.3) · Dec 7 | 0 |
+{: #dependencies}
+
+As of December 14, 2026. All dates are in 2026 (UTC). LSP4IJ 0.30.3 already includes all six of our contributions.
+
 ## Limitations
 
 - **macOS 27 on Apple silicon (arm64)** is the only platform I run and test. I expect a Linux or Windows port to be feasible, but I don’t use either platform for FDE. If you need a port, I’m happy to look at patches.
