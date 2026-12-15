@@ -16,7 +16,7 @@ caption: The workshop running in Factorio’s native debugger on macOS. Open the
 {: #guides}
 
 - [Install and configure](guides/install.html)
-  Choose your IntelliJ version, install the three plugins, and connect the game’s API.
+  Choose your IntelliJ version, install the necessary plugins, and connect the Factorio API.
 - [Set up your workspace](guides/workspace.html)
   Give each mod its own module and follow a Lua import into a sibling mod.
 - [Debug a running mod](guides/debug.html)
