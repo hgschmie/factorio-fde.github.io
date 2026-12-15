@@ -7,7 +7,7 @@ next_title: "Import a mod from GitHub"
 
 Start with [FDE installed and configured](../install.html). An IntelliJ **project** holds your IDE settings. A **module** points to one mod folder. That folder contains the mod’s `info.json` and Lua files.
 
-FDE Hand Crank is based on [Eradicator’s Hand Crank Generator](https://github.com/lossycrypt/eradicators-hand-crank-generator), which Eradicator released into the public domain under the Unlicense. In this version, each key press charges a standard Factorio accumulator.
+FDE Hand Crank is based on [Eradicator’s Hand Crank Generator](https://github.com/lossycrypt/eradicators-hand-crank-generator), which was released into the public domain under the Unlicense. In this version, each key press charges a standard Factorio accumulator.
 
 [Download FDE Hand Crank 0.1.0](../examples/fde-hand-crank_0.1.0.zip){: .button download="download"}
 

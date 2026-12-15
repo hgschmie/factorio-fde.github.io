@@ -20,7 +20,7 @@ Open **Settings → Plugins → Marketplace**, search for LSP4IJ by Red Hat and 
 ### 2. EmmyLua2 with the FDE analyzer
 {: #emmylua}
 
-This companion ZIP supplies the Lua editor integration and a language server selected for your platform. The customized analyzer ships on Apple silicon and both Linux architectures. Keep the archive intact for installation from disk.
+This companion ZIP supplies the Lua editor integration and a language server selected for your platform. The customized analyzer ships with binaries for ARM6 and x86_64 on macOS, Windows and Linux.
 
 [IntelliJ-EmmyLua2-0.30.0-226.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.1/IntelliJ-EmmyLua2-0.30.0-226.zip)
 
