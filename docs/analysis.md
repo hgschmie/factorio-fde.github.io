@@ -3,7 +3,7 @@ title: "Lua analyzer improvements"
 description: "How FDE’s companion analyzer handles guards, API properties and Lua return values, with a complete list of the maintained patches."
 ---
 
-The changes below apply to the analyzer packaged for Apple silicon and Linux x86_64 and arm64. Its [source revision](https://github.com/hgschmie/emmylua-analyzer-rust/commit/4eed71eb16c88244358dbf2ba83cf70c81bb6821) includes the maintained patches on [upstream main](https://github.com/EmmyLuaLs/emmylua-analyzer-rust/commit/a8bea03d94cc6c0f8cad9105f92aa68e229e6c76).
+The changes below apply to the analyzer packaged for macOS, Linux and Windows on x86_64 and arm64. Its [source revision](https://github.com/hgschmie/emmylua-analyzer-rust/commit/4eed71eb16c88244358dbf2ba83cf70c81bb6821) includes the maintained patches on [upstream main](https://github.com/EmmyLuaLs/emmylua-analyzer-rust/commit/a8bea03d94cc6c0f8cad9105f92aa68e229e6c76).
 
 For settings, annotation syntax and examples, see [Using FDE’s patched tools](toolchain.html#analyzer).
 

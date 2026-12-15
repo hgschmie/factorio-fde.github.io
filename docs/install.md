@@ -18,8 +18,8 @@ next_title: "Create your first Factorio mod"
 | Plugin | Where to get it |
 | --- | --- |
 | LSP4IJ | Install the official Red Hat plugin from [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/23257-lsp4ij). FDE was tested with 0.30.3. |
-| EmmyLua2 | [IntelliJ-EmmyLua2-0.30.0-226.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.1/IntelliJ-EmmyLua2-0.30.0-226.zip) |
-| Factorio Development Environment | [intellij-factorio-1.0.1.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.1/intellij-factorio-1.0.1.zip) |
+| EmmyLua2 | [IntelliJ-EmmyLua2-0.30.0-228.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.2/IntelliJ-EmmyLua2-0.30.0-228.zip) |
+| Factorio Development Environment | [intellij-factorio-1.0.2.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.2/intellij-factorio-1.0.2.zip) |
 
 ## Install from disk
 

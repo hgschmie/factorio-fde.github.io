@@ -20,20 +20,20 @@ Open **Settings → Plugins → Marketplace**, search for LSP4IJ by Red Hat and 
 ### 2. EmmyLua2 with the FDE analyzer
 {: #emmylua}
 
-This companion ZIP supplies the Lua editor integration and a language server selected for your platform. The customized analyzer ships with binaries for ARM6 and x86_64 on macOS, Windows and Linux.
+This companion ZIP supplies the Lua editor integration and a language server selected for your platform. The customized analyzer ships with binaries for ARM64 and x86_64 on macOS, Windows and Linux.
 
-[IntelliJ-EmmyLua2-0.30.0-226.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.1/IntelliJ-EmmyLua2-0.30.0-226.zip)
+[IntelliJ-EmmyLua2-0.30.0-228.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.2/IntelliJ-EmmyLua2-0.30.0-228.zip)
 
 ### 3. Factorio Development Environment
 {: #fde}
 
 The FDE ZIP adds mod projects, the Factorio toolchain, debugging, profiling and packaging to IntelliJ IDEA.
 
-[intellij-factorio-1.0.1.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.1/intellij-factorio-1.0.1.zip)
+[intellij-factorio-1.0.2.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.2/intellij-factorio-1.0.2.zip)
 
-[SHA-256 checksums](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.1/SHA256SUMS) · [Release notes](changelog.html)
+[SHA-256 checksums](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.2/SHA256SUMS) · [Release notes](changelog.html)
 
-[Source code (ZIP)](https://github.com/hgschmie/intellij-factorio/archive/refs/tags/v1.0.1.zip) · [Source code (tar.gz)](https://github.com/hgschmie/intellij-factorio/archive/refs/tags/v1.0.1.tar.gz)
+[Source code (ZIP)](https://github.com/hgschmie/intellij-factorio/archive/refs/tags/v1.0.2.zip) · [Source code (tar.gz)](https://github.com/hgschmie/intellij-factorio/archive/refs/tags/v1.0.2.tar.gz)
 
 [All releases](https://github.com/hgschmie/intellij-factorio/releases)
 
