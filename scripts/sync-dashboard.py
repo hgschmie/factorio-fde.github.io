@@ -98,8 +98,8 @@ def main():
     adapt_once('.mark{display:grid;place-items:center;width:29px;height:29px;background:var(--accent);color:white;border-radius:7px;font-size:18px}',
                '.brand img{flex:none}')
     adapt_once('<a href="FIX_INVENTORY.md">Canonical inventory ↗</a>', '<a href="./">FDE documentation</a>')
-    adapt_once('<a href="fix-dashboard/README.md">About this view ↗</a>', '<a href="guides/analysis.html">Lua analyzer changes</a>')
-    adapt_once('<a href="FIX_INVENTORY.md">the canonical inventory</a>', '<a href="guides/analysis.html#all-patches">the analyzer patch list</a>')
+    adapt_once('<a href="fix-dashboard/README.md">About this view ↗</a>', '<a href="analysis.html">Lua analyzer changes</a>')
+    adapt_once('<a href="FIX_INVENTORY.md">the canonical inventory</a>', '<a href="analysis.html#all-patches">the analyzer patch list</a>')
     adapt_once("['Canonical inventory','FIX_INVENTORY.md'],", "")
     adapt_once("function link(url,label){if(!url)return null;", "function link(url,label){if(!url || !url.startsWith('https://github.com/'))return null;")
     adapt_once('render();\n</script>', "render();\nconst requested = location.hash.slice(5);\nif (location.hash.startsWith('#fix-') && byId.has(requested)) focusFix(requested);\n</script>")

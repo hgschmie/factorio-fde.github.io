@@ -55,4 +55,4 @@ Check your IDEA build under **Help → About** and the plugin dependencies under
 
 ## Add your first module
 
-[Create a mod from scratch](first-mod.html) or [import an existing mod from GitHub or a ZIP](import.html). Both start with one mod in one IntelliJ module. Once that works, the [advanced workshop](two-mods.html) connects two mods.
+[Create a mod from scratch](guides/first-mod.html) or [import an existing mod from GitHub or a ZIP](guides/import.html). Both start with one mod in one IntelliJ module. Once that works, the [advanced workshop](guides/two-mods.html) connects two mods.

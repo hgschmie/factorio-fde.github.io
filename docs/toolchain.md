@@ -97,4 +97,4 @@ node "$FDE_PLUGIN/fmtk/fmtk-cli.js" docs ./factorio-definitions \
 }
 ```
 
-Merge the fragment with the mod’s existing metadata, then inspect the archive after building. Changes to locale and changelog files made outside the IDE are picked up by the bundled language service. [Packaging guide](package.html).
+Merge the fragment with the mod’s existing metadata, then inspect the archive after building. Changes to locale and changelog files made outside the IDE are picked up by the bundled language service. [Packaging guide](guides/package.html).

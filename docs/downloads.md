@@ -1,12 +1,12 @@
 ---
 title: "Downloads"
 description: "Get LSP4IJ from JetBrains Marketplace and the matching FDE and EmmyLua2 plugins from the FDE release."
-next_url: "/guides/install.html"
+next_url: "/install.html"
 next_title: "Install the plugins and connect Factorio"
 next_label: "Installation guide"
 ---
 
-**Tested platform** FDE has been tested only on macOS with Apple silicon. The companion analyzer runs natively on arm64. See the [supported platform and limitations](../overview.html#limitations).
+**Tested platform** FDE has been tested only on macOS with Apple silicon. The companion analyzer runs natively on arm64. See the [supported platform and limitations](overview.html#limitations).
 {: .note}
 
 ## Install the IntelliJ plugins
@@ -41,7 +41,7 @@ For a different language-server client, choose the macOS arm64 `emmylua_ls` arch
 
 ## Example mods
 
-- [FDE Hand Crank 0.1.0](../examples/fde-hand-crank_0.1.0.zip) is a playable Factorio 2.1 mod. [Extract it for editing](import.html#zip) or [build it from scratch](first-mod.html).
-- [Two-mod workshop](../examples/two-mods.zip) contains two source folders. [Extract and connect both modules](two-mods.html#example) to follow a Lua call across mods.
+- [FDE Hand Crank 0.1.0](examples/fde-hand-crank_0.1.0.zip) is a playable Factorio 2.1 mod. [Extract it for editing](guides/import.html#zip) or [build it from scratch](guides/first-mod.html).
+- [Two-mod workshop](examples/two-mods.zip) contains two source folders. [Extract and connect both modules](guides/two-mods.html#example) to follow a Lua call across mods.
 
 FDE is distributed under the [MIT License]({{ site.license_url }}). The companion release includes separate license notices for its bundled components.

@@ -31,11 +31,11 @@ Choose **Apply**, then **Tools → Factorio → Check Factorio Toolchain** to se
 
 ## Publishing
 
-**Author name** and **Author email** set the Git author for commits FMTK creates during **Publish Mod…**. Fill in both fields to override the author for this project, or leave both blank to use the package configuration or toolkit default. The mod’s author in `info.json` and the credentials used for the Mod Portal are separate, see the [Packaging and publishing guide](package.html#prepare-a-portal-release).
+**Author name** and **Author email** set the Git author for commits FMTK creates during **Publish Mod…**. Fill in both fields to override the author for this project, or leave both blank to use the package configuration or toolkit default. The mod’s author in `info.json` and the credentials used for the Mod Portal are separate, see the [Packaging and publishing guide](guides/package.html#prepare-a-portal-release).
 
 ## Debugger
 
-**Hide memory addresses in debugger values** is off by default. Turn it on to hide address suffixes such as `0x…` in variables, watches, hovers and Lua REPL previews. You’ll see the change the next time a value refreshes. Raw debug adapter logs retain the addresses. [Debugger guide](debug.html).
+**Hide memory addresses in debugger values** is off by default. Turn it on to hide address suffixes such as `0x…` in variables, watches, hovers and Lua REPL previews. You’ll see the change the next time a value refreshes. Raw debug adapter logs retain the addresses. [Debugger guide](guides/debug.html).
 
 ## Mod Modules
 
@@ -46,4 +46,4 @@ The table lists the **Module** name and **Mod folder** for each detected mod. To
 | **Override project dependencies** | Uses this module’s list in place of the project list. Enable it and leave the list empty for a mod that needs none of the project dependencies. |
 | **Override project package config** | Uses the file selected here for this module’s FMTK commands. Enable it and leave the field blank to use the usual mod and toolkit defaults even when the project specifies a file. |
 
-Clear either checkbox to inherit that project setting again. Choose **OK** in the override dialog, then **Apply** or **OK** in the parent settings window to save. The [two-mod workshop](two-mods.html#connect-the-dependency) shows how to give just one mod access to a sibling library.
+Clear either checkbox to inherit that project setting again. Choose **OK** in the override dialog, then **Apply** or **OK** in the parent settings window to save. The [two-mod workshop](guides/two-mods.html#connect-the-dependency) shows how to give just one mod access to a sibling library.

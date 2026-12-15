@@ -3,11 +3,11 @@
 - title: Motivation
   path: /motivation.html
 - title: Install and configure
-  path: /guides/install.html
+  path: /install.html
 - title: Factorio project settings
-  path: /guides/settings.html
+  path: /settings.html
 - title: Using FDE’s patched tools
-  path: /guides/toolchain.html
+  path: /toolchain.html
 - title: Guides
   path: /guides.html
   children:
@@ -24,8 +24,8 @@
     - title: Package a mod
       path: /guides/package.html
 - title: Lua analyzer improvements
-  path: /guides/analysis.html
+  path: /analysis.html
 - title: Changelog
   path: /changelog.html
 - title: Downloads
-  path: /guides/downloads.html
+  path: /downloads.html

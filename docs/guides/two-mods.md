@@ -26,7 +26,7 @@ two-mods/
 
 ## Import one module per mod
 
-1. Open the project you [configured for FDE](install.html#connect-factorio-and-node). The two workshop mods work independently of the starter mod. Their directories can live outside the project.
+1. Open the project you [configured for FDE](../install.html#connect-factorio-and-node). The two workshop mods work independently of the starter mod. Their directories can live outside the project.
 2. Choose **File → New → Module from Existing Sources…**. Select `two-mods/signal-workshop` and choose the **Factorio Mod** import model. Complete the wizard.
 3. Repeat for `two-mods/workshop-lib`. Each module should have one content root with its own `info.json` directly inside.
 4. Open **Tools → Factorio → Configure Factorio Project…**. Both names should appear under **Mod Modules**.

@@ -22,7 +22,7 @@
 </head>
 <body>
 <a class="skip" href="#register">Skip to fix register</a>
-<header class="topbar"><div class="wrap"><div class="brand">{% include logo.html %} FACTORIO DEVELOPMENT <span style="color:#a1ada8;font-weight:400">/</span> UPSTREAM</div><nav class="toplinks" aria-label="Source documents"><a href="./">FDE documentation</a><a href="guides/analysis.html">Lua analyzer changes</a></nav></div></header>
+<header class="topbar"><div class="wrap"><div class="brand">{% include logo.html %} FACTORIO DEVELOPMENT <span style="color:#a1ada8;font-weight:400">/</span> UPSTREAM</div><nav class="toplinks" aria-label="Source documents"><a href="./">FDE documentation</a><a href="analysis.html">Lua analyzer changes</a></nav></div></header>
 <main class="wrap">
 <div class="intro"><div><p class="eyebrow">Contribution register</p><h1>{{ page.title | escape }}</h1><div class="lede">{{ content }}</div></div><div class="snapshot"><div class="offline"><span class="dot"></span> Offline snapshot</div><div>Generated <strong id="generated"></strong></div></div></div>
 <section class="metrics" aria-label="Inventory summary" id="metrics"></section>
@@ -35,7 +35,7 @@
 </section>
 <div class="foot"><span>Created = original implementation. Proposed = PR opened. Retired = upstream merge date for merged fixes; documented retirement date otherwise.</span><span>Works directly from this file. No server or network required.</span></div>
 <details class="provenance"><summary>Snapshot provenance & date policy</summary><dl id="provenance"></dl></details>
-<noscript><p>This dashboard needs JavaScript for local filtering. Read <a href="guides/analysis.html#all-patches">the analyzer patch list</a> instead.</p></noscript>
+<noscript><p>This dashboard needs JavaScript for local filtering. Read <a href="analysis.html#all-patches">the analyzer patch list</a> instead.</p></noscript>
 </main>
 <script id="dashboard-data" type="application/json">{{ site.data.patches | jsonify | replace: '<', '\u003c' }}</script>
 <script>

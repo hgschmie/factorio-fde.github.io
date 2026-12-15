@@ -6,7 +6,7 @@ This repository publishes the [FDE documentation](https://factorio-fde.software-
 
 GitHub Pages builds the Markdown under `docs/` with Jekyll. Each page has a small YAML header for its title, optional introduction and layout. The shared header, navigation, screenshots and license footer live in `docs/_layouts/`, `docs/_includes/` and `docs/_data/navigation.yml`. Link to a page’s rendered `.html` URL. The home page links to the maintainer’s [Motivation](docs/motivation.md) and [Overview](docs/overview.md). Preserve the Overview’s Limitations section and feature groups when updating it.
 
-The sidebar submenu and [Guides page](docs/guides.md) share the `children` list under `Guides` in `docs/_data/navigation.yml`. The Guides page takes each summary from the linked page’s `description`.
+The sidebar submenu and [Guides page](docs/guides.md) share the `children` list under `Guides` in `docs/_data/navigation.yml`. Keep those pages in `docs/guides/` and all other documentation pages directly in `docs/`. The Guides page takes each summary from the linked page’s `description`.
 
 Use fenced Markdown blocks with a language such as `lua`, `json`, `sh`, `ini` or `text` for examples. Jekyll generates the syntax highlighting styled in `docs/assets/site.css`. The shared layout loads `docs/assets/code.js` on pages with code blocks to add Copy buttons.
 
@@ -17,14 +17,14 @@ The shared header and patch dashboard use Terminal Gear from `docs/assets/termin
 | When this changes | Update these source files in `docs/` |
 | --- | --- |
 | FDE features or limitations | `overview.md`, the summary in `index.md` and the affected walkthrough under `guides/`. |
-| Mod creation, import or module setup | Check `guides/first-mod.md` against the released `FactorioWizard` and `ModSkeleton`, `guides/import.md` against `FactorioImport` and `ModDiscovery`, and `guides/two-mods.md` for cross-mod dependencies. Keep the single-mod path first in `guides/install.md`, `index.md`, `overview.md` and `_data/navigation.yml`. |
-| A control or default in IntelliJ’s Factorio Development Environment settings | `guides/settings.md`. Check labels, defaults and module inheritance against the released plugin. |
+| Mod creation, import or module setup | Check `guides/first-mod.md` against the released `FactorioWizard` and `ModSkeleton`, `guides/import.md` against `FactorioImport` and `ModDiscovery`, and `guides/two-mods.md` for cross-mod dependencies. Keep the single-mod path first in `install.md`, `index.md`, `overview.md` and `_data/navigation.yml`. |
+| A control or default in IntelliJ’s Factorio Development Environment settings | `settings.md`. Check labels, defaults and module inheritance against the released plugin. |
 | Game launch, native debugger, profiler, packaging or portal actions | `guides/debug.md`, `guides/profile.md` or `guides/package.md`, including screenshots and workshop steps. |
-| FDE or EmmyLua2 downloads, official LSP4IJ version, prerequisites or validated platforms | `guides/downloads.md`, `guides/install.md`, `overview.md` and the version in `index.md`. Add each release to `changelog.md` using its published artifacts and pinned revisions. |
-| A user-facing analyzer setting, annotation, EmmyLua2 setting, FMTK CLI option or packaging default | `guides/toolchain.md`. Verify names, defaults and examples against the shipped revisions. |
-| Analyzer behavior or a different packaged analyzer | The release comparison, source links and examples in `guides/analysis.md` and `guides/toolchain.md`. |
-| Bundled FMTK revision or responsibilities | The FMTK credit and pinned source links in `index.md`, `guides/package.md` and `guides/toolchain.md`. |
-| Upstream patch status, source or reviews | Export the dashboard at a major milestone. Its public snapshot also supplies the table in `guides/analysis.md`. |
+| FDE or EmmyLua2 downloads, official LSP4IJ version, prerequisites or validated platforms | `downloads.md`, `install.md`, `overview.md` and the version in `index.md`. Add each release to `changelog.md` using its published artifacts and pinned revisions. |
+| A user-facing analyzer setting, annotation, EmmyLua2 setting, FMTK CLI option or packaging default | `toolchain.md`. Verify names, defaults and examples against the shipped revisions. |
+| Analyzer behavior or a different packaged analyzer | The release comparison, source links and examples in `analysis.md` and `toolchain.md`. |
+| Bundled FMTK revision or responsibilities | The FMTK credit and pinned source links in `index.md`, `guides/package.md` and `toolchain.md`. |
+| Upstream patch status, source or reviews | Export the dashboard at a major milestone. Its public snapshot also supplies the table in `analysis.md`. |
 
 For a change still in development, put the affected page names and the behavior to document in the build or release handoff. The installation guide describes what a reader can download today. The dated patch dashboard can reflect newer development work.
 
@@ -43,7 +43,7 @@ python3 scripts/sync-dashboard.py ../upstream/FIX_DASHBOARD.html
 git diff --stat -- docs/_data/patches.json docs/_layouts/dashboard.html
 ```
 
-The exporter writes the public records to `docs/_data/patches.json` and the interactive renderer to `docs/_layouts/dashboard.html`. Jekyll uses the same records for `patches.md` and the active list included by `guides/analysis.md`. Edit prose in those Markdown files. Reconcile any renderer changes in the exporter, then verify the reported counts, filters and a changed `UP-###` deep link. Commit any changed generated files together.
+The exporter writes the public records to `docs/_data/patches.json` and the interactive renderer to `docs/_layouts/dashboard.html`. Jekyll uses the same records for `patches.md` and the active list included by `analysis.md`. Edit prose in those Markdown files. Reconcile any renderer changes in the exporter, then verify the reported counts, filters and a changed `UP-###` deep link. Commit any changed generated files together.
 
 ## Screenshots and workshop
 

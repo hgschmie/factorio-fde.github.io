@@ -5,7 +5,7 @@ next_url: "/guides/two-mods.html"
 next_title: "Advanced workshop · Connect two mods"
 ---
 
-Open the IntelliJ project you [configured for FDE](install.html#connect-factorio-and-node). An **Empty Project** works well. Choose one source below, then [add its folder as a module](#module). For a blank mod, use the [new module wizard](first-mod.html#create).
+Open the IntelliJ project you [configured for FDE](../install.html#connect-factorio-and-node). An **Empty Project** works well. Choose one source below, then [add its folder as a module](#module). For a blank mod, use the [new module wizard](first-mod.html#create).
 
 ## Clone a mod from GitHub
 {: #github}
