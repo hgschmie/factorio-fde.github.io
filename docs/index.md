@@ -3,7 +3,7 @@ layout: home
 title: Factorio mod development in IntelliJ IDEA
 headline: Develop Factorio mods in *IntelliJ IDEA.*
 description: Edit Lua against the game’s API, work on several mods in one project, and pause Factorio at a breakpoint in your editor.
-release: 1.0.0
+release: 1.0.1
 screenshot: /assets/workshop-debugger.webp
 screenshot_alt: IntelliJ IDEA on macOS paused at command registration in the two-mods project with the Lua stack frame and locals visible
 caption: The two-mods project in Factorio’s native debugger on macOS. Open the full-size screenshot.

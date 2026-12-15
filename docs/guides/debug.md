@@ -38,7 +38,7 @@ To pause without typing a command in-game, put a breakpoint on the line beginnin
 
 ## Evaluate Lua in the paused frame
 
-In the Debug window, select the command handler frame and open **Lua REPL**. Enter `previous + 1` and press Enter. At the first breakpoint the result is `1`. Expand table results to inspect their fields. Resuming or stepping clears the old results because their runtime references belong to the paused frame.
+In the Debug window, select the command handler frame and open **Lua REPL**, marked with the FDE Terminal Gear. Enter `previous + 1` and press Enter. At the first breakpoint the result is `1`. Expand table results to inspect their fields. Resuming or stepping clears the old results because their runtime references belong to the paused frame.
 
 {% include figure.html
    file="lua-repl.webp" width="2000" height="619"

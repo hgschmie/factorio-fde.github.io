@@ -6,7 +6,7 @@ next_title: "Back to all guides"
 next_label: "Documentation"
 ---
 
-FDE runs the packaging commands from its bundled, patched [Factorio Modding Tool Kit (FMTK)](https://github.com/hgschmie/vscode-factoriomod-debug/commit/73d44dcd4d0d128a51947393c71c55c632806722).
+FDE runs the packaging commands from its bundled, patched [Factorio Modding Tool Kit (FMTK)](https://github.com/hgschmie/vscode-factoriomod-debug/commit/74b007d5cf5c67409de741474cb95354309447a7).
 
 For default IDE-file exclusions and an example of an explicit package extra, see [the FMTK usage guide](../toolchain.html#fmtk).
 

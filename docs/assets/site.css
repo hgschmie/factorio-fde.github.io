@@ -24,10 +24,10 @@ footer{padding:1.35rem 0;border-top:1px solid var(--line);color:var(--muted);fon
 .underhood{border-top:2px solid var(--ink);padding-block:2rem 3.5rem}.underhood p{max-width:80ch;margin-top:1rem}
 .features{margin:1.25rem 0}.features dt{font-weight:700;margin-top:1.2rem}.features dd{margin:.2rem 0 0}
 .article .patch-list td:first-child{width:6.5rem;white-space:nowrap;font:600 .85rem/1.7 var(--mono)}
-#dependencies{display:block;overflow-x:auto;font-size:.94rem}
-#dependencies th,#dependencies td{padding:.6rem .5rem}
-#dependencies td:first-child{width:auto}
-#dependencies td:nth-child(4),#dependencies a{white-space:nowrap}
+.article:has(#dependencies) table{display:block;overflow-x:auto;font-size:.94rem}
+.article:has(#dependencies) table th,.article:has(#dependencies) table td{padding:.6rem .5rem}
+.article:has(#dependencies) table td:first-child{width:auto}
+.article:has(#dependencies) table td:nth-child(4),.article:has(#dependencies) table a{white-space:nowrap}
 .article .downloads{padding-left:1.7rem}.downloads li{padding:0 0 1rem .35rem;border-bottom:1px solid var(--line)}
 .downloads h3{font:700 1.7rem/1.15 var(--display)}.downloads p{overflow-wrap:anywhere}
 .terminal a:focus-visible{display:block;outline-offset:-4px}.article figure a{display:block;width:fit-content;max-width:100%}

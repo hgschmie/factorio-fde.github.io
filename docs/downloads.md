@@ -6,7 +6,7 @@ next_title: "Install the plugins and connect Factorio"
 next_label: "Installation guide"
 ---
 
-**Tested platform** FDE has been tested only on macOS with Apple silicon. The companion analyzer runs natively on arm64. See the [supported platform and limitations](overview.html#limitations).
+**Tested platform** FDE has been tested only on macOS with Apple silicon. The companion analyzer contains binaries for macOS, Windows and Linux for arm64 and x86_64. See the [supported platform and limitations](overview.html#limitations).
 {: .note}
 
 ## Install the IntelliJ plugins
@@ -20,28 +20,26 @@ Open **Settings → Plugins → Marketplace**, search for LSP4IJ by Red Hat and 
 ### 2. EmmyLua2 with the FDE analyzer
 {: #emmylua}
 
-This companion ZIP supplies the Lua editor integration and the matching language server for macOS arm64. Keep the archive intact for installation from disk.
+This companion ZIP supplies the Lua editor integration and a language server selected for your platform. The customized analyzer ships on Apple silicon and both Linux architectures. Keep the archive intact for installation from disk.
 
-[Download IntelliJ-EmmyLua2-0.30.0-223.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.0/IntelliJ-EmmyLua2-0.30.0-223.zip)
+[IntelliJ-EmmyLua2-0.30.0-226.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.1/IntelliJ-EmmyLua2-0.30.0-226.zip)
 
 ### 3. Factorio Development Environment
 {: #fde}
 
 The FDE ZIP adds mod projects, the Factorio toolchain, debugging, profiling and packaging to IntelliJ IDEA.
 
-[Download intellij-factorio-1.0.0.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.0/intellij-factorio-1.0.0.zip)
+[intellij-factorio-1.0.1.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.1/intellij-factorio-1.0.1.zip)
 
-[1.0.0 release notes](https://github.com/hgschmie/intellij-factorio/releases/tag/v1.0.0) · [SHA-256 checksums](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.0/SHA256SUMS) · [EmmyLua license notices](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.0/EmmyLua-NOTICES.txt) · [All releases](https://github.com/hgschmie/intellij-factorio/releases).
+[SHA-256 checksums](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.1/SHA256SUMS) · [Release notes](changelog.html)
 
-## Standalone Lua analyzer
+[Source code (ZIP)](https://github.com/hgschmie/intellij-factorio/archive/refs/tags/v1.0.1.zip) · [Source code (tar.gz)](https://github.com/hgschmie/intellij-factorio/archive/refs/tags/v1.0.1.tar.gz)
 
-For a different language-server client, choose the macOS arm64 `emmylua_ls` archive. IntelliJ users get this same server inside the EmmyLua2 companion.
-
-[Download emmylua_ls-macos-arm64.tar.gz](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.0/emmylua_ls-macos-arm64.tar.gz)
+[All releases](https://github.com/hgschmie/intellij-factorio/releases)
 
 ## Example mods
 
 - [FDE Hand Crank 0.1.0](examples/fde-hand-crank_0.1.0.zip) is a playable Factorio 2.1 mod. [Extract it for editing](guides/import.html#zip) or [build it from scratch](guides/first-mod.html).
 - [Two-mod workshop](examples/two-mods.zip) contains two source folders. [Extract and connect both modules](guides/two-mods.html#example) to follow a Lua call across mods.
 
-FDE is distributed under the [MIT License]({{ site.license_url }}). The companion release includes separate license notices for its bundled components.
+FDE is distributed under the [MIT License]({{ site.license_url }}).

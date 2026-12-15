@@ -29,7 +29,7 @@ if version then
 end
 ```
 
-This setting applies to `table<K, V>` and anonymous index signatures such as `{[string]: string}`. A declared, required named field keeps its declared type. Iterating using `pairs` yields values from entries that exist. Assigning `nil` removes an entry. Arrays have a separate setting, `strict.arrayIndex`. [Configuration at the packaged revision](https://github.com/hgschmie/emmylua-analyzer-rust/blob/4917ce6c760a609241131de0a498289f7f75d7ba/docs/config/emmyrc_json_EN.md#strict).
+This setting applies to `table<K, V>` and anonymous index signatures such as `{[string]: string}`. A declared, required named field keeps its declared type. Iterating using `pairs` yields values from entries that exist. Assigning `nil` removes an entry. Arrays have a separate setting, `strict.arrayIndex`. [Configuration at the packaged revision](https://github.com/hgschmie/emmylua-analyzer-rust/blob/4eed71eb16c88244358dbf2ba83cf70c81bb6821/docs/config/emmyrc_json_EN.md#strict).
 
 ### `diagnostics.disable.unused-self` - Suppress unused implicit self
 
@@ -43,7 +43,7 @@ A colon method such as `function Counter:reset()` has an implicit `self`. To kee
 }
 ```
 
-For one method, put `---@diagnostic disable-next-line: unused-self` immediately above its declaration. An explicit parameter named `self` in `function Counter.reset(self)` still uses the ordinary `unused` diagnostic. Disabling the parent `unused` suppresses both. [Diagnostic reference at the packaged revision](https://github.com/hgschmie/emmylua-analyzer-rust/blob/4917ce6c760a609241131de0a498289f7f75d7ba/docs/emmylua_doc/annotations_EN/diagnostic.md#unused-variables-and-implicit-self).
+For one method, put `---@diagnostic disable-next-line: unused-self` immediately above its declaration. An explicit parameter named `self` in `function Counter.reset(self)` still uses the ordinary `unused` diagnostic. Disabling the parent `unused` suppresses both. [Diagnostic reference at the packaged revision](https://github.com/hgschmie/emmylua-analyzer-rust/blob/4eed71eb16c88244358dbf2ba83cf70c81bb6821/docs/emmylua_doc/annotations_EN/diagnostic.md#unused-variables-and-implicit-self).
 
 ### Define properties whose getter and setter accept different types
 
@@ -58,7 +58,7 @@ When writing a library definition, declare a pair of fields with the same name. 
 ---@field (write) item? string|ItemHandle
 ```
 
-Code using a `Slot` can assign `slot.item = "coal"`. A later read has type `ItemHandle?`.  [EmmyLua2 field syntax and examples](https://github.com/hgschmie/emmylua-analyzer-rust/blob/4917ce6c760a609241131de0a498289f7f75d7ba/docs/emmylua_doc/annotations_EN/field.md#different-read-and-write-types).
+Code using a `Slot` can assign `slot.item = "coal"`. A later read has type `ItemHandle?`.  [EmmyLua2 field syntax and examples](https://github.com/hgschmie/emmylua-analyzer-rust/blob/4eed71eb16c88244358dbf2ba83cf70c81bb6821/docs/emmylua_doc/annotations_EN/field.md#different-read-and-write-types).
 
 ## EmmyLua2 in IntelliJ IDEA
 {: #emmylua2}
@@ -67,8 +67,12 @@ Code using a `Slot` can assign `slot.item = "coal"`. A later read has type `Item
 
 **Leave game-specific settings with FDE.** FDE supplies Lua 5.2, the game API definitions, module roots and `__mod-name__` imports. To add another mod as a dependency, use **Tools → Factorio → Configure Factorio Project… → Mod Modules → Edit Module Overrides…**. Put diagnostics, completion and hint preferences in the mod’s analyzer configuration.
 
+For standalone Lua debugging on Linux, the companion includes EmmyLuaDebugger 1.9.2 for x86_64 and arm64. On arm64, stopping the listener before its first client connects can hang. FDE’s Factorio run configuration uses the game’s native debug adapter.
+
 ## Factorio Modding Tool Kit (FMTK)
 {: #fmtk}
+
+Run `node "$FDE_PLUGIN/fmtk/fmtk-cli.js" --version` from an extracted FDE installation to print `2.2.0-15`. The `version` subcommand increments a mod’s version.
 
 ### Generate definitions for the patched analyzer
 

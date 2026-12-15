@@ -7,7 +7,7 @@ next_title: "Create your first Factorio mod"
 
 ## What you need
 
-- **IntelliJ IDEA 2026.2 or newer** [Download the unified IntelliJ IDEA installer](https://www.jetbrains.com/idea/download/). The free tier is sufficient for FDE.
+- **IntelliJ IDEA 2026.2 or 2026.3** [Download the unified IntelliJ IDEA installer](https://www.jetbrains.com/idea/download/). The free tier is sufficient for FDE.
 - **A local Factorio 2.1 installation.** FDE only supports Factorio 2.1. [Download it from the homepage](https://www.factorio.com/download) or use the Steam installation.
 - **Node.js 22.7 or newer.** FDE runs the bundled Factorio Modding Tool Kit (FMTK) with your Node executable. On macOS, [install with Homebrew](https://brew.sh/).
 
@@ -18,8 +18,8 @@ next_title: "Create your first Factorio mod"
 | Plugin | Where to get it |
 | --- | --- |
 | LSP4IJ | Install the official Red Hat plugin from [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/23257-lsp4ij). FDE was tested with 0.30.3. |
-| EmmyLua2 | Install from [the release page](https://github.com/hgschmie/intellij-factorio/releases/latest) |
-| Factorio Development Environment | Install from [the release page](https://github.com/hgschmie/intellij-factorio/releases/latest) |
+| EmmyLua2 | [IntelliJ-EmmyLua2-0.30.0-226.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.1/IntelliJ-EmmyLua2-0.30.0-226.zip) |
+| Factorio Development Environment | [intellij-factorio-1.0.1.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.1/intellij-factorio-1.0.1.zip) |
 
 ## Install from disk
 

@@ -10,7 +10,7 @@ See [the change log](changelog.html) for dependency versions and patch status fo
 
 ## Limitations
 
-- **FDE has only been tested on macOS 27 on Apple silicon (arm64)**. It is the only platform I use and test on. I expect it to "mostly work" on Linux or Windows , but I don't use either platform for FDE. If you want to test it, I'm happy to look at reports or make changes to support those platforms. The IntelliJ EmmyLua plugin contains ARM64 and x86_64 binaries for macOS, Windows and Linux for the analyzer and the debugger.
+- **FDE has only been tested on macOS 27 on Apple silicon (arm64)**. It is the only platform I use and test on. I expect it to "mostly work" on Linux or Windows , but I don't use either platform for FDE. If you want to test it, I'm happy to look at reports or make changes to support those platforms. EmmyLua2 226 ships the customized analyzer for Apple silicon and Linux x86_64 and arm64. The Linux analyzers ran in glibc containers. Intel macOS and both Windows architectures use upstream analyzer 0.25.1.
 - **Factorio 2.1** is the only supported game version. I don't plan to support earlier versions. Upgrading Factorio is free. If you want to develop for Factorio 2.0 or earlier, [FMTK](https://github.com/justarandomgeek/vscode-factoriomod-debug) is an option.
 - **FDE requires the patched EmmyLua2 IntelliJ plugin.** I don't plan to add support for LuaLS. Everything is available from the [downloads page](downloads.html).
 
