@@ -2,6 +2,10 @@
 title: Changelog
 ---
 
+## Unreleased
+
+- FDE locates the API definitions in the installation’s `doc-html` folder when the Windows or Linux executable is under `bin/x64`.
+
 ## Version 1.0.2 - December 15th, 2026
 
 ### Changes
