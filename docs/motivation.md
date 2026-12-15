@@ -28,7 +28,8 @@ Enter AI in 2026. The most important shift in AI, to me, is not "we will all be 
 
 The world of **Software for an audience of one**.
 
-When I started tinkering with software, there was no Internet (heck, there were no BBSes. You may have shared software on floppy disk or cassette tape with your direct community locally *IF* they were hacking with the same computer that you did.
+When I started tinkering with software, there was no Internet. Heck, there were no BBSes. You may have shared software on floppy disk or cassette tape with your direct community locally *IF* they were hacking with the same computer that you did.
+
 If you had [something more exotic](https://de.wikipedia.org/wiki/Moppel), you were in a community of one. And you wrote all the software that you were using yourself. Which was easy, because the most complex software may hit 8KB (that is not a typo). And was written in Assembler.
 
 AI brings this experience back. Obviously at a very different level. Modern software is a million (literally) times more complex and is often composed of existing libraries and tools.
@@ -37,7 +38,7 @@ _But I can build software for an audience of one again - Myself._
 
 ## FDE is "Software for an Audience of One"
 
-I am sharing it on github, because there may be someone out there that finds FDE useful and want to give it a try. Go ahead, it is MIT licensed for exactly that reason.
+I am sharing it [on github](https://github.com/hgschmie/intellij-factorio), because there may be someone out there that finds FDE useful and want to give it a try. Go ahead, it is MIT licensed for exactly that reason.
 
 But FDE was built just for me. Every time there was an itch, I had AI scratch it. I have read some of the patches but none of the core code for the IDE plugins. If I did not like something (layout, position in the IDE), I told AI "change this" and it did.
 

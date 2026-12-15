@@ -7,18 +7,28 @@
   {% if page.description %}<meta name="description" content="{{ page.description | escape }}">{% endif %}
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/footer.css' | relative_url }}">
-  <link rel="icon" href="{{ '/assets/favicon.png' | relative_url }}">
+  {% if content contains '<pre' %}<script defer src="{{ '/assets/code.js' | relative_url }}"></script>{% endif %}
+  {% include favicons.html %}
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header><div class="wrap bar">
-    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Factorio Development Environment home"><span class="mark" aria-hidden="true"></span><strong>FDE</strong><span class="edition">Documentation</span></a>
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Factorio Development Environment home">
+      {% include logo.html %}
+      <strong>FDE</strong><span class="edition">Documentation</span>
+    </a>
     <nav class="topnav" aria-label="Main navigation">
-      <a href="{{ '/' | relative_url }}#guides">Guides</a>
+      <a href="{{ '/motivation.html' | relative_url }}"{% if page.url == '/motivation.html' %} aria-current="page"{% endif %}>Why I built FDE</a>
+      <a href="{{ '/overview.html' | relative_url }}"{% if page.url == '/overview.html' %} aria-current="page"{% endif %}>Feature overview and limitations</a>
+      <a href="{{ '/guides.html' | relative_url }}"{% if page.url == '/guides.html' %} aria-current="page"{% endif %}>Guides</a>
       <a href="{{ '/guides/downloads.html' | relative_url }}">Downloads</a>
       <a href="{{ '/patches.html' | relative_url }}">Patch dashboard</a>
     </nav>
-  </div></header>
+  </div>
+  <div class="github-corner">
+    <a href="https://github.com/hgschmie/intellij-factorio">Fork me on GitHub</a>
+  </div>
+  </header>
   {{ content }}
   {% include footer.html %}
 </body>

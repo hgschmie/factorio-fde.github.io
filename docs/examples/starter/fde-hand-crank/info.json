@@ -1,0 +1,11 @@
+{
+  "name": "fde-hand-crank",
+  "version": "0.1.0",
+  "title": "FDE Hand Crank",
+  "author": "FDE documentation",
+  "description": "Charge an accumulator by hand.",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.0"
+  ]
+}

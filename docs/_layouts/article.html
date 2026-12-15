@@ -5,7 +5,17 @@ layout: default
   <aside class="sidebar"><nav aria-label="Guide navigation">
     <h2>Documentation</h2>
     {% for item in site.data.navigation %}
-    <a href="{{ item.path | relative_url }}"{% if page.url == item.path %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
+      {% if item.children %}
+        {% assign current_child = item.children | where: "path", page.url %}
+        <details{% if page.url == item.path or current_child.size > 0 %} open{% endif %}>
+          <summary>{{ item.title | escape }}</summary>
+          {% for child in item.children %}
+          <a href="{{ child.path | relative_url }}"{% if page.url == child.path %} aria-current="page"{% endif %}>{{ child.title | escape }}</a>
+          {% endfor %}
+        </details>
+      {% else %}
+        <a href="{{ item.path | relative_url }}"{% if page.url == item.path %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
+      {% endif %}
     {% endfor %}
     <a href="https://github.com/hgschmie/intellij-factorio/issues">Report a plugin issue</a>
   </nav></aside>

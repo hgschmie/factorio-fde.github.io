@@ -94,6 +94,9 @@ def main():
             parser.error(f"Dashboard renderer changed at {before!r}")
         rendered = rendered.replace(before, after, 1)
 
+    adapt_once('<span class="mark" aria-hidden="true">↗</span>', '{% include logo.html %}')
+    adapt_once('.mark{display:grid;place-items:center;width:29px;height:29px;background:var(--accent);color:white;border-radius:7px;font-size:18px}',
+               '.brand img{flex:none}')
     adapt_once('<a href="FIX_INVENTORY.md">Canonical inventory ↗</a>', '<a href="./">FDE documentation</a>')
     adapt_once('<a href="fix-dashboard/README.md">About this view ↗</a>', '<a href="guides/analysis.html">Lua analyzer changes</a>')
     adapt_once('<a href="FIX_INVENTORY.md">the canonical inventory</a>', '<a href="guides/analysis.html#all-patches">the analyzer patch list</a>')
@@ -105,7 +108,7 @@ def main():
     adapt_once('</span></footer>', '</span></div>')
     adapt_once('<p class="lede">Every fix, from first implementation to upstream resolution.<br>Explore current work and the history behind it.</p>',
                '<div class="lede">{{ content }}</div>')
-    adapt_once("</head>", '<link rel="stylesheet" href="{{ \'/assets/footer.css\' | relative_url }}">\n</head>')
+    adapt_once("</head>", '{% include favicons.html %}\n<link rel="stylesheet" href="{{ \'/assets/footer.css\' | relative_url }}">\n</head>')
     adapt_once("</body>", "{% include footer.html %}\n</body>")
     if re.search(r'(?:/Users/|\.\./memory/|href="(?:FIX_INVENTORY|fix-dashboard/))', rendered + data):
         parser.error("A workspace-only path remains in the public dashboard")

@@ -1,0 +1,4 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+  Features:
+    - Charge a nearby accumulator by hand and craft one from a single piece of wood.

@@ -28,6 +28,7 @@ There are a number of patches applied to all of those that will be slowly funnel
 ### Core FDE
 
 - Uses IntelliJ's native Project, Problems, Run, Debug and Profiler windows.
+- Add a single mod as an IntelliJ module. [Create a mod from scratch](guides/first-mod.html) or [clone and import an existing mod](guides/import.html).
 - Manage several Factorio mods as modules in one project, each with its own dependencies and analyzer configuration. [Set up a multi-mod project](guides/workspace.html).
 - Run and debugging using the IntelliJ configurations through the Debug Adapter Protocol (DAP). Capture profiling information and navigate from a slow call to its source. [Debugging](guides/debug.html) · [Profiling](guides/profile.html).
 - Build a mod ZIP, prepare a release and publish it to the Factorio Mod Portal using the bundled FMTK CLI. [Package a mod](guides/package.html).

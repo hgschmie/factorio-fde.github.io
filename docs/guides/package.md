@@ -1,7 +1,7 @@
 ---
 title: "Package a mod"
 description: "Build a Factorio mod ZIP from the selected module and inspect it locally before sharing a release."
-next_url: "/#guides"
+next_url: "/guides.html"
 next_title: "Back to all guides"
 next_label: "Documentation"
 ---
@@ -9,6 +9,10 @@ next_label: "Documentation"
 FDE runs the packaging commands from its bundled, patched [Factorio Modding Tool Kit (FMTK)](https://github.com/hgschmie/vscode-factoriomod-debug/commit/73d44dcd4d0d128a51947393c71c55c632806722).
 
 For default IDE-file exclusions and an example of an explicit package extra, see [the FMTK usage guide](toolchain.html#fmtk).
+
+## Package one mod
+
+For [FDE Hand Crank](first-mod.html), select its `info.json` and choose **Tools → Factorio → Build Mod ZIP**. The default output is `fde-hand-crank_0.1.0.zip` in the mod folder. Copy it into a separate test mod directory to try the packaged version on its own.
 
 ## Build the workshop ZIPs
 

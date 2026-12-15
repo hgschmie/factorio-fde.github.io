@@ -39,4 +39,9 @@ For a different language-server client, choose the macOS arm64 `emmylua_ls` arch
 
 [Download emmylua_ls-macos-arm64.tar.gz](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.0/emmylua_ls-macos-arm64.tar.gz)
 
+## Example mods
+
+- [FDE Hand Crank 0.1.0](../examples/fde-hand-crank_0.1.0.zip) is a playable Factorio 2.1 mod. [Extract it for editing](import.html#zip) or [build it from scratch](first-mod.html).
+- [Two-mod workshop](../examples/workshop.zip) contains two source folders. [Extract and connect both modules](workspace.html#example) to follow a Lua call across mods.
+
 FDE is distributed under the [MIT License]({{ site.license_url }}). The companion release includes separate license notices for its bundled components.
