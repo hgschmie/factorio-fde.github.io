@@ -3,8 +3,6 @@ title: "Lua analyzer improvements"
 description: "How FDE’s companion analyzer handles guards, API properties and Lua return values, with a complete list of the maintained patches."
 ---
 
-The EmmyLua2 companion includes FDE’s build of the EmmyLua analyzer. It carries changes for Lua patterns found in real mods. FDE 1.0.0 ships companion build **0.30.0-223**. This release was checked against [upstream main on December 9, 2026](https://github.com/EmmyLuaLs/emmylua-analyzer-rust/commit/a8bea03d94cc6c0f8cad9105f92aa68e229e6c76). [Packaged analyzer source](https://github.com/hgschmie/emmylua-analyzer-rust/commit/4917ce6c760a609241131de0a498289f7f75d7ba) · [Upstream analyzer](https://github.com/EmmyLuaLs/emmylua-analyzer-rust).
-
 For settings, annotation syntax and examples, see [Using FDE’s patched tools](toolchain.html#analyzer).
 
 ## What changes while editing a mod?

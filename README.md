@@ -17,10 +17,10 @@ The shared header and patch dashboard use Terminal Gear from `docs/assets/termin
 | When this changes | Update these source files in `docs/` |
 | --- | --- |
 | FDE features or limitations | `overview.md`, the summary in `index.md` and the affected walkthrough under `guides/`. |
-| Mod creation, import or module setup | Check `guides/first-mod.md` against the released `FactorioWizard` and `ModSkeleton`, `guides/import.md` against `FactorioImport` and `ModDiscovery`, and `guides/workspace.md` for cross-mod dependencies. Keep the single-mod path first in `guides/install.md`, `index.md`, `overview.md` and `_data/navigation.yml`. |
+| Mod creation, import or module setup | Check `guides/first-mod.md` against the released `FactorioWizard` and `ModSkeleton`, `guides/import.md` against `FactorioImport` and `ModDiscovery`, and `guides/two-mods.md` for cross-mod dependencies. Keep the single-mod path first in `guides/install.md`, `index.md`, `overview.md` and `_data/navigation.yml`. |
 | A control or default in IntelliJ’s Factorio Development Environment settings | `guides/settings.md`. Check labels, defaults and module inheritance against the released plugin. |
 | Game launch, native debugger, profiler, packaging or portal actions | `guides/debug.md`, `guides/profile.md` or `guides/package.md`, including screenshots and workshop steps. |
-| FDE or EmmyLua2 downloads, official LSP4IJ version, prerequisites or validated platforms | `guides/downloads.md`, `guides/install.md`, `overview.md` and the version or platform in `index.md`. |
+| FDE or EmmyLua2 downloads, official LSP4IJ version, prerequisites or validated platforms | `guides/downloads.md`, `guides/install.md`, `overview.md` and the version in `index.md`. Add each release to `changelog.md` using its published artifacts and pinned revisions. |
 | A user-facing analyzer setting, annotation, EmmyLua2 setting, FMTK CLI option or packaging default | `guides/toolchain.md`. Verify names, defaults and examples against the shipped revisions. |
 | Analyzer behavior or a different packaged analyzer | The release comparison, source links and examples in `guides/analysis.md` and `guides/toolchain.md`. |
 | Bundled FMTK revision or responsibilities | The FMTK credit and pinned source links in `index.md`, `guides/package.md` and `guides/toolchain.md`. |
@@ -49,11 +49,11 @@ The exporter writes the public records to `docs/_data/patches.json` and the inte
 
 Capture the real IntelliJ IDEA window on macOS in an isolated profile with the relevant plugins and the two-mod workshop. Capture a paused game and an evaluated expression for the debugger, and open a real recording for the profiler. Inspect the full-size image for personal path prefixes, including paths in the project tree and dialog fields. Blur those prefixes in the image itself before committing it. Keep the project names and useful path suffixes legible. Store the resulting WebP under `docs/assets/`, update the image dimensions, alt text and caption on the page, and check legibility on a narrow screen.
 
-The 1.0.0 screenshots used IDEA 2026.3.1 with the free feature set, FDE 0.9.11-dev, EmmyLua2 0.30.0-223 and LSP4IJ 0.30.3. The workshop debugger ran Factorio 2.1.27. Update this record with the next capture.
+The 2026-12-14 screenshots used IntelliJ IDEA 2026.3.1 with the free feature set, FDE 1.0.0, EmmyLua2 0.30.0-223 and LSP4IJ 0.30.3. Use `two-mods` for both the project folder and the run configuration. The debugger ran Factorio 2.1.27 with the two mods from the example ZIP. The profiler displayed an existing recording of `fmtk-probe`. Update this record with the next capture.
 
-The single-mod tutorial uses original Lua in `docs/examples/starter/fde-hand-crank/`. Keep the Lua and locale listings in `guides/first-mod.md` identical to those files. Wrap Lua containing double braces in Liquid raw tags. Check the [GitHub import example](https://github.com/hgschmie/factorio-ai-extended-underground-pipes) for changes to its internal name, game version or startup log. The advanced example lives under `docs/examples/workshop/`.
+The single-mod tutorial uses original Lua in `docs/examples/starter/fde-hand-crank/`. Keep the Lua and locale listings in `guides/first-mod.md` identical to those files. Wrap Lua containing double braces in Liquid raw tags. Check the [GitHub import example](https://github.com/hgschmie/factorio-ai-extended-underground-pipes) for changes to its internal name, game version or startup log. The advanced example lives under `docs/examples/two-mods/`.
 
-Rebuild both archives with `python3 scripts/package-example.py`. Run `python3 -m zipfile -t` on each ZIP and keep the sources, ZIPs and walkthroughs together. Hand Crank has one versioned mod folder and can run directly from its ZIP. A version bump requires updating the download links. Extract `workshop.zip` before testing its two mod folders. Use a separate test mod directory for each example. Check Hand Crank for 100 and 200 kJ after two presses and the workshop for counts 1 and 2.
+Rebuild both archives with `python3 scripts/package-example.py`. Run `python3 -m zipfile -t` on each ZIP and keep the sources, ZIPs and walkthroughs together. Hand Crank has one versioned mod folder and can run directly from its ZIP. A version bump requires updating the download links. Extract `two-mods.zip` before testing its two mod folders. Use a separate test mod directory for each example. Check Hand Crank for 100 and 200 kJ after two presses and the workshop for counts 1 and 2.
 
 ## Preview and publish
 

@@ -28,7 +28,7 @@ next_title: "Create your first Factorio mod"
 3. Apply the changes and restart the IDE when prompted. Under **Settings → Plugins → Installed**, check that all plugins are enabled and that the versions match.
 
 {% include figure.html
-   file="install-menu.webp" width="1560" height="471"
+   file="install-menu.webp" width="1780" height="467"
    alt="Plugins settings in IntelliJ on macOS with the gear menu open and Install Plugin from Disk visible"
    caption="The gear next to the Plugins search field opens **Install Plugin from Disk…**. Use it for each downloaded ZIP." %}
 
@@ -40,7 +40,7 @@ next_title: "Create your first Factorio mod"
 4. Keep **Services** on **Automatic**, apply, then run **Tools → Factorio → Check Factorio Toolchain**. The Factorio tool window shows the results. If necessary, correct the settings, then choose **Regenerate Factorio API Definitions**. This is also necessary after a game update.
 
 {% include figure.html
-   file="toolchain.webp" width="1600" height="671"
+   file="toolchain.webp" width="1600" height="649"
    alt="Factorio settings in IntelliJ with the Node and Factorio executables and automatically detected API docs"
    caption="Configure these paths once for the project. All its Factorio modules share the toolchain." %}
 
@@ -55,4 +55,4 @@ Check your IDEA build under **Help → About** and the plugin dependencies under
 
 ## Add your first module
 
-[Create a mod from scratch](first-mod.html) or [import an existing mod from GitHub or a ZIP](import.html). Both start with one mod in one IntelliJ module. Once that works, the [advanced workshop](workspace.html) connects two mods.
+[Create a mod from scratch](first-mod.html) or [import an existing mod from GitHub or a ZIP](import.html). Both start with one mod in one IntelliJ module. Once that works, the [advanced workshop](two-mods.html) connects two mods.

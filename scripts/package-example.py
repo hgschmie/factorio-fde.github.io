@@ -23,4 +23,4 @@ def package(folder, root):
 starter = examples / "starter" / "fde-hand-crank"
 info = json.loads((starter / "info.json").read_text(encoding="utf-8"))
 package(starter, f"{info['name']}_{info['version']}")
-package(examples / "workshop", "workshop")
+package(examples / "two-mods", "two-mods")

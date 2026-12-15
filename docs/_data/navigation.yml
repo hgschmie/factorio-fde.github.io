@@ -4,6 +4,10 @@
   path: /motivation.html
 - title: Install and configure
   path: /guides/install.html
+- title: Factorio project settings
+  path: /guides/settings.html
+- title: Using FDE’s patched tools
+  path: /guides/toolchain.html
 - title: Guides
   path: /guides.html
   children:
@@ -11,19 +15,17 @@
       path: /guides/first-mod.html
     - title: Import an existing mod
       path: /guides/import.html
-    - title: Advanced multi-mod workshop
-      path: /guides/workspace.html
-    - title: Factorio project settings
-      path: /guides/settings.html
+    - title: Use dependent mods
+      path: /guides/two-mods.html
     - title: Debug a running mod
       path: /guides/debug.html
     - title: Profile Lua execution
       path: /guides/profile.html
     - title: Package a mod
       path: /guides/package.html
-- title: Using FDE’s patched tools
-  path: /guides/toolchain.html
 - title: Lua analyzer improvements
   path: /guides/analysis.html
+- title: Changelog
+  path: /changelog.html
 - title: Downloads
   path: /guides/downloads.html

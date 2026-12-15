@@ -19,8 +19,8 @@ To capture startup too, choose **Profile with Factorio Lua** from the Profile me
 **Flame Graph** shows which call paths consumed the most recorded time. Select a wide frame, then switch to **Call Tree** for its callers and callees or **Method List** to compare functions. Use **Modules: All** to focus the views on one mod. Choose a Lua source location to navigate back to the code.
 
 {% include figure.html
-   file="flame-graph.webp" width="2020" height="479"
+   file="flame-graph.webp" width="2020" height="588"
    alt="IntelliJ Profiler displaying a native Factorio Lua recording in Flame Graph, alongside the Call Tree and Method List tabs"
-   caption="A native Lua recording open in IntelliJ. Select a frame to inspect a call, or use **Modules** to narrow the view." %}
+   caption="This saved Lua recording shows the `fmtk-probe` mod. Select a frame to inspect a call, or use **Modules** to narrow the view." %}
 
 Choose **Tools → Factorio → Open Factorio Profile…** to revisit a saved `.cpuprofile`. The unified free IDE exposes the common Profiler UI used by FDE. On an IDE distribution without that component, FDE can still save and reveal the snapshot file.

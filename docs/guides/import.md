@@ -1,7 +1,7 @@
 ---
 title: "Import an existing mod"
 description: "Attach a GitHub checkout or an extracted mod to an IntelliJ project. FDE reads the existing info.json and leaves the mod’s source files in place."
-next_url: "/guides/workspace.html"
+next_url: "/guides/two-mods.html"
 next_title: "Advanced workshop · Connect two mods"
 ---
 
