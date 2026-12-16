@@ -2,10 +2,14 @@
 title: Changelog
 ---
 
-## Unreleased
+## Version 1.1.1 - Unreleased
 
-- FDE locates the API definitions in the installation’s `doc-html` folder when the Windows or Linux executable is under `bin/x64`.
-- Switch between named Factorio installations with separate executables, API docs, game data and user data folders. FDE can detect Steam and standalone installations. Projects and imported mod modules inherit the default or can select another installation. Node, FMTK CLI and Command PATH are shared across the IDE.
+### Changes
+
+- Switch between named Factorio installations. FDE can detect Steam and standalone installations. Each installation has its own executable, API docs, game data folder and Factorio home.
+- Projects inherit the IDE’s default installation. Newly imported mod modules inherit the project’s selection. You can choose a different installation for a project or module. Node, FMTK CLI and Command PATH are shared across the IDE.
+- On Windows and Linux, FDE finds the API definitions in the installation’s `doc-html` folder when the executable is under `bin/x64`.
+- When you debug the Steam edition, FDE supplies Factorio’s Steam app ID so the IDE stays connected to the game.
 
 ## Version 1.0.2 - December 15th, 2026
 
