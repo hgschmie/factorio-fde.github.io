@@ -7,28 +7,28 @@ next_title: "Profile Lua execution"
 
 ## Prepare a test game
 
-Use a spare save or start a new map. For the [workshop example](two-mods.html#example), pass the extracted `two-mods` directory as the game’s mod directory. It contains both mod folders. Enable **Signal Workshop** and **Workshop Library** in Factorio’s Mods screen, apply, and load the test map.
+Use a spare save or start a new map. For the [two-mod example](two-mods.html#run-both-mods), check that both mods have green badges in the Project view and use the same Factorio installation. Enable **Signal Workshop** and **Workshop Library** in Factorio’s Mods screen and apply.
 
 ## Create the launch configuration
 
 1. Choose **Run → Edit Configurations… → Add New Configuration (+) → Factorio**. Name it **two-mods**.
-2. Choose **signal-workshop** as the **Mod module** and select your Factorio executable. Set **Mod directory** to the parent `two-mods` folder. This field is passed to the game as `--mod-directory`.
+2. Choose **signal-workshop** as the **Mod module**. Leave **Factorio installation** on **Use module or project installation** and **Mod directory** blank. FDE uses the `mods` folder in that installation’s Factorio home.
 3. Choose a **Save ZIP** to load at launch, or leave it empty and load a map in-game. If you maintain a separate Factorio test profile, point **Config file** at its `config.ini`. A separate `write-data` directory keeps test saves and settings together.
-4. Apply, then start **Debug ‘two-mods’**. FDE launches Factorio’s native debug adapter. The **Console** tab shows game output.
+4. Apply the configuration. Set the breakpoint described below, then start **Debug ‘two-mods’**. FDE launches Factorio’s native debug adapter. For Steam installations, FDE supplies the Steam app ID automatically. The **Console** tab shows game output.
 
 {% include figure.html
-   file="launch-fields.webp" width="1300" height="660"
-   alt="IntelliJ’s two-mods launch configuration with signal-workshop selected and the two-mods folder set as the mod directory"
-   caption="Point Mod directory at the two-mods folder so Factorio finds both mods. Keep the test save outside that folder." %}
+   file="launch-fields.webp" width="1300" height="590"
+   alt="The two-mods configuration inherits the installation from signal-workshop and leaves Mod directory blank, with a test save and config.ini selected"
+   caption="The save and config file are optional. Overriding **Factorio installation** or **Mod directory** affects this run only. Project badges still describe the module’s installation." %}
 
 ## Inspect the module as it loads
 
 To pause without typing a command in-game, put a breakpoint on the line beginning `commands.add_command` before starting the debugger. When Factorio loads the save, the `require` on the preceding line has already returned. Expand `counter` under **Threads & Variables → Locals** to see the imported function.
 
 {% include figure.html
-   file="breakpoint.webp" width="2080" height="1376"
+   file="breakpoint.webp" width="2160" height="1350"
    alt="IntelliJ paused at commands.add_command in control.lua with the current stack frame and counter local visible"
-   caption="Factorio 2.1.27 paused on line 3 of `signal-workshop/control.lua`. The debugger shows the active mod and the locals in its Lua frame." %}
+   caption="Factorio 2.1.28 paused on line 3 of `signal-workshop/control.lua`. The local `counter` table contains the `next` function from the linked library." %}
 
 ## Pause in the counter
 
@@ -38,12 +38,15 @@ To pause without typing a command in-game, put a breakpoint on the line beginnin
 
 ## Evaluate Lua in the paused frame
 
-In the Debug window, select the command handler frame and open **Lua REPL**, marked with the FDE Terminal Gear. Enter `previous + 1` and press Enter. At the first breakpoint the result is `1`. Expand table results to inspect their fields. Resuming or stepping clears the old results because their runtime references belong to the paused frame.
+In the Debug window, open **Lua REPL**, marked with the FDE Terminal Gear. At the registration breakpoint on line 3, enter `counter.next(41)` and press Enter. At the breakpoint inside the command handler, try `previous + 1`. On the first call in a fresh save the result is `1`. Expand table results to inspect their fields. Resuming or stepping clears the old results because their runtime references belong to the paused frame.
 
 {% include figure.html
    file="lua-repl.webp" width="2000" height="619"
    alt="The Lua REPL in the two-mods debug session shows counter.next(41) returning 42"
    caption="At the registration breakpoint, `counter.next(41)` returns `42` from the library. At the handler breakpoint you can also inspect `previous`." %}
+
+If you click **Stop** while paused, FDE briefly resumes execution before Factorio exits. Some Lua code can run during that interval. This avoids a [shutdown hang in Factorio](https://forums.factorio.com/viewtopic.php?t=137219).
+{: .note}
 
 <details markdown="1">
 <summary>My breakpoint stays inactive</summary>

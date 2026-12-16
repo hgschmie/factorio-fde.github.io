@@ -6,7 +6,7 @@ next_title: "Install the plugins and connect Factorio"
 next_label: "Installation guide"
 ---
 
-**Tested platform** FDE has been tested only on macOS with Apple silicon. The companion analyzer contains binaries for macOS, Windows and Linux for arm64 and x86_64. See the [supported platform and limitations](overview.html#limitations).
+**Platform coverage** FDE 1.1.1 passed IntelliJ integration tests on macOS with Apple silicon. Windows checks covered Steam launch and mod badges. The companion analyzer includes arm64 and x86_64 binaries for macOS, Windows and Linux. See the [release test results](changelog.html#version-111---december-16th-2026).
 {: .note}
 
 ## Install the IntelliJ plugins
@@ -22,18 +22,18 @@ Open **Settings → Plugins → Marketplace**, search for LSP4IJ by Red Hat and 
 
 This companion ZIP supplies the Lua editor integration and a language server selected for your platform. The customized analyzer ships with binaries for ARM64 and x86_64 on macOS, Windows and Linux.
 
-[IntelliJ-EmmyLua2-0.30.0-228.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.2/IntelliJ-EmmyLua2-0.30.0-228.zip)
+[IntelliJ-EmmyLua2-0.30.0-228.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.1.1/IntelliJ-EmmyLua2-0.30.0-228.zip)
 
 ### 3. Factorio Development Environment
 {: #fde}
 
 The FDE ZIP adds mod projects, the Factorio toolchain, debugging, profiling and packaging to IntelliJ IDEA.
 
-[intellij-factorio-1.0.2.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.2/intellij-factorio-1.0.2.zip)
+[intellij-factorio-1.1.1.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.1.1/intellij-factorio-1.1.1.zip)
 
-[SHA-256 checksums](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.2/SHA256SUMS) · [Release notes](changelog.html)
+[SHA-256 checksums](https://github.com/hgschmie/intellij-factorio/releases/download/v1.1.1/SHA256SUMS) · [Release notes](changelog.html)
 
-[Source code (ZIP)](https://github.com/hgschmie/intellij-factorio/archive/refs/tags/v1.0.2.zip) · [Source code (tar.gz)](https://github.com/hgschmie/intellij-factorio/archive/refs/tags/v1.0.2.tar.gz)
+[Source code (ZIP)](https://github.com/hgschmie/intellij-factorio/archive/refs/tags/v1.1.1.zip) · [Source code (tar.gz)](https://github.com/hgschmie/intellij-factorio/archive/refs/tags/v1.1.1.tar.gz)
 
 [All releases](https://github.com/hgschmie/intellij-factorio/releases)
 

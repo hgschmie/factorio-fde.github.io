@@ -18,7 +18,7 @@ To skip the coding steps, [import the extracted mod](import.html#zip) and jump t
 
 1. Open the project you configured during installation. If you need a project, choose **File → New → Project… → Empty Project** and name it `Mod Lab`.
 2. Choose **File → New → Module…**. Select **Factorio Mod** under **Generators**.
-3. Fill in the fields below. Choose **Next** and set the module name to `fde-hand-crank`. Choose a location so the new module’s folder ends in `test-mods/fde-hand-crank`. Use a new or empty folder.
+3. Fill in the fields below. Choose **Next** and set the module name to `fde-hand-crank`. Create it in a new or empty folder at `<Factorio home>/mods/fde-hand-crank`. On macOS or Linux you can also develop elsewhere and [link the module](import.html#mod-location) after creation.
 4. Finish the wizard. Under **Tools → Factorio → Configure Factorio Project… → Mod Modules**, check that the mod folder ends in `fde-hand-crank`. Leave its dependencies at the defaults.
 
 | Wizard field | Enter |
@@ -31,13 +31,13 @@ To skip the coding steps, [import the extracted mod](import.html#zip) and jump t
 
 {% include figure.html
    file="new-mod.webp" width="1400" height="1166"
-   alt="IntelliJ’s New Project wizard with Factorio Mod selected and the five mod fields visible"
-   caption="Starting a fresh project? **New Project → Factorio Mod** creates the project and its first module together. It uses the same fields as **New Module**." %}
+   alt="New Module wizard with Factorio Mod selected and the fields filled in for FDE Hand Crank on Factorio 2.1"
+   caption="Use `fde-hand-crank` for the folder and mod name. The title **FDE Hand Crank** is what players see in the game." %}
 
 The wizard starts the **mod version** at `0.1.0` in both `info.json` and `changelog.txt`. The **Factorio version** selects the game release. Open the module in the Project window to see the five Lua files, each with a comment about its purpose.
 
 ```text
-test-mods/
+<Factorio home>/mods/
 └── fde-hand-crank/
     ├── info.json
     ├── changelog.txt
@@ -128,8 +128,8 @@ Open `changelog.txt` and replace the words `Initial release.` with a short descr
 ## Run the mod
 {: #run}
 
-1. Open **Run → Edit Configurations…**, click **+** and choose **Factorio**. Name the configuration **Hand Crank**. Select the mod under **Mod module** and choose your Factorio executable.
-2. Set **Mod directory** to `test-mods`, the **parent** of the mod folder. Leave **Save ZIP** empty, apply the configuration and click **Run**.
+1. Check for a [green badge](import.html#mod-location) on the module in the Project window. Open **Run → Edit Configurations…**, click **+** and choose **Factorio**. Name the configuration **Hand Crank** and select `fde-hand-crank` under **Mod module**.
+2. Keep **Use module or project installation** selected. Leave **Mod directory** and **Save ZIP** empty, apply the configuration and click **Run**.
 3. In Factorio, enable **FDE Hand Crank** under **Mods** and apply the change. Start a new freeplay map. Collect one wood from a tree, craft a **Test accumulator** and place it away from power poles.
 4. Stand beside the accumulator, point at it and press **Control + Shift + H**. Look for `Stored energy: 100 kJ`. Press again to see `200 kJ`. You can rebind **Turn the hand crank** in the game’s control settings.
 

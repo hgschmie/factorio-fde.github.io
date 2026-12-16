@@ -10,9 +10,11 @@ See [the change log](changelog.html) for dependency versions and patch status fo
 
 ## Limitations
 
-- **FDE has only been tested on macOS 27 on Apple silicon (arm64)**. It is the only platform I use and test on. I expect it to "mostly work" on Linux or Windows , but I don't use either platform for FDE. If you want to test it, I'm happy to look at reports or make changes to support those platforms. EmmyLua2 228 ships the same customized analyzer on macOS, Linux and Windows for x86_64 and arm64. The analyzer passed protocol tests on Apple silicon, Intel macOS via Rosetta, Linux in Docker and Windows under Wine.
+- **I develop and test FDE on macOS 27 on Apple silicon (arm64)**. There is some limited testing on Windows and the development tests use Linux in docker containers. Test coverage implies that most of the basic functionality works and is reasonable stable. But there are probably sharp corners and platform-specific bugs. If you test it and find problems, please report them; I'm happy to look at reports and fix bugs to support those platforms.
 - **Factorio 2.1** is the only supported game version. I don't plan to support earlier versions. Upgrading Factorio is free. If you want to develop for Factorio 2.0 or earlier, [FMTK](https://github.com/justarandomgeek/vscode-factoriomod-debug) is an option.
-- **FDE requires the patched EmmyLua2 IntelliJ plugin.** I don't plan to add support for LuaLS. Everything is available from the [downloads page](downloads.html).
+- **FDE requires the patched EmmyLua2 IntelliJ plugin.** I don't plan to add support for LuaLS.
+
+Everything is available from the [downloads page](downloads.html).
 
 ## Features
 
@@ -20,6 +22,7 @@ See [the change log](changelog.html) for dependency versions and patch status fo
 
 - Uses IntelliJ's native Project, Problems, Run, Debug and Profiler windows.
 - Add a single mod as an IntelliJ module. [Create a mod from scratch](guides/first-mod.html) or [clone and import an existing mod](guides/import.html).
+- Support development within the mod folder (all platforms) or using symlinks (macOS and Linux only).
 - Manage several Factorio mods as modules in one project, each with its own dependencies and analyzer configuration. [Set up a multi-mod project](guides/two-mods.html).
 - Run and debugging using the IntelliJ configurations through the Debug Adapter Protocol (DAP). Capture profiling information and navigate from a slow call to its source. [Debugging](guides/debug.html) · [Profiling](guides/profile.html).
 - Build a mod ZIP, prepare a release and publish it to the Factorio Mod Portal using the bundled FMTK CLI. [Package a mod](guides/package.html).

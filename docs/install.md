@@ -13,13 +13,14 @@ next_title: "Create your first Factorio mod"
 
 ## Get the plugins
 
+**Upgrading from 1.0.2?** Install just the FDE 1.1.1 ZIP and restart IntelliJ. The EmmyLua2 companion is unchanged.
 {: .note}
 
 | Plugin | Where to get it |
 | --- | --- |
 | LSP4IJ | Install the official Red Hat plugin from [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/23257-lsp4ij). FDE was tested with 0.30.3. |
-| EmmyLua2 | [IntelliJ-EmmyLua2-0.30.0-228.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.2/IntelliJ-EmmyLua2-0.30.0-228.zip) |
-| Factorio Development Environment | [intellij-factorio-1.0.2.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.0.2/intellij-factorio-1.0.2.zip) |
+| EmmyLua2 | [IntelliJ-EmmyLua2-0.30.0-228.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.1.1/IntelliJ-EmmyLua2-0.30.0-228.zip) |
+| Factorio Development Environment | [intellij-factorio-1.1.1.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.1.1/intellij-factorio-1.1.1.zip) |
 
 ## Install from disk
 
@@ -29,20 +30,20 @@ next_title: "Create your first Factorio mod"
 
 {% include figure.html
    file="install-menu.webp" width="1780" height="467"
-   alt="Plugins settings in IntelliJ on macOS with the gear menu open and Install Plugin from Disk visible"
-   caption="The gear next to the Plugins search field opens **Install Plugin from Disk…**. Use it for each downloaded ZIP." %}
+   alt="IntelliJ Plugins settings showing FDE 1.1.1 enabled and Install Plugin from Disk in the gear menu"
+   caption="Use **Install Plugin from Disk…** for each ZIP. If IntelliJ shows **Cannot update plugin**, you can still install the next release from disk." %}
 
 ## Connect Factorio and Node
 
 1. Open an IntelliJ project. For the first tutorial, choose **New Project → Empty Project** and name it `Mod Lab`. In the project, choose **Tools → Factorio → Configure Factorio Project…**.
-2. Set **Node** to your Node executable and **Factorio** to the game executable.
-3. Leave the CLI path empty to use the bundled toolkit. FDE detects the **API docs** folder from the game installation. If detection fails, select the directory containing both `runtime-api.json` and `prototype-api.json`.
+2. Under **IDE Toolchain Defaults**, check the detected **Node** path. Leave **FMTK CLI** empty to use the bundled toolkit.
+3. Choose a Steam or standalone **Installation**. If yours is missing, click **Detect installations** or use **Add…** to name it and select the game executable. Under **Project Defaults**, leave **Installation** on **Use IDE default**.
 4. Keep **Services** on **Automatic**, apply, then run **Tools → Factorio → Check Factorio Toolchain**. The Factorio tool window shows the results. If necessary, correct the settings, then choose **Regenerate Factorio API Definitions**. This is also necessary after a game update.
 
 {% include figure.html
-   file="toolchain.webp" width="1600" height="649"
-   alt="Factorio settings in IntelliJ with the Node and Factorio executables and automatically detected API docs"
-   caption="Configure these paths once for the project. All its Factorio modules share the toolchain." %}
+   file="toolchain.webp" width="1600" height="609"
+   alt="IntelliJ settings with Factorio selected under IDE Toolchain Defaults and Use IDE default selected under Project Defaults"
+   caption="Choose the game once for the IDE. A project can follow that choice or select a different installation." %}
 
 The [Factorio project settings reference](settings.html) covers every field, including the command search path, per-mod overrides, publishing author and debugger display.
 

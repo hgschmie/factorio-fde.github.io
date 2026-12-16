@@ -3,27 +3,47 @@ title: Factorio project settings
 description: Choose the game and toolkit, set defaults for your mods, and configure publishing and debugger output.
 ---
 
-Open **Tools → Factorio → Configure Factorio Project…**. You can also open IntelliJ **Settings** (⌘, on macOS) and search for **Factorio Development Environment**. The settings on this page apply to the current project. Two of them, **Dependencies** and **Package config**, can be overridden for an individual mod.
+Open **Tools → Factorio → Configure Factorio Project…**. You can also open IntelliJ **Settings** (⌘, on macOS) and search for **Factorio Development Environment**. Choose a default game installation for the IDE, then decide which projects and mods should use a different one.
 
-## Toolchain
+## IDE Toolchain Defaults
+{: #toolchain}
+
+These settings apply across projects. FDE looks for Steam and standalone copies of Factorio on first use. Click **Detect installations** to scan again, **Add…** to name a new installation or **Edit…** to change the selected one.
 
 | Setting | What to enter |
 | --- | --- |
 | **Node** | The Node.js executable that runs FMTK. FDE requires Node.js 22.7 or newer. |
-| **Factorio** | The game executable. |
-| **API docs** | Leave blank to detect the documentation from the game executable. To select it yourself, choose the directory containing both `runtime-api.json` and `prototype-api.json` for that game version. FDE uses them to generate Lua definitions. |
-| **Toolkit CLI** | Leave blank to use FDE’s bundled FMTK CLI (`fmtk-cli.js`). It must support the [commands FDE uses](toolchain.html#fmtk), including `docs --target emmylua`. |
+| **FMTK CLI** | Leave blank to use FDE’s bundled FMTK CLI (`fmtk-cli.js`). A replacement must support the [commands FDE uses](toolchain.html#fmtk), including `docs --target emmylua`. |
 | **Command PATH** | Leave blank to use IntelliJ’s shell `PATH`. If a package hook cannot find a command such as `git` or `gpg`, enter the complete search path. |
+| **Installation** | Select the game that projects inherit by default. |
+
+{% include figure.html
+   file="toolchain.webp" width="1600" height="609"
+   alt="Factorio selected as the IDE installation, with the project inheriting that choice and Services set to Automatic"
+   caption="Changing the IDE default also switches every project and module that inherits it." %}
+
+### Edit an installation
+
+{% include figure.html
+   file="installation.webp" width="1178" height="526"
+   alt="Edit Factorio Installation dialog showing the executable inside the macOS app, detected API docs and game data, and the default Factorio home"
+   caption="Two named installations can use the same executable with separate Factorio homes, for example for playing and development." %}
+
+| Setting | What to enter |
+| --- | --- |
+| **Name** | A name you’ll recognize in the project, module and run configuration menus. |
+| **Factorio executable** | The game binary for this installation. |
+| **API docs** | Defaults to the installation’s `doc-html` folder. If you choose a different directory, it must contain both `runtime-api.json` and `prototype-api.json` for this game version. |
+| **Game data** | Defaults to the game’s `data` folder. FDE looks here for Lua sources even if you moved the API docs. |
+| **Factorio home** | The user data folder containing `mods`, `saves` and `script-output`. Leave it blank for the installation’s default. If you use a custom configuration, enter its user data directory. |
+
+On Windows, try `C:\FactorioDev` as **Factorio home** and keep each mod in its own folder under `C:\FactorioDev\mods`. Leave **Mod directory** blank in the run configuration. On macOS and Linux, you can also [link a checkout](guides/import.html#mod-location) from elsewhere.
 
 Choose **Apply**, then **Tools → Factorio → Check Factorio Toolchain** to see which executables FDE found. To rebuild the Lua definitions from the selected API docs, choose **Tools → Factorio → Regenerate Factorio API Definitions**.
 
-{% include figure.html
-   file="toolchain.webp" width="1600" height="649"
-   alt="Factorio Development Environment settings showing the Node and Factorio executables, detected API docs, bundled toolkit and command search path"
-   caption="In this macOS setup the two executables are set explicitly. The three other toolchain fields use their defaults." %}
-
 ## Project Defaults
 
+- **Installation** follows the IDE selection until you select a named installation for this project. Choose **Use IDE default** to resume following the IDE.
 - **Services** controls Factorio language services. **Automatic** (the default) enables them when FDE detects a mod. **Enabled** explicitly enables support in this project. Each mod still needs a module for its own analyzer. **Disabled** turns Factorio language services off for the project.
 - **Dependencies** lists the mods whose sources every module should be able to resolve in the editor. Enter one mod directory or mod ZIP per line, or choose **Add…**. Select the individual mod’s folder containing `info.json`. For a library used by just one mod, set a [module override](#mod-modules). The game reads its own dependency list from the consuming mod’s `info.json`.
 - **Package config** selects the FMTK configuration file to use for packaging and release commands across modules. Leave it blank to use the FMTK defaults and the selected mod’s package settings. For a mod with its own release configuration, set the file under **Mod Modules**.
@@ -43,6 +63,7 @@ The table lists the **Module** name and **Mod folder** for each detected mod. To
 
 | Override | Effect for the selected mod |
 | --- | --- |
+| **Factorio installation** | **Use project installation** follows the project. Selecting a named installation changes the game, API definitions and mod location for this module. |
 | **Override project dependencies** | Uses this module’s list in place of the project list. Enable it and leave the list empty for a mod that needs none of the project dependencies. |
 | **Override project package config** | Uses the file selected here for this module’s FMTK commands. Enable it and leave the field blank to use the usual mod and toolkit defaults even when the project specifies a file. |
 

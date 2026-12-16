@@ -12,11 +12,9 @@ Open the IntelliJ project you [configured for FDE](../install.html#connect-facto
 
 [Extended Underground Pipes](https://github.com/hgschmie/factorio-ai-extended-underground-pipes) is a small Factorio 2.1 mod. Its entire change fits in `data.lua`. It increases the underground reach of a pipe by one tile.
 
-Open **View → Tool Windows → Terminal** in IntelliJ. In a directory where you keep projects, run the following commands with Git installed.
+Open **View → Tool Windows → Terminal** in IntelliJ. Run this command in the `mods` folder of your [Factorio home](../settings.html#edit-an-installation). On macOS and Linux, you can also clone into your usual projects directory and link the mod after importing it.
 
 ```sh
-mkdir -p pipe-test/mods
-cd pipe-test/mods
 git clone https://github.com/hgschmie/factorio-ai-extended-underground-pipes.git extended-underground-pipes
 ```
 
@@ -25,23 +23,44 @@ The last argument gives the checkout the name Factorio expects. Open `extended-u
 ## Or extract the starter ZIP
 {: #zip}
 
-[Download FDE Hand Crank](../examples/fde-hand-crank_0.1.0.zip) and extract it into an empty `test-mods` directory. Move the ZIP outside that directory. You should have `test-mods/fde-hand-crank_0.1.0/info.json`. The version suffix is valid for an extracted mod.
+[Download FDE Hand Crank](../examples/fde-hand-crank_0.1.0.zip) and extract it. For development, rename the extracted folder from `fde-hand-crank_0.1.0` to `fde-hand-crank` and place it in your installation’s `mods` folder. Keep the ZIP elsewhere so Factorio sees only one copy.
 
 ## Add the folder as a module
 {: #module}
 
 1. Choose **File → New → Module from Existing Sources…**.
-2. Select the folder that directly contains `info.json`, or select `info.json` itself. For the Git example, choose `extended-underground-pipes`. For the ZIP, choose `fde-hand-crank_0.1.0`.
+2. Select the folder that directly contains `info.json`, or select `info.json` itself. For the Git example, choose `extended-underground-pipes`. For the ZIP, choose `fde-hand-crank`.
 3. Select the **Factorio Mod** import model and finish. IntelliJ adds a module to your project. FDE reads the mod name and version from the existing file.
 4. Open **Tools → Factorio → Configure Factorio Project…**. Check the folder under **Mod Modules**. Open a Lua file in the Project window and check **View → Tool Windows → Problems → Factorio**.
 
-Imported **FDE Hand Crank**? Continue with [Run the mod](first-mod.html#run). Use the extracted folder’s parent, `test-mods`, as the game’s mod directory.
+## Check the mod location
+{: #mod-location}
+
+In the **Project** window, hover over the mod’s gear icon to see its status and the path Factorio expects. An imported module inherits the [project installation](../settings.html#project-defaults) unless you choose another one under **Edit Module Overrides…**.
+
+{% include figure.html
+   file="mod-links.webp" width="566" height="558"
+   alt="Project view showing an empty circle on signal-workshop and a green chain on workshop-lib"
+   caption="In the [two-mod example](two-mods.html), `workshop-lib` is linked. Right-click `signal-workshop` and choose **Link mod** to connect the other mod." %}
+
+| Badge | What it means |
+| --- | --- |
+| Solid green circle | **In mods folder**. The source is already in the expected location. |
+| Green chain | **Linked**. The game can reach the source through a symbolic link. |
+| Empty circle | **Not linked**. On macOS or Linux, right-click the module and choose **Link mod**. |
+| Red exclamation mark | Hover to check for a folder name mismatch, an occupied path or an invalid Factorio home. On Windows, **Outside the mods folder** also appears in red. |
+
+**Link mod** creates a link named after the `name` in `info.json`, without a version suffix. For example, the Git checkout appears at `<Factorio home>/mods/extended-underground-pipes`. **Unlink mod** removes the link and keeps your files. Check the badge again if you switch installations.
+
+On Windows, set **Factorio home** to a shared development folder such as `C:\FactorioDev`. Import each checkout from `C:\FactorioDev\mods`, for example `C:\FactorioDev\mods\extended-underground-pipes`. Leave **Mod directory** blank in the run configuration.
+
+A green badge describes the source location. You still need to enable the mod in Factorio. If you imported **FDE Hand Crank**, continue with [Run the mod](first-mod.html#run).
 
 ## Check the GitHub example
 
 In `data.lua`, find `connection.max_underground_distance`. Use **Go to Declaration** on the field to inspect its Factorio API definition. This mod changes a prototype as Factorio starts, so it needs no `control.lua`.
 
-Create a [Factorio run configuration](first-mod.html#run). Select `extended-underground-pipes` as the module and `pipe-test/mods` as the **Mod directory**. Enable **Extended Underground Pipes** in the game and apply. On Factorio 2.1.27 with only the base game, the log contains the following line.
+Create a [Factorio run configuration](first-mod.html#run). Select `extended-underground-pipes` as the module and leave **Mod directory** blank. Enable **Extended Underground Pipes** in the game and apply. On Factorio 2.1.27 with only the base game, the log contains the following line.
 
 ```text
 Extended underground pipe reach from 10 to 11
