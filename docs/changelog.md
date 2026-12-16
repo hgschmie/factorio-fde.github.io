@@ -5,7 +5,7 @@ title: Changelog
 ## Unreleased
 
 - FDE locates the API definitions in the installation’s `doc-html` folder when the Windows or Linux executable is under `bin/x64`.
-- Configure the Factorio executable, Node, API docs, FMTK CLI and command search path once in IntelliJ. Imported modules follow later changes. Individual projects can override each path, and run configurations can inherit the Factorio executable.
+- Switch between named Factorio installations with separate executables, API docs, game data and user data folders. FDE can detect Steam and standalone installations. Projects and imported mod modules inherit the default or can select another installation. Node, FMTK CLI and Command PATH are shared across the IDE.
 
 ## Version 1.0.2 - December 15th, 2026
 
