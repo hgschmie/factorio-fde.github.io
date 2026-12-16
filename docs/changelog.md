@@ -8,8 +8,10 @@ title: Changelog
 
 - Switch between named Factorio installations. FDE can detect Steam and standalone installations. Each installation has its own executable, API docs, game data folder and Factorio home.
 - Projects inherit the IDE’s default installation. Newly imported mod modules inherit the project’s selection. You can choose a different installation for a project or module. Node, FMTK CLI and Command PATH are shared across the IDE.
+- The Project view shows whether Factorio can find a mod in its `mods` folder and flags folder names that differ from `info.json`. On macOS and Linux, right-click a module and choose **Link mod** or **Unlink mod** to develop outside that folder. Links use the mod name without a version suffix.
 - On Windows and Linux, FDE finds the API definitions in the installation’s `doc-html` folder when the executable is under `bin/x64`.
 - When you debug the Steam edition, FDE supplies Factorio’s Steam app ID so the IDE stays connected to the game.
+- **Stop** briefly resumes a paused debugger to work around a [Factorio shutdown hang](https://forums.factorio.com/viewtopic.php?t=137219) seen since 2.1.22.
 
 ## Version 1.0.2 - December 15th, 2026
 
