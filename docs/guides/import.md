@@ -12,7 +12,7 @@ Open the IntelliJ project where you want to work on the mod, or choose **New Pro
 
 [Extended Underground Pipes](https://github.com/hgschmie/factorio-ai-extended-underground-pipes) is a small Factorio 2.1 mod. Its entire change fits in `data.lua`. It increases the underground reach of a pipe by one tile.
 
-Open **View → Tool Windows → Terminal** in IntelliJ. Run this command in the `mods` folder of your [Factorio home](../settings.html#edit-an-installation). On macOS and Linux, you can also clone into your usual projects directory and link the mod after importing it.
+Open **View → Tool Windows → Terminal** in IntelliJ. Run this command in the `mods` folder of your [Factorio home](../settings.html#edit-an-installation). On macOS and Linux, you can also clone into your usual projects directory and use "Link Mod" from the context menu after importing it.
 
 ```sh
 git clone https://github.com/hgschmie/factorio-ai-extended-underground-pipes.git extended-underground-pipes
@@ -46,11 +46,13 @@ In the **Project** window, hover over the mod’s gear icon to see its status an
 | Badge | What it means |
 | --- | --- |
 | Solid green circle | **In mods folder**. The source is already in the expected location. |
-| Green chain | **Linked**. The game can reach the source through a symbolic link. |
+| Green chain | **Linked**. The game can reach the source through a symlink. |
 | Empty circle | **Not linked**. On macOS or Linux, right-click the module and choose **Link mod**. |
 | Red exclamation mark | Hover to check for a folder name mismatch, an occupied path or an invalid Factorio home. On Windows, **Outside the mods folder** also appears in red. |
 
-**Link mod** creates a link named after the `name` in `info.json`, without a version suffix. For example, the Git checkout appears at `<Factorio home>/mods/extended-underground-pipes`. **Unlink mod** removes the link and keeps your files. Check the badge again if you switch installations.
+**Link mod** creates a symlink using the `name` in `info.json`, without a version suffix (matching the [Factorio mod folder naming convention](https://lua-api.factorio.com/latest/auxiliary/mod-structure.html#mod-folder-and-file-structure)). For example, the Git checkout appears at `<Factorio home>/mods/extended-underground-pipes`. 
+
+**Unlink mod** removes the symlink again. Check the badge again if you switch installations.
 
 On Windows, set **Factorio home** to a shared development folder such as `C:\FactorioDev`. Import each checkout from `C:\FactorioDev\mods`, for example `C:\FactorioDev\mods\extended-underground-pipes`. Leave **Mod directory** blank in the run configuration.
 

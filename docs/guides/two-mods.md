@@ -28,7 +28,7 @@ two-mods/
 ## Import one module per mod
 
 1. Choose **File → New → Project… → Empty Project**. Name the project `two-mods` and use the extracted `two-mods` directory as its location. The project groups the mods together. Each mod keeps its own folder.
-2. On macOS and Linux, leave the two mod folders in place and link them below. On Windows, move `signal-workshop` and `workshop-lib` directly into `<Factorio home>/mods` before importing them. A module can point to a folder outside the project.
+2. On macOS and Linux, leave the two mod folders in place and use `Link Mod* from the context menu to use a symlink. On Windows, move `signal-workshop` and `workshop-lib` directly into `<Factorio home>/mods` before importing them. A module can point to a folder outside the project.
 3. Choose **File → New → Module from Existing Sources…**. Select the `signal-workshop` folder under `two-mods` or `mods` and choose the **Factorio Mod** import model. Complete the wizard.
 4. Repeat for the sibling `workshop-lib` folder. Each module should have one content root with its own `info.json` directly inside.
 5. Open **Tools → Factorio → Configure Factorio Project…**. Both names should appear under **Mod Modules**.

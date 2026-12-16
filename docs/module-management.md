@@ -42,8 +42,8 @@ An IntelliJ project or module representing a Factorio mod must be accessible fro
 | Status | What it means |
 | --- | --- |
 | <img src="assets/mod-in-folder.png" width="32" height="32" alt="Gear with a solid green circle"> In mods folder | The source folder sits directly under `mods` and matches the `name` in `info.json`. |
-| <img src="assets/mod-linked.png" width="32" height="32" alt="Gear with a chain in a green circle"> Linked | A symbolic link in `mods` points to your source folder. **Unlink mod** removes the link and keeps your files. |
-| <img src="assets/mod-not-linked.png" width="32" height="32" alt="Gear with an empty circle"> Not linked | The source is outside `mods`. On macOS and Linux, right-click the module and choose **Link mod**. The link uses the mod name without a version suffix. |
+| <img src="assets/mod-linked.png" width="32" height="32" alt="Gear with a chain in a green circle"> Linked | A symlink in `mods` points to your source folder. **Unlink mod** removes the symlink again. |
+| <img src="assets/mod-not-linked.png" width="32" height="32" alt="Gear with an empty circle"> Not linked | The source is outside `mods`. On macOS and Linux, right-click the module and choose **Link mod**. The symlink uses the mod name without a version suffix. |
 | <img src="assets/mod-location-error.png" width="32" height="32" alt="Gear with a red exclamation mark"> Location error | Hover over the module for the reason and expected path. Check for a folder name mismatch, an occupied path or an invalid **Factorio home**. On Windows, **Outside the mods folder** means the source must go directly under `mods`. |
 
 The badge follows the module’s selected Factorio installation. A green badge means Factorio can find the source. You still need to enable the mod in the game.
