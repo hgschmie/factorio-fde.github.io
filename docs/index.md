@@ -15,15 +15,15 @@ caption: The two-mods project in Factorio’s native debugger on macOS. Open the
 - [Install and configure](install.html)
   Choose your IntelliJ version, install the necessary plugins, and connect the Factorio API.
 - [Create your first mod](guides/first-mod.html)
-  Add a Factorio Mod module, write a key handler and try it in a new game.
-- [Import a mod from GitHub](guides/import.html)
-  Clone an existing mod, attach its folder and check the change in Factorio.
+  Create a project with the Factorio Mod wizard, write a key handler and try it in a new game.
+- [Use dependent mods](guides/two-mods.html)
+  Connect two mods in one project and follow a call from one mod into the other.
 {: .start-guides}
 
 ## IntelliJ IDEA Integration
 {: #features}
 
-- **Mod projects and dependencies.** Give each mod its own IntelliJ module, Lua settings and dependencies. [Start with one mod](guides/first-mod.html) or [connect several mods](guides/two-mods.html).
+- **Mod projects and dependencies.** [Create a project](guides/first-mod.html), [import a mod from GitHub](guides/import.html) or [connect several mods](guides/two-mods.html) with separate Lua settings and dependencies.
 - **Game API in the editor.** Generate runtime and prototype definitions from the installed game. Complete names, read API documentation on hover and follow declarations across mods. [Lua analyzer improvements](analysis.html).
 - **Project diagnostics.** Filter Lua, locale and changelog problems by module or severity and jump to the source. [Check diagnostics](guides/two-mods.html#diagnostics).
 - **Live Lua debugging.** Launch a test save, step across mods and evaluate expressions in the selected Lua frame. [Debugger guide](guides/debug.html).

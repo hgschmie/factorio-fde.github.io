@@ -21,7 +21,7 @@ Everything is available from the [downloads page](downloads.html).
 ### Core FDE
 
 - Uses IntelliJ's native Project, Problems, Run, Debug and Profiler windows.
-- Add a single mod as an IntelliJ module. [Create a mod from scratch](guides/first-mod.html) or [clone and import an existing mod](guides/import.html).
+- [Create a mod as its own IntelliJ project](guides/first-mod.html) with the Factorio Mod wizard or [clone and import an existing mod](guides/import.html).
 - Support development within the mod folder (all platforms) or using symlinks (macOS and Linux only).
 - Manage several Factorio mods as modules in one project, each with its own dependencies and analyzer configuration. [Set up a multi-mod project](guides/two-mods.html).
 - Run and debugging using the IntelliJ configurations through the Debug Adapter Protocol (DAP). Capture profiling information and navigate from a slow call to its source. [Debugging](guides/debug.html) · [Profiling](guides/profile.html).

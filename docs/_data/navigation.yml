@@ -6,6 +6,8 @@
   path: /install.html
 - title: Factorio project settings
   path: /settings.html
+- title: Factorio mod management
+  path: /module-management.html
 - title: Using FDE’s patched tools
   path: /toolchain.html
 - title: Guides
@@ -13,10 +15,10 @@
   children:
     - title: Your first Factorio mod
       path: /guides/first-mod.html
-    - title: Import an existing mod
-      path: /guides/import.html
     - title: Use dependent mods
       path: /guides/two-mods.html
+    - title: Import an existing mod
+      path: /guides/import.html
     - title: Debug a running mod
       path: /guides/debug.html
     - title: Profile Lua execution

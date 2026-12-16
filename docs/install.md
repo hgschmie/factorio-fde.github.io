@@ -1,6 +1,6 @@
 ---
 title: "Install and configure"
-description: "Set up IntelliJ IDEA, the Lua language service, and the Factorio toolchain before opening your first mod."
+description: "Install the plugins in IntelliJ IDEA and check the Factorio toolchain in your project."
 next_url: "/guides/first-mod.html"
 next_title: "Create your first Factorio mod"
 ---
@@ -35,7 +35,9 @@ next_title: "Create your first Factorio mod"
 
 ## Connect Factorio and Node
 
-1. Open an IntelliJ project. For the first tutorial, choose **New Project → Empty Project** and name it `Mod Lab`. In the project, choose **Tools → Factorio → Configure Factorio Project…**.
+Starting from the welcome screen? [Create your first Factorio project](guides/first-mod.html#create) with **New Project → Factorio Mod**. FDE looks for installed copies of Factorio and Node.js automatically. You can check the detected paths once the project opens.
+
+1. In your project, choose **Tools → Factorio → Configure Factorio Project…**.
 2. Under **IDE Toolchain Defaults**, check the detected **Node** path. Leave **FMTK CLI** empty to use the bundled toolkit.
 3. Choose a Steam or standalone **Installation**. If yours is missing, click **Detect installations** or use **Add…** to name it and select the game executable. Under **Project Defaults**, leave **Installation** on **Use IDE default**.
 4. Keep **Services** on **Automatic**, apply, then run **Tools → Factorio → Check Factorio Toolchain**. The Factorio tool window shows the results. If necessary, correct the settings, then choose **Regenerate Factorio API Definitions**. This is also necessary after a game update.
@@ -54,6 +56,6 @@ Check your IDEA build under **Help → About** and the plugin dependencies under
 
 </details>
 
-## Add your first module
+## Choose a guide
 
-[Create a mod from scratch](guides/first-mod.html) or [import an existing mod from GitHub or a ZIP](guides/import.html). Both start with one mod in one IntelliJ module. Once that works, the [advanced workshop](guides/two-mods.html) connects two mods.
+[Build FDE Hand Crank](guides/first-mod.html) as a standalone project. The [second tutorial](guides/two-mods.html) connects two mods in one project. If you already have source files, [import a mod from GitHub or a ZIP](guides/import.html).

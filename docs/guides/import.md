@@ -1,11 +1,11 @@
 ---
 title: "Import an existing mod"
 description: "Attach a GitHub checkout or an extracted mod to an IntelliJ project. FDE reads the existing info.json and leaves the mod’s source files in place."
-next_url: "/guides/two-mods.html"
-next_title: "Advanced workshop · Connect two mods"
+next_url: "/guides/debug.html"
+next_title: "Debug a running mod"
 ---
 
-Open the IntelliJ project you [configured for FDE](../install.html#connect-factorio-and-node). An **Empty Project** works well. Choose one source below, then [add its folder as a module](#module). For a blank mod, use the [new module wizard](first-mod.html#create).
+Open the IntelliJ project where you want to work on the mod, or choose **New Project → Empty Project** to start a separate workspace. Choose one source below, then [add its folder as a module](#module). To write a new mod from scratch, use the [Factorio Mod project wizard](first-mod.html#create).
 
 ## Clone a mod from GitHub
 {: #github}

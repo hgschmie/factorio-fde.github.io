@@ -1,6 +1,6 @@
 ---
 title: Guides
-description: "Create your first mod or import an existing one, connect modules, and test and package your changes in FDE."
+description: "Start with one mod in its own project, then connect two mods in IntelliJ. You can also import an existing mod, debug it and build a release ZIP."
 ---
 
 {% assign guides = site.data.navigation | where: "path", page.url | first %}
