@@ -2,6 +2,17 @@
 title: Changelog
 ---
 
+## Version 1.1.2 - Unreleased
+
+### Changes
+
+- On macOS and Linux, **Link mod** and **Unlink mod** stay together in the Project view context menu. Actions that do not apply to the selected mod are disabled.
+
+### Bug fixes
+
+- When you select a custom `config.ini` in a run configuration, Factorio now uses that profile’s mods folder unless you explicitly set **Mod directory**. This also works with `--config` and `-c`.
+- Editing a run configuration preserves custom debugger options and trims surrounding spaces from paths you enter. FDE now reports invalid launch JSON before saving and handles empty LSP4IJ configurations without crashing.
+
 ## Version 1.1.1 - December 16th, 2026
 
 ### Changes
