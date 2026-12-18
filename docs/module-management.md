@@ -33,7 +33,7 @@ This is the only way developing mods on Windows. A folder on disk is the home fo
 
 ### Use symlinks for development on Linux and macOS
 
-The most flexible way to organize mod development is to use symlinks. This allows mod source code to be anywhere on the filesystem and the source code folder names don't have to follow the name conventions. FDE detects if an IntelliJ project or module contains a Factorio mod and is not in the `mods` folder and offers linking (and unlinking it).
+The most flexible way to organize mod development is to use symlinks. This allows mod source code to be anywhere on the filesystem and the source code folder names don't have to follow the name conventions. Right-click the mod or its root folder in the **Project** window. **Link mod** and **Unlink mod** stay together in their own menu section. FDE enables **Link mod** for an unlinked source and **Unlink mod** for a linked one. Both are disabled when the source is already in the mods folder or the badge shows a location error.
 
 ## IDE mod status
 
@@ -46,4 +46,4 @@ An IntelliJ project or module representing a Factorio mod must be accessible fro
 | <img src="assets/mod-not-linked.png" width="32" height="32" alt="Gear with an empty circle"> Not linked | The source is outside `mods`. On macOS and Linux, right-click the module and choose **Link mod**. The symlink uses the mod name without a version suffix. |
 | <img src="assets/mod-location-error.png" width="32" height="32" alt="Gear with a red exclamation mark"> Location error | Hover over the module for the reason and expected path. Check for a folder name mismatch, an occupied path or an invalid **Factorio home**. On Windows, **Outside the mods folder** means the source must go directly under `mods`. |
 
-The badge follows the module’s selected Factorio installation. A green badge means Factorio can find the source. You still need to enable the mod in the game.
+The badge follows the module’s selected Factorio installation. A green badge means the source is available in that installation’s mods folder. A [run configuration](guides/debug.html#choose-the-mods-folder) can use a different folder. You still need to enable the mod in the game.

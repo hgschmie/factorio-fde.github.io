@@ -3,7 +3,7 @@ layout: home
 title: Factorio mod development in IntelliJ IDEA
 headline: Develop Factorio mods in *IntelliJ IDEA.*
 description: Edit Lua against the game’s API, work on several mods in one project, and pause Factorio at a breakpoint in your editor.
-release: 1.1.1
+release: 1.1.2
 screenshot: /assets/workshop-debugger.webp
 screenshot_alt: IntelliJ IDEA on macOS paused at command registration in the two-mods project with the Lua stack frame and locals visible
 caption: The two-mods project in Factorio’s native debugger on macOS. Open the full-size screenshot.
@@ -13,7 +13,7 @@ caption: The two-mods project in Factorio’s native debugger on macOS. Open the
 {: #guides}
 
 - [Install and configure](install.html)
-  Choose your IntelliJ version, install the necessary plugins, and connect the Factorio API.
+  Install LSP4IJ 0.31.0 or later and the FDE plugins, then connect the Factorio API.
 - [Create your first mod](guides/first-mod.html)
   Create a project with the Factorio Mod wizard, write a key handler and try it in a new game.
 - [Use dependent mods](guides/two-mods.html)

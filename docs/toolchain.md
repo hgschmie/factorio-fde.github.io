@@ -63,6 +63,8 @@ Code using a `Slot` can assign `slot.item = "coal"`. A later read has type `Item
 ## EmmyLua2 in IntelliJ IDEA
 {: #emmylua2}
 
+We tested FDE 1.1.2 with LSP4IJ 0.31.0 and EmmyLua2 0.30.0-228. These are the minimum versions. FDE also checks that EmmyLua2 can route Lua files to the correct mod. If **Tools → Factorio → Check Factorio Toolchain** reports missing routing support, install the [matching companion ZIP](downloads.html#emmylua) and restart IntelliJ.
+
 **Configure one mod at a time.** Import each mod as a Factorio module. The companion routes the file you open to that mod’s analyzer. Its working directory is the folder containing `info.json`. Saving a mod’s `.luarc.json` restarts that mod’s analyzer, so you can try `strict.tableIndex` in one mod while its siblings keep their own settings.
 
 **Leave game-specific settings with FDE.** FDE supplies Lua 5.2, the game API definitions, module roots and `__mod-name__` imports. To add another mod as a dependency, use **Tools → Factorio → Configure Factorio Project… → Mod Modules → Edit Module Overrides…**. Put diagnostics, completion and hint preferences in the mod’s analyzer configuration.

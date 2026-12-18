@@ -113,7 +113,7 @@ end
 script.on_event("fde-crank", turn_crank)
 ```
 
-Try **Go to Declaration** on `get_player` to open the generated Factorio API definition. If it is missing, check the [project toolchain](../install.html#connect-factorio-and-node) and run **Tools → Factorio → Regenerate Factorio API Definitions**.
+Try **Go to Declaration** on `get_player` to open the generated Factorio API definition. If it is missing, check the [project toolchain](../install.html#connect-factorio-and-node) and run **Tools → Factorio → Regenerate Factorio API Definitions**. If setup fails, use **Open latest log** to identify the missing docs or dependency and [retry setup](../settings.html#recover-setup).
 
 ## Give the controls and messages names
 
@@ -133,11 +133,15 @@ charge=Stored energy: __1__ kJ
 
 Open `changelog.txt` and replace the words `Initial release.` with a short description of the new feature. Keep the indentation. The other generated Lua files can stay as they are.
 
+FDE highlights `changelog.txt` at the mod root and `locale/<language>/*.cfg` anywhere in the mod, including scenarios, campaigns and tutorials. The same rules apply to configured dependency mods. Files outside those locations keep their usual IntelliJ file types.
+
+You can also read highlighted locale files in the loaded game data. FMTK looks up translation keys in the mod and its configured dependencies. Opening a game file for reference does not add its keys to that index.
+
 ## Run the mod
 {: #run}
 
 1. Open **Run → Edit Configurations…**, click **+** and choose **Factorio**. Name the configuration **Hand Crank**. FDE selects `fde-hand-crank` automatically because it’s the only mod in the project.
-2. Keep the default **Factorio installation**. Leave **Mod directory** and **Save ZIP** empty. Click **OK**, then run **Hand Crank**.
+2. Keep the default **Factorio installation**. Leave **Mod directory**, **Config file** and **Save ZIP** empty. Click **OK**, then run **Hand Crank**.
 3. In Factorio, enable **FDE Hand Crank** under **Mods** and apply the change. Start a new freeplay map. Collect one wood from a tree, craft a **Test accumulator** and place it away from power poles.
 4. Stand beside the accumulator, point at it and press **Control + Shift + H**. Look for `Stored energy: 100 kJ`. Press again to see `200 kJ`. You can rebind **Turn the hand crank** in the game’s control settings.
 

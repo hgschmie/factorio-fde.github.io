@@ -80,8 +80,10 @@ Open `signal-workshop/control.lua` and use **Go to Declaration** on `counter.nex
 
 Open **View → Tool Windows → Problems** and select **Factorio**. Expand a module and double-click a diagnostic to jump to its source. Put mod-specific analyzer settings in `.luarc.json` alongside that mod’s `info.json`.
 
+If the path to `workshop-lib` is wrong in **signal-workshop**’s dependency settings, only the consuming module needs repair. You can still inspect the library’s own diagnostics. Choose **Open latest log** in the setup notification, correct the [module override](../settings.html#mod-modules) and apply. If you fixed the folder outside IntelliJ, [regenerate the definitions](../settings.html#recover-setup) to retry.
+
 ## Run both mods
 
-In a [Factorio run configuration](debug.html#create-the-launch-configuration), select `signal-workshop` as the **Mod module**. Leave **Mod directory** blank so the game uses the installation’s `mods` folder. Enable both mods in Factorio, start a new map and enter `/fde-count` twice in the console. The first call prints `Workshop count: 1` and the next prints `Workshop count: 2`.
+In a [Factorio run configuration](debug.html#create-the-launch-configuration), select `signal-workshop` as the **Mod module**. Leave **Mod directory** and **Config file** blank so the game uses the installation’s `mods` folder. Enable both mods in Factorio, start a new map and enter `/fde-count` twice in the console. The first call prints `Workshop count: 1` and the next prints `Workshop count: 2`.
 
 To see which module does the work, change `return previous + 1` in `workshop-lib/lib/counter.lua` to `return previous + 2`. Restart the game with both mods and try the command on a fresh map. The first result should now be `2`. Restore the original line before the debugger walkthrough.

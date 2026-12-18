@@ -13,14 +13,14 @@ next_title: "Create your first Factorio mod"
 
 ## Get the plugins
 
-**Upgrading from 1.0.2?** Install just the FDE 1.1.1 ZIP and restart IntelliJ. The EmmyLua2 companion is unchanged.
+**Upgrading from 1.1.1 or 1.0.2?** In **Settings → Plugins**, update LSP4IJ to 0.31.0 or later. Keep EmmyLua2 0.30.0-228, install only the FDE 1.1.2 ZIP from disk and restart IntelliJ.
 {: .note}
 
 | Plugin | Where to get it |
 | --- | --- |
-| LSP4IJ | Install the official Red Hat plugin from [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/23257-lsp4ij). FDE was tested with 0.30.3. |
-| EmmyLua2 | [IntelliJ-EmmyLua2-0.30.0-228.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.1.1/IntelliJ-EmmyLua2-0.30.0-228.zip) |
-| Factorio Development Environment | [intellij-factorio-1.1.1.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.1.1/intellij-factorio-1.1.1.zip) |
+| LSP4IJ | Install the official Red Hat plugin from [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/23257-lsp4ij). FDE requires 0.31.0 or later. We tested 0.31.0. |
+| EmmyLua2 | [IntelliJ-EmmyLua2-0.30.0-228.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.1.2/IntelliJ-EmmyLua2-0.30.0-228.zip) |
+| Factorio Development Environment | [intellij-factorio-1.1.2.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.1.2/intellij-factorio-1.1.2.zip) |
 
 ## Install from disk
 
@@ -31,14 +31,14 @@ next_title: "Create your first Factorio mod"
 {% include figure.html
    file="install-menu.webp" width="1780" height="467"
    alt="IntelliJ Plugins settings showing FDE 1.1.1 enabled and Install Plugin from Disk in the gear menu"
-   caption="Use **Install Plugin from Disk…** for each ZIP. If IntelliJ shows **Cannot update plugin**, you can still install the next release from disk." %}
+   caption="This example shows FDE 1.1.1 before the upgrade. Choose **Install Plugin from Disk…** for the 1.1.2 ZIP, even if IntelliJ shows **Cannot update plugin**." %}
 
 ## Connect Factorio and Node
 
 Starting from the welcome screen? [Create your first Factorio project](guides/first-mod.html#create) with **New Project → Factorio Mod**. FDE looks for installed copies of Factorio and Node.js automatically. You can check the detected paths once the project opens.
 
 1. In your project, choose **Tools → Factorio → Configure Factorio Project…**.
-2. Under **IDE Toolchain Defaults**, check the detected **Node** path. Leave **FMTK CLI** empty to use the bundled toolkit.
+2. Under **IDE Toolchain Defaults**, check the detected **Node** path. Leave **FMTK CLI** empty to use the bundled FMTK.
 3. Choose a Steam or standalone **Installation**. If yours is missing, click **Detect installations** or use **Add…** to name it and select the game executable. Under **Project Defaults**, leave **Installation** on **Use IDE default**.
 4. Keep **Services** on **Automatic**, apply, then run **Tools → Factorio → Check Factorio Toolchain**. The Factorio tool window shows the results. If necessary, correct the settings, then choose **Regenerate Factorio API Definitions**. This is also necessary after a game update.
 
@@ -48,6 +48,15 @@ Starting from the welcome screen? [Create your first Factorio project](guides/fi
    caption="Choose the game once for the IDE. A project can follow that choice or select a different installation." %}
 
 The [Factorio project settings reference](settings.html) covers every field, including the command search path, per-mod overrides, publishing author and debugger display.
+
+<details markdown="1">
+<summary>The toolchain check reports an incompatible plugin</summary>
+
+Check **Settings → Plugins → Installed**. Update LSP4IJ if it is older than 0.31.0. If FDE reports missing mod routing support, install the [EmmyLua2 companion](downloads.html#emmylua) from the FDE release, even if another build has a newer version number. Restart IntelliJ and run **Check Factorio Toolchain** again.
+
+Until the check passes, ordinary EmmyLua2 handles Lua files. You can still debug with a compatible LSP4IJ if only EmmyLua2 needs updating.
+
+</details>
 
 <details markdown="1">
 <summary>FDE is missing after restarting</summary>

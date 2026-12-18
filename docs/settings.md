@@ -37,9 +37,20 @@ These settings apply across projects. FDE looks for Steam and standalone copies 
 | **Game data** | Defaults to the game’s `data` folder. FDE looks here for Lua sources even if you moved the API docs. |
 | **Factorio home** | The user data folder containing `mods`, `saves` and `script-output`. Leave it blank for the installation’s default. If you use a custom configuration, enter its user data directory. |
 
-On Windows, try `C:\FactorioDev` as **Factorio home** and keep each mod in its own folder under `C:\FactorioDev\mods`. Leave **Mod directory** blank in the run configuration. On macOS and Linux, you can also [link a checkout](guides/import.html#mod-location) from elsewhere.
+On Windows, try `C:\FactorioDev` as **Factorio home** and keep each mod in its own folder under `C:\FactorioDev\mods`. Leave **Mod directory** and **Config file** blank to use that folder. A [custom run profile](guides/debug.html#choose-the-mods-folder) can select another one. On macOS and Linux, you can also [link a checkout](guides/import.html#mod-location) from elsewhere.
 
 Choose **Apply**, then **Tools → Factorio → Check Factorio Toolchain** to see which executables FDE found. To rebuild the Lua definitions from the selected API docs, choose **Tools → Factorio → Regenerate Factorio API Definitions**.
+
+### Recover from a setup error
+{: #recover-setup}
+
+1. Choose **Open latest log** in the notification. FDE groups mods with the same error. A missing API file or dependency affects only the modules that use it.
+2. Check the installation’s **API docs** folder and the affected module’s **Dependencies**. Restore the missing files or correct the paths and apply.
+3. If you repaired files outside IntelliJ and the error remains, choose **Tools → Factorio → Regenerate Factorio API Definitions**. This also repairs interrupted API generation and incomplete dependency ZIP extractions.
+
+When the mod and its settings are unchanged, FDE can keep using its last working definitions. Otherwise a parent mod or a mod that depends on it may still handle the files. Ordinary EmmyLua2 handles Lua files left without a Factorio server.
+
+You can cancel **Configure Factorio modules**. Each FMTK generation has a two-minute timeout, and another project can generate its definitions independently. FDE can remove generated libraries and extracted dependencies after 30 days of disuse if no open project is using them. Older cache folders without usage tracking are left alone.
 
 ## Project Defaults
 
@@ -51,7 +62,9 @@ Choose **Apply**, then **Tools → Factorio → Check Factorio Toolchain** to se
 
 ## Publishing
 
-**Author name** and **Author email** set the Git author for commits FMTK creates during **Publish Mod…**. Fill in both fields to override the author for this project, or leave both blank to use the package configuration or toolkit default. The mod’s author in `info.json` and the credentials used for the Mod Portal are separate, see the [Packaging and publishing guide](guides/package.html#prepare-a-portal-release).
+**Author name** and **Author email** set the Git author for commits FMTK creates during **Publish Mod…**. Fill in both fields to override the author for this project, or leave both blank to use the package configuration or toolkit default. The author in `info.json` and the Mod Portal credentials are separate.
+
+The Mod Portal API key in IntelliJ Password Safe is shared by all projects. Choose the **with New Key…** option when confirming an upload, details update or publish. FDE saves the replacement after the command succeeds. **Tools → Factorio → Forget Mod Portal API Key…** removes it for all projects. See [publishing with custom hooks](guides/package.html#portal-key).
 
 ## Debugger
 

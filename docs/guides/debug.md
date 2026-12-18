@@ -7,19 +7,31 @@ next_title: "Profile Lua execution"
 
 ## Prepare a test game
 
+FDE 1.1.2 requires LSP4IJ 0.31.0 or later for debugging. If **Check Factorio Toolchain** reports that only EmmyLua2 needs an update, you can still run the debugger while Factorio language services are unavailable.
+
 Use a spare save or start a new map. For the [two-mod example](two-mods.html#run-both-mods), check that both mods have green badges in the Project view and use the same Factorio installation. Enable **Signal Workshop** and **Workshop Library** in Factorio’s Mods screen and apply.
 
 ## Create the launch configuration
 
 1. Choose **Run → Edit Configurations… → Add New Configuration (+) → Factorio**. Name it **two-mods**.
-2. Choose **signal-workshop** as the **Mod module**. Leave **Factorio installation** on **Use module or project installation** and **Mod directory** blank. FDE uses the `mods` folder in that installation’s Factorio home.
-3. Choose a **Save ZIP** to load at launch, or leave it empty and load a map in-game. If you maintain a separate Factorio test profile, point **Config file** at its `config.ini`. A separate `write-data` directory keeps test saves and settings together.
+2. Choose **signal-workshop** as the **Mod module**. Leave **Factorio installation** on **Use module or project installation**. Leave **Mod directory** and **Config file** blank. FDE uses the `mods` folder in that installation’s Factorio home.
+3. Choose a **Save ZIP** to load at launch, or leave it empty and load a map in-game.
 4. Apply the configuration. Set the breakpoint described below, then start **Debug ‘two-mods’**. FDE launches Factorio’s native debug adapter. For Steam installations, FDE supplies the Steam app ID automatically. The **Console** tab shows game output.
 
 {% include figure.html
    file="launch-fields.webp" width="1300" height="590"
    alt="The two-mods configuration inherits the installation from signal-workshop and leaves Mod directory blank, with a test save and config.ini selected"
-   caption="The save and config file are optional. Overriding **Factorio installation** or **Mod directory** affects this run only. Project badges still describe the module’s installation." %}
+   caption="Here a test config.ini is selected and **Mod directory** is blank, so Factorio finds mods in the test profile. For the workshop, clear **Config file** or explicitly select the folder containing your linked mods." %}
+
+### Choose the mods folder
+
+| Run configuration | Where Factorio looks |
+| --- | --- |
+| **Mod directory** is set | The folder you selected, even with a custom config file. |
+| Only **Config file** is set | The `mods` folder under the profile’s `write-data`. This also applies to `--config` or `-c` in **Additional arguments**. |
+| Both fields are blank and there are no command-line overrides | The `mods` folder under the selected installation’s **Factorio home**. |
+
+To keep test saves separate while using your development mods, set **Config file** to the test profile’s `config.ini` and **Mod directory** to your development `mods` folder. Project badges always describe the module’s installation, even when a run uses a different folder.
 
 ## Inspect the module as it loads
 

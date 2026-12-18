@@ -52,9 +52,9 @@ In the **Project** window, hover over the mod’s gear icon to see its status an
 
 **Link mod** creates a symlink using the `name` in `info.json`, without a version suffix (matching the [Factorio mod folder naming convention](https://lua-api.factorio.com/latest/auxiliary/mod-structure.html#mod-folder-and-file-structure)). For example, the Git checkout appears at `<Factorio home>/mods/extended-underground-pipes`. 
 
-**Unlink mod** removes the symlink again. Check the badge again if you switch installations.
+**Unlink mod** removes the symlink and leaves your source files in place. On macOS and Linux both commands stay visible together. If both are disabled, check the badge for a location error or a source already in the mods folder. Check the badge again if you switch installations.
 
-On Windows, set **Factorio home** to a shared development folder such as `C:\FactorioDev`. Import each checkout from `C:\FactorioDev\mods`, for example `C:\FactorioDev\mods\extended-underground-pipes`. Leave **Mod directory** blank in the run configuration.
+On Windows, set **Factorio home** to a shared development folder such as `C:\FactorioDev`. Import each checkout from `C:\FactorioDev\mods`, for example `C:\FactorioDev\mods\extended-underground-pipes`. Leave **Mod directory** and **Config file** blank in the run configuration.
 
 A green badge describes the source location. You still need to enable the mod in Factorio. If you imported **FDE Hand Crank**, continue with [Run the mod](first-mod.html#run).
 
@@ -62,7 +62,7 @@ A green badge describes the source location. You still need to enable the mod in
 
 In `data.lua`, find `connection.max_underground_distance`. Use **Go to Declaration** on the field to inspect its Factorio API definition. This mod changes a prototype as Factorio starts, so it needs no `control.lua`.
 
-Create a [Factorio run configuration](first-mod.html#run). Select `extended-underground-pipes` as the module and leave **Mod directory** blank. Enable **Extended Underground Pipes** in the game and apply. On Factorio 2.1.27 with only the base game, the log contains the following line.
+Create a [Factorio run configuration](first-mod.html#run). Select `extended-underground-pipes` as the module and leave **Mod directory** and **Config file** blank. Enable **Extended Underground Pipes** in the game and apply. On Factorio 2.1.27 with only the base game, the log contains the following line.
 
 ```text
 Extended underground pipe reach from 10 to 11
