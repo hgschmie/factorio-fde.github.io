@@ -59,6 +59,11 @@ def public_row(row):
         public["maintenance"] = fields(row["maintenance"], "group_id kind constituent_ids maintained_branch "
             "maintained_head up_scoped_source_cut source_base own_constituent_commits original_branch original_head "
             "archive_ref external_group_source_prerequisites source_carrier_requirements validation_mode source_prefix_note")
+        if "external_group_source_prerequisites" in row["maintenance"]:
+            public["maintenance"]["external_group_source_prerequisites"] = [
+                fields(item, "id base cut previous_cut")
+                for item in row["maintenance"]["external_group_source_prerequisites"]
+            ]
         public["maintenance"]["source_carrier_requirements"] = [
             fields(item, "prerequisite_id symbol cut required_source_scope semantic_boundary cut_interpretation")
             for item in row["maintenance"].get("source_carrier_requirements", [])
