@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-21T00:55:37+00:00",
-  "reviewed_at": "2026-12-21T00:55:36.769483+00:00",
-  "inventory_sha256": "0d7c2a26f2f9bb62dcfd9461d682a5d62bd73fe2396dd2dca6d9ff2894c39a28",
-  "evidence_inventory_sha256": "0d7c2a26f2f9bb62dcfd9461d682a5d62bd73fe2396dd2dca6d9ff2894c39a28",
+  "generated_at": "2026-12-22T07:15:41+00:00",
+  "reviewed_at": "2026-12-22T07:15:32+00:00",
+  "inventory_sha256": "a7f8ab9d712dfb2520163b97e530b18f71b66f2a642c186591e453b1aa2c65a6",
+  "evidence_inventory_sha256": "a7f8ab9d712dfb2520163b97e530b18f71b66f2a642c186591e453b1aa2c65a6",
   "inventory_summary_changed": false,
-  "state": "Analyzer rebased locally on c6a64b6da. All 101 active fixes retained across 83 branches. Build 229 predates the refresh.",
+  "state": "Analyzer fork synchronized. UP-175 follow-up in EmmyLua2 build 237.",
   "date_policy": "Original implementation date/precision from canonical inventory. Proposal/merge/closed timestamps only actual cached GitHub fields. User correction 2026-10-26: a merged fix retires at the same verified merge event; retirement_date is the Pacific calendar date of cached mergedAt, with no invented time. Unknown mergedAt leaves retirement unknown. Local omission/archive dates are separate evidence. Other dispositions retain explicitly documented retirement dates; closure alone does not retire an unmerged fix. No filemtime or inferred timestamp.",
   "pr_verified_at": [
     "2026-12-14T23:20:12.353717+00:00",
@@ -20,7 +20,15 @@
     "2026-12-14T23:20:17.444140+00:00",
     "2026-12-20T23:14:33Z",
     "2026-12-20T23:22:58Z",
-    "2026-12-21T00:46:28.781426+00:00"
+    "2026-12-21T01:46:21Z",
+    "2026-12-21T06:42:31Z",
+    "2026-12-21T21:04:28Z",
+    "2026-12-21T21:10:00Z",
+    "2026-12-22T00:34:56+00:00",
+    "2026-12-22T00:58:13Z",
+    "2026-12-22T02:24:46+00:00",
+    "2026-12-22T06:38:30+00:00",
+    "2026-12-22T07:15:32+00:00"
   ],
   "statuses": {
     "local_unsubmitted": "No PR",
@@ -1466,7 +1474,7 @@
         "url": "https://github.com/EmmyLuaLs/emmylua-analyzer-rust/pull/1345",
         "state": "OPEN",
         "ready_at": "2026-10-27T05:54:29Z",
-        "verified_at": "2026-12-21T00:46:28.781426+00:00",
+        "verified_at": "2026-12-22T07:15:32+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -2398,7 +2406,7 @@
       "source_prerequisite_count": 0,
       "pr_filter": "none",
       "branch": "fix/consolidated-computed-path-framework",
-      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/consolidated-computed-path-framework",
+      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/computed-index-assignment-flow",
       "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
       "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
       "creation": {
@@ -2471,14 +2479,15 @@
         "all_source_dependents": [
           "UP-071",
           "UP-078",
-          "UP-081"
+          "UP-081",
+          "UP-175"
         ],
         "build_dependencies": [],
         "consumer_dependencies": [],
         "accidental_history": [],
         "cleanup_state": "refreshed-on-current-upstream",
         "label": "None recorded",
-        "reviewed_head": "c581f25f92e3c25a0d4e57accbc72a28dbb717a7",
+        "reviewed_head": "c9a69e732a27268583745d8dd06bde4938d98d17",
         "reviewed_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "evidence_links": []
       },
@@ -2495,7 +2504,7 @@
           "UP-081"
         ],
         "maintained_branch": "fix/consolidated-computed-path-framework",
-        "maintained_head": "c581f25f92e3c25a0d4e57accbc72a28dbb717a7",
+        "maintained_head": "c9a69e732a27268583745d8dd06bde4938d98d17",
         "up_scoped_source_cut": "392bc4c7092d82d0bf86825b18a9c572863e6d9c",
         "source_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "own_constituent_commits": [
@@ -2518,8 +2527,8 @@
           {
             "id": "UP-061",
             "base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
-            "cut": "0e2fcb4e35305d2cfbb2538e068780faa4dc8ba6",
-            "previous_cut": "0f0b1981882093d1877bcbceaf8936a64f273727"
+            "cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0",
+            "previous_cut": "a10561551cb1d931323e3664632c420729c82800"
           },
           {
             "id": "UP-148",
@@ -2755,7 +2764,7 @@
       "source_prerequisite_count": 1,
       "pr_filter": "none",
       "branch": "fix/consolidated-computed-path-framework",
-      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/consolidated-computed-path-framework",
+      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/computed-index-guards",
       "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
       "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
       "creation": {
@@ -2834,14 +2843,15 @@
           "UP-071",
           "UP-072",
           "UP-078",
-          "UP-081"
+          "UP-081",
+          "UP-175"
         ],
         "build_dependencies": [],
         "consumer_dependencies": [],
         "accidental_history": [],
         "cleanup_state": "refreshed-on-current-upstream",
         "label": "1 prerequisite",
-        "reviewed_head": "c581f25f92e3c25a0d4e57accbc72a28dbb717a7",
+        "reviewed_head": "c9a69e732a27268583745d8dd06bde4938d98d17",
         "reviewed_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "evidence_links": []
       },
@@ -2858,7 +2868,7 @@
           "UP-081"
         ],
         "maintained_branch": "fix/consolidated-computed-path-framework",
-        "maintained_head": "c581f25f92e3c25a0d4e57accbc72a28dbb717a7",
+        "maintained_head": "c9a69e732a27268583745d8dd06bde4938d98d17",
         "up_scoped_source_cut": "ba78995ca6982555324fd05e5aa5f2c457a311ae",
         "source_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "own_constituent_commits": [
@@ -2881,8 +2891,8 @@
           {
             "id": "UP-061",
             "base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
-            "cut": "0e2fcb4e35305d2cfbb2538e068780faa4dc8ba6",
-            "previous_cut": "0f0b1981882093d1877bcbceaf8936a64f273727"
+            "cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0",
+            "previous_cut": "a10561551cb1d931323e3664632c420729c82800"
           },
           {
             "id": "UP-148",
@@ -4657,7 +4667,8 @@
           "UP-072",
           "UP-078",
           "UP-081",
-          "UP-114"
+          "UP-114",
+          "UP-175"
         ],
         "build_dependencies": [],
         "consumer_dependencies": [],
@@ -4705,7 +4716,7 @@
       "source_prerequisite_count": 2,
       "pr_filter": "none",
       "branch": "fix/consolidated-computed-path-framework",
-      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/consolidated-computed-path-framework",
+      "branch_url": null,
       "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
       "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
       "creation": {
@@ -4776,14 +4787,15 @@
           "UP-071",
           "UP-072",
           "UP-078",
-          "UP-081"
+          "UP-081",
+          "UP-175"
         ],
         "build_dependencies": [],
         "consumer_dependencies": [],
         "accidental_history": [],
         "cleanup_state": "refreshed-on-current-upstream",
         "label": "2 prerequisites",
-        "reviewed_head": "c581f25f92e3c25a0d4e57accbc72a28dbb717a7",
+        "reviewed_head": "c9a69e732a27268583745d8dd06bde4938d98d17",
         "reviewed_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "evidence_links": []
       },
@@ -4800,7 +4812,7 @@
           "UP-081"
         ],
         "maintained_branch": "fix/consolidated-computed-path-framework",
-        "maintained_head": "c581f25f92e3c25a0d4e57accbc72a28dbb717a7",
+        "maintained_head": "c9a69e732a27268583745d8dd06bde4938d98d17",
         "up_scoped_source_cut": "4dda02cc4540d5e7705f3d71fb990380ab36d977",
         "source_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "own_constituent_commits": [
@@ -4823,8 +4835,8 @@
           {
             "id": "UP-061",
             "base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
-            "cut": "0e2fcb4e35305d2cfbb2538e068780faa4dc8ba6",
-            "previous_cut": "0f0b1981882093d1877bcbceaf8936a64f273727"
+            "cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0",
+            "previous_cut": "a10561551cb1d931323e3664632c420729c82800"
           },
           {
             "id": "UP-148",
@@ -4927,6 +4939,24 @@
           "branch": "review/up-061-counter-updates",
           "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/review/up-061-counter-updates",
           "merged_at": null
+        },
+        {
+          "number": 106,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/106",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "review/up-061-empty-local",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/review/up-061-empty-local",
+          "merged_at": null
+        },
+        {
+          "number": 113,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/113",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "review/up-061-typed-accumulators",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/review/up-061-typed-accumulators",
+          "merged_at": null
         }
       ],
       "dependency": {
@@ -4939,14 +4969,15 @@
         ],
         "all_source_dependents": [
           "UP-078",
-          "UP-081"
+          "UP-081",
+          "UP-175"
         ],
         "build_dependencies": [],
         "consumer_dependencies": [],
         "accidental_history": [],
         "cleanup_state": "refreshed-on-current-upstream",
         "label": "None recorded",
-        "reviewed_head": "0e2fcb4e35305d2cfbb2538e068780faa4dc8ba6",
+        "reviewed_head": "0860fe4a511db9f221942c82821e76d8b5f8bbd0",
         "reviewed_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "evidence_links": []
       },
@@ -4957,17 +4988,17 @@
           "UP-061"
         ],
         "maintained_branch": "fix/loop-carried-literal-types",
-        "maintained_head": "0e2fcb4e35305d2cfbb2538e068780faa4dc8ba6",
-        "up_scoped_source_cut": "0e2fcb4e35305d2cfbb2538e068780faa4dc8ba6",
+        "maintained_head": "0860fe4a511db9f221942c82821e76d8b5f8bbd0",
+        "up_scoped_source_cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0",
         "source_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "own_constituent_commits": [
-          "0e2fcb4e35305d2cfbb2538e068780faa4dc8ba6"
+          "0860fe4a511db9f221942c82821e76d8b5f8bbd0"
         ],
         "original_branch": "fix/loop-carried-literal-types",
         "original_head": "f8f897026bd7ca415036170ec024d44bb3e85b83",
         "archive_ref": "refs/archive/consolidation-20261027/up-061",
         "source_carrier_requirements": [],
-        "validation_mode": "Local rebase verified with focused branch tests and the combined workspace suite. Published fork revisions are recorded separately.",
+        "validation_mode": "Isolated crate checks and combined analysis crate suite with strict-index language server tests",
         "source_prefix_note": "Independent contribution; original source and archive preserved"
       }
     },
@@ -4997,7 +5028,17 @@
       "retirement_date_source": "Maintained inventory",
       "retirement_date_unknown_reason": "No retirement date recorded",
       "evidence_links": [],
-      "internal_reviews": [],
+      "internal_reviews": [
+        {
+          "number": 119,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/119",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "review/optional-enum-identity",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/review/optional-enum-identity",
+          "merged_at": null
+        }
+      ],
       "dependency": {
         "assessment": "reviewed_known_graph",
         "reviewed_source_graph": true,
@@ -5010,7 +5051,7 @@
         "accidental_history": [],
         "cleanup_state": "refreshed-on-current-upstream",
         "label": "None recorded",
-        "reviewed_head": "ff3b00fd98e55e704d6497a32ed7c12d3ac4c85a",
+        "reviewed_head": "41ce43d498b3786fea9f80631961729f014beff6",
         "reviewed_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "evidence_links": []
       },
@@ -5021,20 +5062,17 @@
           "UP-062"
         ],
         "maintained_branch": "fix/enum-literal-compatibility",
-        "maintained_head": "ff3b00fd98e55e704d6497a32ed7c12d3ac4c85a",
-        "up_scoped_source_cut": "ff3b00fd98e55e704d6497a32ed7c12d3ac4c85a",
+        "maintained_head": "41ce43d498b3786fea9f80631961729f014beff6",
+        "up_scoped_source_cut": "41ce43d498b3786fea9f80631961729f014beff6",
         "source_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "own_constituent_commits": [
-          "5bb2f7a92199eaccd32aaaaf5cb10f3585e00e4e",
-          "858f3859d7bfbed96fddcaf6a3824e14193e811d",
-          "62d027b42c59c2c57655660237836eb88b4da614",
-          "ff3b00fd98e55e704d6497a32ed7c12d3ac4c85a"
+          "41ce43d498b3786fea9f80631961729f014beff6"
         ],
         "original_branch": "fix/enum-literal-compatibility",
         "original_head": "b6e4a6853a90aa1ab9e27431bdf9b035d6e133a1",
         "archive_ref": "refs/archive/consolidation-20261027/up-062",
         "source_carrier_requirements": [],
-        "validation_mode": "Local rebase verified with focused branch tests and the combined workspace suite. Published fork revisions are recorded separately.",
+        "validation_mode": "Isolated review and combined tests",
         "source_prefix_note": "Independent contribution; old approved source and archives retained"
       }
     },
@@ -5525,7 +5563,7 @@
       "source_prerequisite_count": 2,
       "pr_filter": "none",
       "branch": "fix/consolidated-computed-path-framework",
-      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/consolidated-computed-path-framework",
+      "branch_url": null,
       "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
       "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
       "creation": {
@@ -5595,14 +5633,15 @@
         ],
         "all_source_dependents": [
           "UP-078",
-          "UP-081"
+          "UP-081",
+          "UP-175"
         ],
         "build_dependencies": [],
         "consumer_dependencies": [],
         "accidental_history": [],
         "cleanup_state": "refreshed-on-current-upstream",
         "label": "2 prerequisites",
-        "reviewed_head": "c581f25f92e3c25a0d4e57accbc72a28dbb717a7",
+        "reviewed_head": "c9a69e732a27268583745d8dd06bde4938d98d17",
         "reviewed_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "evidence_links": []
       },
@@ -5619,7 +5658,7 @@
           "UP-081"
         ],
         "maintained_branch": "fix/consolidated-computed-path-framework",
-        "maintained_head": "c581f25f92e3c25a0d4e57accbc72a28dbb717a7",
+        "maintained_head": "c9a69e732a27268583745d8dd06bde4938d98d17",
         "up_scoped_source_cut": "95ca751f1666bacc72dcc9d2fc3a7ed8eaab311a",
         "source_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "own_constituent_commits": [
@@ -5642,8 +5681,8 @@
           {
             "id": "UP-061",
             "base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
-            "cut": "0e2fcb4e35305d2cfbb2538e068780faa4dc8ba6",
-            "previous_cut": "0f0b1981882093d1877bcbceaf8936a64f273727"
+            "cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0",
+            "previous_cut": "a10561551cb1d931323e3664632c420729c82800"
           },
           {
             "id": "UP-148",
@@ -5670,7 +5709,7 @@
       "source_prerequisite_count": 1,
       "pr_filter": "none",
       "branch": "fix/consolidated-computed-path-framework",
-      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/consolidated-computed-path-framework",
+      "branch_url": null,
       "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
       "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
       "creation": {
@@ -5738,14 +5777,15 @@
         ],
         "all_source_dependents": [
           "UP-078",
-          "UP-081"
+          "UP-081",
+          "UP-175"
         ],
         "build_dependencies": [],
         "consumer_dependencies": [],
         "accidental_history": [],
         "cleanup_state": "refreshed-on-current-upstream",
         "label": "1 prerequisite",
-        "reviewed_head": "c581f25f92e3c25a0d4e57accbc72a28dbb717a7",
+        "reviewed_head": "c9a69e732a27268583745d8dd06bde4938d98d17",
         "reviewed_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "evidence_links": []
       },
@@ -5762,7 +5802,7 @@
           "UP-081"
         ],
         "maintained_branch": "fix/consolidated-computed-path-framework",
-        "maintained_head": "c581f25f92e3c25a0d4e57accbc72a28dbb717a7",
+        "maintained_head": "c9a69e732a27268583745d8dd06bde4938d98d17",
         "up_scoped_source_cut": "53fb74effd65387fe73fea60cc84bf4eb9c184f1",
         "source_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "own_constituent_commits": [
@@ -5785,8 +5825,8 @@
           {
             "id": "UP-061",
             "base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
-            "cut": "0e2fcb4e35305d2cfbb2538e068780faa4dc8ba6",
-            "previous_cut": "0f0b1981882093d1877bcbceaf8936a64f273727"
+            "cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0",
+            "previous_cut": "a10561551cb1d931323e3664632c420729c82800"
           },
           {
             "id": "UP-148",
@@ -6180,7 +6220,7 @@
       "source_prerequisite_count": 3,
       "pr_filter": "none",
       "branch": "fix/consolidated-computed-path-framework",
-      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/consolidated-computed-path-framework",
+      "branch_url": null,
       "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
       "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
       "creation": {
@@ -6271,14 +6311,15 @@
           "UP-081"
         ],
         "all_source_dependents": [
-          "UP-081"
+          "UP-081",
+          "UP-175"
         ],
         "build_dependencies": [],
         "consumer_dependencies": [],
         "accidental_history": [],
         "cleanup_state": "refreshed-on-current-upstream",
         "label": "3 prerequisites",
-        "reviewed_head": "c581f25f92e3c25a0d4e57accbc72a28dbb717a7",
+        "reviewed_head": "c9a69e732a27268583745d8dd06bde4938d98d17",
         "reviewed_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "evidence_links": []
       },
@@ -6295,7 +6336,7 @@
           "UP-081"
         ],
         "maintained_branch": "fix/consolidated-computed-path-framework",
-        "maintained_head": "c581f25f92e3c25a0d4e57accbc72a28dbb717a7",
+        "maintained_head": "c9a69e732a27268583745d8dd06bde4938d98d17",
         "up_scoped_source_cut": "ef855f67c86fcc41ea4ee8986749182e01fb8d25",
         "source_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "own_constituent_commits": [
@@ -6319,8 +6360,8 @@
           {
             "id": "UP-061",
             "base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
-            "cut": "0e2fcb4e35305d2cfbb2538e068780faa4dc8ba6",
-            "previous_cut": "0f0b1981882093d1877bcbceaf8936a64f273727"
+            "cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0",
+            "previous_cut": "a10561551cb1d931323e3664632c420729c82800"
           },
           {
             "id": "UP-148",
@@ -6458,7 +6499,7 @@
       "source_prerequisite_count": 2,
       "pr_filter": "none",
       "branch": "fix/consolidated-computed-path-framework",
-      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/consolidated-computed-path-framework",
+      "branch_url": null,
       "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
       "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
       "creation": {
@@ -6507,6 +6548,15 @@
           "branch": "review/up-029-refresh-20261205",
           "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/review/up-029-refresh-20261205",
           "merged_at": null
+        },
+        {
+          "number": 114,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/114",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "review/up-081-initialized-fields",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/review/up-081-initialized-fields",
+          "merged_at": null
         }
       ],
       "dependency": {
@@ -6528,14 +6578,18 @@
           "UP-124",
           "UP-148"
         ],
-        "source_dependents": [],
-        "all_source_dependents": [],
+        "source_dependents": [
+          "UP-175"
+        ],
+        "all_source_dependents": [
+          "UP-175"
+        ],
         "build_dependencies": [],
         "consumer_dependencies": [],
         "accidental_history": [],
         "cleanup_state": "refreshed-on-current-upstream",
         "label": "2 prerequisites",
-        "reviewed_head": "c581f25f92e3c25a0d4e57accbc72a28dbb717a7",
+        "reviewed_head": "c9a69e732a27268583745d8dd06bde4938d98d17",
         "reviewed_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "evidence_links": []
       },
@@ -6552,11 +6606,12 @@
           "UP-081"
         ],
         "maintained_branch": "fix/consolidated-computed-path-framework",
-        "maintained_head": "c581f25f92e3c25a0d4e57accbc72a28dbb717a7",
-        "up_scoped_source_cut": "f2a44672e7fe0b32e9566df5ff2cff73fa98eb26",
+        "maintained_head": "c9a69e732a27268583745d8dd06bde4938d98d17",
+        "up_scoped_source_cut": "c9a69e732a27268583745d8dd06bde4938d98d17",
         "source_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "own_constituent_commits": [
-          "56c3d7fc02890b99ac0e0aadef2c09e9792b13bb"
+          "56c3d7fc02890b99ac0e0aadef2c09e9792b13bb",
+          "c9a69e732a27268583745d8dd06bde4938d98d17"
         ],
         "original_branch": "fix/iterator-entry-guards",
         "original_head": "f2a44672e7fe0b32e9566df5ff2cff73fa98eb26",
@@ -6575,8 +6630,8 @@
           {
             "id": "UP-061",
             "base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
-            "cut": "0e2fcb4e35305d2cfbb2538e068780faa4dc8ba6",
-            "previous_cut": "0f0b1981882093d1877bcbceaf8936a64f273727"
+            "cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0",
+            "previous_cut": "a10561551cb1d931323e3664632c420729c82800"
           },
           {
             "id": "UP-148",
@@ -6585,7 +6640,7 @@
           }
         ],
         "source_carrier_requirements": [],
-        "validation_mode": "Local rebase verified with focused branch tests and the combined workspace suite. Published fork revisions are recorded separately.",
+        "validation_mode": "Isolated crate checks and combined analysis crate suite with strict-index language server tests",
         "source_prefix_note": "Current approved group range is recorded separately. Preserved independent per-ID cuts retain original source/test provenance and are not claimed to be ancestors of the refreshed group. Group order creates no additional semantic dependency."
       }
     },
@@ -7878,7 +7933,7 @@
         "url": "https://github.com/EmmyLuaLs/emmylua-analyzer-rust/pull/1346",
         "state": "OPEN",
         "ready_at": "2026-10-28T00:43:48Z",
-        "verified_at": "2026-12-21T00:46:28.781426+00:00",
+        "verified_at": "2026-12-22T07:15:32+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -9326,7 +9381,7 @@
         "url": "https://github.com/EmmyLuaLs/emmylua-analyzer-rust/pull/1347",
         "state": "OPEN",
         "ready_at": "2026-10-28T00:44:24Z",
-        "verified_at": "2026-12-21T00:46:28.781426+00:00",
+        "verified_at": "2026-12-22T07:15:32+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -9820,7 +9875,8 @@
           "UP-071",
           "UP-072",
           "UP-078",
-          "UP-081"
+          "UP-081",
+          "UP-175"
         ],
         "build_dependencies": [],
         "consumer_dependencies": [],
@@ -10094,8 +10150,12 @@
         "reviewed_source_graph": true,
         "source_prerequisites": [],
         "all_source_prerequisites": [],
-        "source_dependents": [],
-        "all_source_dependents": [],
+        "source_dependents": [
+          "UP-171"
+        ],
+        "all_source_dependents": [
+          "UP-171"
+        ],
         "build_dependencies": [],
         "consumer_dependencies": [],
         "accidental_history": [],
@@ -10818,6 +10878,15 @@
           "branch": "fix/local-declaration-inference-cycles",
           "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/local-declaration-inference-cycles",
           "merged_at": null
+        },
+        {
+          "number": 121,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/121",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "review/index-initializer-cache",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/review/index-initializer-cache",
+          "merged_at": null
         }
       ],
       "dependency": {
@@ -10836,7 +10905,7 @@
         "accidental_history": [],
         "cleanup_state": "refreshed-on-current-upstream",
         "label": "1 prerequisite",
-        "reviewed_head": "6c4c4233255ac00b69e55f85f4ee5fca1a79b7e5",
+        "reviewed_head": "d1e270f1efe50af5f601e173b2b1dec559702586",
         "reviewed_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "evidence_links": []
       },
@@ -10847,11 +10916,11 @@
           "UP-143"
         ],
         "maintained_branch": "fix/local-declaration-inference-cycles",
-        "maintained_head": "6c4c4233255ac00b69e55f85f4ee5fca1a79b7e5",
-        "up_scoped_source_cut": "6c4c4233255ac00b69e55f85f4ee5fca1a79b7e5",
+        "maintained_head": "d1e270f1efe50af5f601e173b2b1dec559702586",
+        "up_scoped_source_cut": "d1e270f1efe50af5f601e173b2b1dec559702586",
         "source_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "own_constituent_commits": [
-          "6c4c4233255ac00b69e55f85f4ee5fca1a79b7e5"
+          "d1e270f1efe50af5f601e173b2b1dec559702586"
         ],
         "original_branch": "fix/local-declaration-inference-cycles",
         "original_head": "a8957e7ba4e44c3871f5491408a3e84c482b7944",
@@ -10866,7 +10935,7 @@
             "cut_interpretation": "Exact maintained UP134 commit over current upstream; candidate slot1 test fails without it and passes with it."
           }
         ],
-        "validation_mode": "Local rebase verified with focused branch tests and the combined workspace suite. Published fork revisions are recorded separately."
+        "validation_mode": "Isolated review and combined tests"
       }
     },
     {
@@ -11212,7 +11281,8 @@
           "UP-081"
         ],
         "all_source_dependents": [
-          "UP-081"
+          "UP-081",
+          "UP-175"
         ],
         "build_dependencies": [],
         "consumer_dependencies": [],
@@ -12198,20 +12268,1006 @@
         "source_carrier_requirements": [],
         "validation_mode": "Already based on upstream main. Verified with focused tests and the combined workspace suite."
       }
+    },
+    {
+      "id": "UP-166",
+      "repository": "Analyzer",
+      "title": "Warn on the first read of a local variable with an unknown type",
+      "normalized_status": "local_unsubmitted",
+      "status_label": "No PR",
+      "proposal_at": null,
+      "merged_at": null,
+      "pr_closed_at": null,
+      "retirement_date": null,
+      "local_retention_label": null,
+      "source_prerequisite_count": 0,
+      "pr_filter": "none",
+      "branch": "feat/unknown-variable-type",
+      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/feat/unknown-variable-type",
+      "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
+      "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
+      "creation": {
+        "value": "2026-12-20 17:05:02",
+        "timezone": "America/Los_Angeles",
+        "precision": "second",
+        "source": "Original implementation date from the maintained inventory"
+      },
+      "retirement_date_source": "Maintained inventory",
+      "retirement_date_unknown_reason": "No retirement date recorded",
+      "evidence_links": [],
+      "internal_reviews": [
+        {
+          "number": 102,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/102",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "feat/unknown-variable-type",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/feat/unknown-variable-type",
+          "merged_at": null
+        }
+      ],
+      "dependency": {
+        "assessment": "reviewed_known_graph",
+        "reviewed_source_graph": true,
+        "source_prerequisites": [],
+        "all_source_prerequisites": [],
+        "source_dependents": [],
+        "all_source_dependents": [],
+        "build_dependencies": [],
+        "consumer_dependencies": [],
+        "accidental_history": [],
+        "cleanup_state": "independent-source",
+        "label": "None recorded",
+        "reviewed_head": "dbd5249706146406e204e551335ac444e09bf03e",
+        "reviewed_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
+        "evidence_links": []
+      },
+      "maintenance": {
+        "group_id": "I-166",
+        "kind": "singleton",
+        "constituent_ids": [
+          "UP-166"
+        ],
+        "maintained_branch": "feat/unknown-variable-type",
+        "maintained_head": "dbd5249706146406e204e551335ac444e09bf03e",
+        "up_scoped_source_cut": "dbd5249706146406e204e551335ac444e09bf03e",
+        "source_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
+        "own_constituent_commits": [
+          "dbd5249706146406e204e551335ac444e09bf03e"
+        ],
+        "original_branch": "feat/unknown-variable-type",
+        "original_head": "1982a7d1b2dc5ab9614362cc10cad280ce6a543c",
+        "archive_ref": "refs/archive/unknown-variable-20261220/up-166-original",
+        "source_carrier_requirements": [],
+        "validation_mode": "Isolated tests on c6a64b6da, full analyzer suite, six server runtimes and packaged build 230."
+      }
+    },
+    {
+      "id": "UP-167",
+      "repository": "Analyzer",
+      "title": "Preserve call results for compatible concrete arguments",
+      "normalized_status": "local_unsubmitted",
+      "status_label": "No PR",
+      "proposal_at": null,
+      "merged_at": null,
+      "pr_closed_at": null,
+      "retirement_date": null,
+      "local_retention_label": null,
+      "source_prerequisite_count": 0,
+      "pr_filter": "none",
+      "branch": "fix/compatible-call-results",
+      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/compatible-call-results",
+      "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
+      "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
+      "creation": {
+        "value": "2026-12-20 21:14:31",
+        "timezone": "America/Los_Angeles",
+        "precision": "second",
+        "source": "Original implementation date from the maintained inventory"
+      },
+      "retirement_date_source": "Maintained inventory",
+      "retirement_date_unknown_reason": "No retirement date recorded",
+      "evidence_links": [],
+      "internal_reviews": [
+        {
+          "number": 103,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/103",
+          "state": "CLOSED",
+          "draft": true,
+          "branch": "fix/compatible-call-results",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/compatible-call-results",
+          "merged_at": null
+        },
+        {
+          "number": 117,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/117",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "review/enum-call-result",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/review/enum-call-result",
+          "merged_at": null
+        }
+      ],
+      "dependency": {
+        "assessment": "reviewed_known_graph",
+        "reviewed_source_graph": true,
+        "source_prerequisites": [],
+        "all_source_prerequisites": [],
+        "source_dependents": [],
+        "all_source_dependents": [],
+        "build_dependencies": [],
+        "consumer_dependencies": [],
+        "accidental_history": [],
+        "cleanup_state": "independent-source",
+        "label": "None recorded",
+        "reviewed_head": "e23d1c8909ce340dd54369417396bb3d08971826",
+        "reviewed_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
+        "evidence_links": []
+      },
+      "maintenance": {
+        "group_id": "I-167",
+        "kind": "singleton",
+        "constituent_ids": [
+          "UP-167"
+        ],
+        "maintained_branch": "fix/compatible-call-results",
+        "maintained_head": "e23d1c8909ce340dd54369417396bb3d08971826",
+        "up_scoped_source_cut": "e23d1c8909ce340dd54369417396bb3d08971826",
+        "source_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
+        "own_constituent_commits": [
+          "e23d1c8909ce340dd54369417396bb3d08971826"
+        ],
+        "original_branch": "fix/compatible-call-results",
+        "original_head": "b0e2a38fb720a288256815606baff03d7bc5354a",
+        "archive_ref": "refs/archive/ltn-inference-20261220/up-167-original",
+        "source_carrier_requirements": [],
+        "validation_mode": "Isolated review and combined tests"
+      }
+    },
+    {
+      "id": "UP-168",
+      "repository": "Analyzer",
+      "title": "Use the narrowed collection type at pairs loops",
+      "normalized_status": "local_unsubmitted",
+      "status_label": "No PR",
+      "proposal_at": null,
+      "merged_at": null,
+      "pr_closed_at": null,
+      "retirement_date": null,
+      "local_retention_label": null,
+      "source_prerequisite_count": 0,
+      "pr_filter": "none",
+      "branch": "fix/guarded-pairs-slots",
+      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/guarded-pairs-slots",
+      "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
+      "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
+      "creation": {
+        "value": "2026-12-20 21:14:36",
+        "timezone": "America/Los_Angeles",
+        "precision": "second",
+        "source": "Original implementation date from the maintained inventory"
+      },
+      "retirement_date_source": "Maintained inventory",
+      "retirement_date_unknown_reason": "No retirement date recorded",
+      "evidence_links": [],
+      "internal_reviews": [
+        {
+          "number": 104,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/104",
+          "state": "CLOSED",
+          "draft": true,
+          "branch": "fix/guarded-pairs-slots",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/guarded-pairs-slots",
+          "merged_at": null
+        },
+        {
+          "number": 118,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/118",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "review/typed-member-reset",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/review/typed-member-reset",
+          "merged_at": null
+        }
+      ],
+      "dependency": {
+        "assessment": "reviewed_known_graph",
+        "reviewed_source_graph": true,
+        "source_prerequisites": [],
+        "all_source_prerequisites": [],
+        "source_dependents": [],
+        "all_source_dependents": [],
+        "build_dependencies": [],
+        "consumer_dependencies": [],
+        "accidental_history": [],
+        "cleanup_state": "independent-source",
+        "label": "None recorded",
+        "reviewed_head": "84f3ccef54300517a254c0096c39ba6c82a1bf86",
+        "reviewed_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
+        "evidence_links": []
+      },
+      "maintenance": {
+        "group_id": "I-168",
+        "kind": "singleton",
+        "constituent_ids": [
+          "UP-168"
+        ],
+        "maintained_branch": "fix/guarded-pairs-slots",
+        "maintained_head": "84f3ccef54300517a254c0096c39ba6c82a1bf86",
+        "up_scoped_source_cut": "84f3ccef54300517a254c0096c39ba6c82a1bf86",
+        "source_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
+        "own_constituent_commits": [
+          "84f3ccef54300517a254c0096c39ba6c82a1bf86"
+        ],
+        "original_branch": "fix/guarded-pairs-slots",
+        "original_head": "2fed0286d01bf9d69a7e2df0870b7eacb067adb1",
+        "archive_ref": "refs/archive/ltn-inference-20261220/up-168-original",
+        "source_carrier_requirements": [],
+        "validation_mode": "Isolated review and combined tests"
+      }
+    },
+    {
+      "id": "UP-169",
+      "repository": "Analyzer",
+      "title": "Preserve booleans and unreachable paths across flow joins",
+      "normalized_status": "local_unsubmitted",
+      "status_label": "No PR",
+      "proposal_at": null,
+      "merged_at": null,
+      "pr_closed_at": null,
+      "retirement_date": null,
+      "local_retention_label": null,
+      "source_prerequisite_count": 0,
+      "pr_filter": "none",
+      "branch": "fix/flow-local-joins",
+      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/flow-local-joins",
+      "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
+      "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
+      "creation": {
+        "value": "2026-12-20 21:14:38",
+        "timezone": "America/Los_Angeles",
+        "precision": "second",
+        "source": "Original implementation date from the maintained inventory"
+      },
+      "retirement_date_source": "Maintained inventory",
+      "retirement_date_unknown_reason": "No retirement date recorded",
+      "evidence_links": [],
+      "internal_reviews": [
+        {
+          "number": 105,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/105",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "fix/flow-local-joins",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/flow-local-joins",
+          "merged_at": null
+        }
+      ],
+      "dependency": {
+        "assessment": "reviewed_known_graph",
+        "reviewed_source_graph": true,
+        "source_prerequisites": [],
+        "all_source_prerequisites": [],
+        "source_dependents": [],
+        "all_source_dependents": [],
+        "build_dependencies": [],
+        "consumer_dependencies": [],
+        "accidental_history": [],
+        "cleanup_state": "independent-source",
+        "label": "None recorded",
+        "reviewed_head": "b690a70523f884825320a6f4cdca29bc89a8e96f",
+        "reviewed_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
+        "evidence_links": []
+      },
+      "maintenance": {
+        "group_id": "I-169",
+        "kind": "singleton",
+        "constituent_ids": [
+          "UP-169"
+        ],
+        "maintained_branch": "fix/flow-local-joins",
+        "maintained_head": "b690a70523f884825320a6f4cdca29bc89a8e96f",
+        "up_scoped_source_cut": "b690a70523f884825320a6f4cdca29bc89a8e96f",
+        "source_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
+        "own_constituent_commits": [
+          "b690a70523f884825320a6f4cdca29bc89a8e96f"
+        ],
+        "original_branch": "fix/flow-local-joins",
+        "original_head": "3be71660e7452a37cbdc3bd097d7490f0153a187",
+        "archive_ref": "refs/archive/ltn-inference-20261220/up-169-original",
+        "source_carrier_requirements": [],
+        "validation_mode": "Isolated tests, combined workspace suite and six server targets."
+      }
+    },
+    {
+      "id": "UP-170",
+      "repository": "Analyzer",
+      "title": "Skip assignment type mismatches for unused local underscore placeholders",
+      "normalized_status": "local_unsubmitted",
+      "status_label": "No PR",
+      "proposal_at": null,
+      "merged_at": null,
+      "pr_closed_at": null,
+      "retirement_date": null,
+      "local_retention_label": null,
+      "source_prerequisite_count": 0,
+      "pr_filter": "none",
+      "branch": "fix/ignore-unused-discard-assignments",
+      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/ignore-unused-discard-assignments",
+      "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
+      "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
+      "creation": {
+        "value": "2026-12-21 12:15:35",
+        "timezone": "America/Los_Angeles",
+        "precision": "second",
+        "source": "Original implementation date from the maintained inventory"
+      },
+      "retirement_date_source": "Maintained inventory",
+      "retirement_date_unknown_reason": "No retirement date recorded",
+      "evidence_links": [],
+      "internal_reviews": [
+        {
+          "number": 109,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/109",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "fix/ignore-unused-discard-assignments",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/ignore-unused-discard-assignments",
+          "merged_at": null
+        }
+      ],
+      "dependency": {
+        "assessment": "reviewed_known_graph",
+        "reviewed_source_graph": true,
+        "source_prerequisites": [],
+        "all_source_prerequisites": [],
+        "source_dependents": [],
+        "all_source_dependents": [],
+        "build_dependencies": [],
+        "consumer_dependencies": [],
+        "accidental_history": [],
+        "cleanup_state": "independent-source",
+        "label": "None recorded",
+        "reviewed_head": "874dcc2b51e7d837a6364dfee7ade28b2ec060ac",
+        "reviewed_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
+        "evidence_links": []
+      },
+      "maintenance": {
+        "group_id": "I-170",
+        "kind": "singleton",
+        "constituent_ids": [
+          "UP-170"
+        ],
+        "maintained_branch": "fix/ignore-unused-discard-assignments",
+        "maintained_head": "874dcc2b51e7d837a6364dfee7ade28b2ec060ac",
+        "up_scoped_source_cut": "874dcc2b51e7d837a6364dfee7ade28b2ec060ac",
+        "source_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
+        "own_constituent_commits": [
+          "874dcc2b51e7d837a6364dfee7ade28b2ec060ac"
+        ],
+        "original_branch": "fix/ignore-unused-discard-assignments",
+        "original_head": "3324d3276a9f4ac2769bbc2bcbac5b42045fb033",
+        "archive_ref": "refs/archive/ltn-discard-20261221/up-170-original",
+        "source_carrier_requirements": [],
+        "validation_mode": "Isolated analysis suite, temporary work combination and protocol tests."
+      }
+    },
+    {
+      "id": "UP-171",
+      "repository": "Analyzer",
+      "title": "Preserve signatures when a function is copied between table fields",
+      "normalized_status": "local_unsubmitted",
+      "status_label": "No PR",
+      "proposal_at": null,
+      "merged_at": null,
+      "pr_closed_at": null,
+      "retirement_date": null,
+      "local_retention_label": null,
+      "source_prerequisite_count": 1,
+      "pr_filter": "none",
+      "branch": "fix/member-callable-copy",
+      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/member-callable-copy",
+      "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
+      "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
+      "creation": {
+        "value": "2026-12-21 12:26:16",
+        "timezone": "America/Los_Angeles",
+        "precision": "second",
+        "source": "Original implementation date from the maintained inventory"
+      },
+      "retirement_date_source": "Maintained inventory",
+      "retirement_date_unknown_reason": "No retirement date recorded",
+      "evidence_links": [],
+      "internal_reviews": [
+        {
+          "number": 107,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/107",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "fix/member-callable-copy",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/member-callable-copy",
+          "merged_at": null
+        }
+      ],
+      "dependency": {
+        "assessment": "reviewed_known_graph",
+        "reviewed_source_graph": true,
+        "source_prerequisites": [
+          "UP-128"
+        ],
+        "all_source_prerequisites": [
+          "UP-128"
+        ],
+        "source_dependents": [],
+        "all_source_dependents": [],
+        "build_dependencies": [],
+        "consumer_dependencies": [],
+        "accidental_history": [],
+        "cleanup_state": "dependent-source",
+        "label": "1 prerequisite",
+        "reviewed_head": "b6a3ed06229dd81766bf23c0608891f36a1b4ae5",
+        "reviewed_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
+        "evidence_links": []
+      },
+      "maintenance": {
+        "group_id": "I-171",
+        "kind": "singleton",
+        "constituent_ids": [
+          "UP-171"
+        ],
+        "maintained_branch": "fix/member-callable-copy",
+        "maintained_head": "b6a3ed06229dd81766bf23c0608891f36a1b4ae5",
+        "up_scoped_source_cut": "b6a3ed06229dd81766bf23c0608891f36a1b4ae5",
+        "source_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
+        "own_constituent_commits": [
+          "b6a3ed06229dd81766bf23c0608891f36a1b4ae5"
+        ],
+        "original_branch": "fix/member-callable-copy",
+        "original_head": "6cfb7db6bdf9918047b060b519566caa1b734c91",
+        "archive_ref": "refs/archive/miniloader-guard-20261221/up-171-original",
+        "source_carrier_requirements": [],
+        "validation_mode": "Isolated crate suites, combined workspace suite and optimized language server tests."
+      }
+    },
+    {
+      "id": "UP-172",
+      "repository": "Analyzer",
+      "title": "Ignore later field writes when inferring earlier reads and guards",
+      "normalized_status": "local_unsubmitted",
+      "status_label": "No PR",
+      "proposal_at": null,
+      "merged_at": null,
+      "pr_closed_at": null,
+      "retirement_date": null,
+      "local_retention_label": null,
+      "source_prerequisite_count": 0,
+      "pr_filter": "none",
+      "branch": "fix/member-before-write",
+      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/member-before-write",
+      "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
+      "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
+      "creation": {
+        "value": "2026-12-21 12:26:16",
+        "timezone": "America/Los_Angeles",
+        "precision": "second",
+        "source": "Original implementation date from the maintained inventory"
+      },
+      "retirement_date_source": "Maintained inventory",
+      "retirement_date_unknown_reason": "No retirement date recorded",
+      "evidence_links": [],
+      "internal_reviews": [
+        {
+          "number": 108,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/108",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "fix/member-before-write",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/member-before-write",
+          "merged_at": null
+        },
+        {
+          "number": 112,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/112",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "fix/sibling-branch-field-inference",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/sibling-branch-field-inference",
+          "merged_at": null
+        }
+      ],
+      "dependency": {
+        "assessment": "reviewed_known_graph",
+        "reviewed_source_graph": true,
+        "source_prerequisites": [],
+        "all_source_prerequisites": [],
+        "source_dependents": [],
+        "all_source_dependents": [],
+        "build_dependencies": [],
+        "consumer_dependencies": [],
+        "accidental_history": [],
+        "cleanup_state": "independent-source",
+        "label": "None recorded",
+        "reviewed_head": "72fd571d31df2074d28109541e995d7fcf599299",
+        "reviewed_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
+        "evidence_links": []
+      },
+      "maintenance": {
+        "group_id": "I-172",
+        "kind": "singleton",
+        "constituent_ids": [
+          "UP-172"
+        ],
+        "maintained_branch": "fix/member-before-write",
+        "maintained_head": "72fd571d31df2074d28109541e995d7fcf599299",
+        "up_scoped_source_cut": "72fd571d31df2074d28109541e995d7fcf599299",
+        "source_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
+        "own_constituent_commits": [
+          "72fd571d31df2074d28109541e995d7fcf599299"
+        ],
+        "original_branch": "fix/member-before-write",
+        "original_head": "1f2e1dc14c2726c4d350270d255e90ad09610041",
+        "archive_ref": "refs/archive/miniloader-guard-20261221/up-172-original",
+        "source_carrier_requirements": [],
+        "validation_mode": "Isolated crate checks and combined analysis crate suite with strict-index language server tests"
+      }
+    },
+    {
+      "id": "UP-173",
+      "repository": "Analyzer",
+      "title": "Resolve operators supplied by intersection components",
+      "normalized_status": "local_unsubmitted",
+      "status_label": "No PR",
+      "proposal_at": null,
+      "merged_at": null,
+      "pr_closed_at": null,
+      "retirement_date": null,
+      "local_retention_label": null,
+      "source_prerequisite_count": 0,
+      "pr_filter": "none",
+      "branch": "fix/intersection-operator-lookup",
+      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/intersection-operator-lookup",
+      "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
+      "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
+      "creation": {
+        "value": "2026-12-21 15:46:07",
+        "timezone": "America/Los_Angeles",
+        "precision": "second",
+        "source": "Original implementation date from the maintained inventory"
+      },
+      "retirement_date_source": "Maintained inventory",
+      "retirement_date_unknown_reason": "No retirement date recorded",
+      "evidence_links": [],
+      "internal_reviews": [
+        {
+          "number": 110,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/110",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "fix/intersection-operator-lookup",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/intersection-operator-lookup",
+          "merged_at": null
+        }
+      ],
+      "dependency": {
+        "assessment": "reviewed_known_graph",
+        "reviewed_source_graph": true,
+        "source_prerequisites": [],
+        "all_source_prerequisites": [],
+        "source_dependents": [],
+        "all_source_dependents": [],
+        "build_dependencies": [],
+        "consumer_dependencies": [],
+        "accidental_history": [],
+        "cleanup_state": "independent-source",
+        "label": "None recorded",
+        "reviewed_head": "705d7fd6dd1a018b55a7fe2a0284802810e9a47a",
+        "reviewed_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
+        "evidence_links": []
+      },
+      "maintenance": {
+        "group_id": "I-173",
+        "kind": "singleton",
+        "constituent_ids": [
+          "UP-173"
+        ],
+        "maintained_branch": "fix/intersection-operator-lookup",
+        "maintained_head": "705d7fd6dd1a018b55a7fe2a0284802810e9a47a",
+        "up_scoped_source_cut": "705d7fd6dd1a018b55a7fe2a0284802810e9a47a",
+        "source_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
+        "own_constituent_commits": [
+          "705d7fd6dd1a018b55a7fe2a0284802810e9a47a"
+        ],
+        "original_branch": "fix/intersection-operator-lookup",
+        "original_head": "9767f564543f46e3247f318d68a84f8ff4e572fa",
+        "archive_ref": "refs/archive/mini233/op-initial",
+        "source_carrier_requirements": [],
+        "validation_mode": "Isolated crate checks and combined analysis crate suite with strict-index language server tests"
+      }
+    },
+    {
+      "id": "UP-174",
+      "repository": "Analyzer",
+      "title": "Limit numeric and generic for variables to the loop body",
+      "normalized_status": "local_unsubmitted",
+      "status_label": "No PR",
+      "proposal_at": null,
+      "merged_at": null,
+      "pr_closed_at": null,
+      "retirement_date": null,
+      "local_retention_label": null,
+      "source_prerequisite_count": 0,
+      "pr_filter": "none",
+      "branch": "fix/loop-variable-lexical-scope",
+      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/loop-variable-lexical-scope",
+      "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
+      "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
+      "creation": {
+        "value": "2026-12-21 15:46:27",
+        "timezone": "America/Los_Angeles",
+        "precision": "second",
+        "source": "Original implementation date from the maintained inventory"
+      },
+      "retirement_date_source": "Maintained inventory",
+      "retirement_date_unknown_reason": "No retirement date recorded",
+      "evidence_links": [],
+      "internal_reviews": [
+        {
+          "number": 111,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/111",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "fix/loop-variable-lexical-scope",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/loop-variable-lexical-scope",
+          "merged_at": null
+        }
+      ],
+      "dependency": {
+        "assessment": "reviewed_known_graph",
+        "reviewed_source_graph": true,
+        "source_prerequisites": [],
+        "all_source_prerequisites": [],
+        "source_dependents": [],
+        "all_source_dependents": [],
+        "build_dependencies": [],
+        "consumer_dependencies": [],
+        "accidental_history": [],
+        "cleanup_state": "independent-source",
+        "label": "None recorded",
+        "reviewed_head": "8a56138fb0ac935d0efeb43630a662d6453c6a4d",
+        "reviewed_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
+        "evidence_links": []
+      },
+      "maintenance": {
+        "group_id": "I-174",
+        "kind": "singleton",
+        "constituent_ids": [
+          "UP-174"
+        ],
+        "maintained_branch": "fix/loop-variable-lexical-scope",
+        "maintained_head": "8a56138fb0ac935d0efeb43630a662d6453c6a4d",
+        "up_scoped_source_cut": "8a56138fb0ac935d0efeb43630a662d6453c6a4d",
+        "source_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
+        "own_constituent_commits": [
+          "8a56138fb0ac935d0efeb43630a662d6453c6a4d"
+        ],
+        "original_branch": "fix/loop-variable-lexical-scope",
+        "original_head": "6f84d34a9dc4e872c4ba45c53a45ac70f19867c3",
+        "archive_ref": "refs/archive/mini233/scope-initial",
+        "source_carrier_requirements": [],
+        "validation_mode": "Isolated crate checks and combined analysis crate suite with strict-index language server tests"
+      }
+    },
+    {
+      "id": "UP-175",
+      "repository": "Analyzer",
+      "title": "Recognize stable array field bounds in numeric loops",
+      "normalized_status": "local_unsubmitted",
+      "status_label": "No PR",
+      "proposal_at": null,
+      "merged_at": null,
+      "pr_closed_at": null,
+      "retirement_date": null,
+      "local_retention_label": null,
+      "source_prerequisite_count": 1,
+      "pr_filter": "none",
+      "branch": "fix/numeric-loop-field-bounds",
+      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/numeric-loop-field-bounds",
+      "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
+      "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
+      "creation": {
+        "value": "2026-12-21 16:06:25",
+        "timezone": "America/Los_Angeles",
+        "precision": "second",
+        "source": "Original implementation date from the maintained inventory"
+      },
+      "retirement_date_source": "Maintained inventory",
+      "retirement_date_unknown_reason": "No retirement date recorded",
+      "evidence_links": [],
+      "internal_reviews": [
+        {
+          "number": 115,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/115",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "fix/numeric-loop-field-bounds",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/numeric-loop-field-bounds",
+          "merged_at": null
+        },
+        {
+          "number": 122,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/122",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "review/up-175-typed-destination",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/review/up-175-typed-destination",
+          "merged_at": null
+        }
+      ],
+      "dependency": {
+        "assessment": "reviewed_known_graph",
+        "reviewed_source_graph": true,
+        "source_prerequisites": [
+          "UP-081"
+        ],
+        "all_source_prerequisites": [
+          "UP-029",
+          "UP-033",
+          "UP-059",
+          "UP-060",
+          "UP-061",
+          "UP-071",
+          "UP-072",
+          "UP-078",
+          "UP-081",
+          "UP-124",
+          "UP-148"
+        ],
+        "source_dependents": [],
+        "all_source_dependents": [],
+        "build_dependencies": [],
+        "consumer_dependencies": [],
+        "accidental_history": [],
+        "cleanup_state": "dependent-source",
+        "label": "1 prerequisite",
+        "reviewed_head": "397529cdc5d6d8c212b0e44457bf8ded35685159",
+        "reviewed_base": "c581f25f92e3c25a0d4e57accbc72a28dbb717a7",
+        "evidence_links": []
+      },
+      "maintenance": {
+        "group_id": "I-175",
+        "kind": "singleton",
+        "constituent_ids": [
+          "UP-175"
+        ],
+        "maintained_branch": "fix/numeric-loop-field-bounds",
+        "maintained_head": "397529cdc5d6d8c212b0e44457bf8ded35685159",
+        "up_scoped_source_cut": "397529cdc5d6d8c212b0e44457bf8ded35685159",
+        "source_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
+        "own_constituent_commits": [
+          "397529cdc5d6d8c212b0e44457bf8ded35685159"
+        ],
+        "original_branch": "fix/numeric-loop-field-bounds",
+        "original_head": "b393e17f46a78cfc5f8c9948a28a41807e792505",
+        "archive_ref": "refs/archive/mini233/bounds-initial",
+        "source_carrier_requirements": [],
+        "validation_mode": "Isolated review and combined tests"
+      }
+    },
+    {
+      "id": "UP-176",
+      "repository": "EmmyLua2",
+      "title": "Let host debuggers suppress standalone Lua breakpoint placement for their files",
+      "normalized_status": "local_unsubmitted",
+      "status_label": "No PR",
+      "proposal_at": null,
+      "merged_at": null,
+      "pr_closed_at": null,
+      "retirement_date": null,
+      "local_retention_label": null,
+      "source_prerequisite_count": 0,
+      "pr_filter": "none",
+      "branch": "feat/lua-breakpoint-filter",
+      "branch_url": "https://github.com/hgschmie/Intellij-EmmyLua2/tree/feat/lua-breakpoint-filter",
+      "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
+      "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
+      "creation": {
+        "value": "2026-12-21 16:21:05",
+        "timezone": "America/Los_Angeles",
+        "precision": "second",
+        "source": "Original implementation date from the maintained inventory"
+      },
+      "retirement_date_source": "Maintained inventory",
+      "retirement_date_unknown_reason": "No retirement date recorded",
+      "evidence_links": [
+        "https://github.com/hgschmie/Intellij-EmmyLua2/pull/4#issuecomment-7932213715"
+      ],
+      "internal_reviews": [
+        {
+          "number": 4,
+          "url": "https://github.com/hgschmie/Intellij-EmmyLua2/pull/4",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "review/up-176-lua-breakpoint-filter",
+          "branch_url": "https://github.com/hgschmie/Intellij-EmmyLua2/tree/review/up-176-lua-breakpoint-filter",
+          "merged_at": null
+        }
+      ],
+      "dependency": {
+        "assessment": "reviewed",
+        "reviewed_source_graph": true,
+        "source_prerequisites": [],
+        "all_source_prerequisites": [],
+        "source_dependents": [],
+        "all_source_dependents": [],
+        "build_dependencies": [],
+        "consumer_dependencies": [],
+        "accidental_history": [],
+        "cleanup_state": "cohesive",
+        "label": "None recorded",
+        "reviewed_head": "1e4dc86a34420411b789edbbb2910b31ad14c6d2",
+        "reviewed_base": "6d766fc62c2b7bcb24dc8d162c25007746977816",
+        "evidence_links": []
+      }
+    },
+    {
+      "id": "UP-177",
+      "repository": "Analyzer",
+      "title": "Resolve indexed arguments in nested mapped field types",
+      "normalized_status": "local_unsubmitted",
+      "status_label": "No PR",
+      "proposal_at": null,
+      "merged_at": null,
+      "pr_closed_at": null,
+      "retirement_date": null,
+      "local_retention_label": null,
+      "source_prerequisite_count": 0,
+      "pr_filter": "none",
+      "branch": "fix/nested-mapped-index",
+      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/nested-mapped-index",
+      "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
+      "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
+      "creation": {
+        "value": "2026-12-21 18:01:07",
+        "timezone": "America/Los_Angeles",
+        "precision": "second",
+        "source": "Original implementation date from the maintained inventory"
+      },
+      "retirement_date_source": "Maintained inventory",
+      "retirement_date_unknown_reason": "No retirement date recorded",
+      "evidence_links": [],
+      "internal_reviews": [
+        {
+          "number": 116,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/116",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "review/nested-mapped-index",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/review/nested-mapped-index",
+          "merged_at": null
+        }
+      ],
+      "dependency": {
+        "assessment": "reviewed_known_graph",
+        "reviewed_source_graph": true,
+        "source_prerequisites": [],
+        "all_source_prerequisites": [],
+        "source_dependents": [],
+        "all_source_dependents": [],
+        "build_dependencies": [],
+        "consumer_dependencies": [],
+        "accidental_history": [],
+        "cleanup_state": "independent-source",
+        "label": "None recorded",
+        "reviewed_head": "7f6eef026e418515b88d2c870081ec1b1aaa1ea4",
+        "reviewed_base": "1f9f1718d1f2ddedeaf39edba172ba4a9a8b13e7",
+        "evidence_links": []
+      },
+      "maintenance": {
+        "group_id": "I-177",
+        "kind": "singleton",
+        "constituent_ids": [
+          "UP-177"
+        ],
+        "maintained_branch": "fix/nested-mapped-index",
+        "maintained_head": "7f6eef026e418515b88d2c870081ec1b1aaa1ea4",
+        "up_scoped_source_cut": "7f6eef026e418515b88d2c870081ec1b1aaa1ea4",
+        "source_base": "1f9f1718d1f2ddedeaf39edba172ba4a9a8b13e7",
+        "own_constituent_commits": [
+          "7f6eef026e418515b88d2c870081ec1b1aaa1ea4"
+        ],
+        "original_branch": "fix/nested-mapped-index",
+        "original_head": "3728cd7709ceadcf040e790ba040a956c7f9e624",
+        "archive_ref": "refs/archive/nested235/source-initial",
+        "source_carrier_requirements": [],
+        "validation_mode": "Isolated upstream, review and combined analysis crate checks with six-platform server tests"
+      }
+    },
+    {
+      "id": "UP-178",
+      "repository": "Analyzer",
+      "title": "Resolve numeric class index signatures for computed keys",
+      "normalized_status": "local_unsubmitted",
+      "status_label": "No PR",
+      "proposal_at": null,
+      "merged_at": null,
+      "pr_closed_at": null,
+      "retirement_date": null,
+      "local_retention_label": null,
+      "source_prerequisite_count": 0,
+      "pr_filter": "none",
+      "branch": "fix/numeric-class-index",
+      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/numeric-class-index",
+      "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
+      "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
+      "creation": {
+        "value": "2026-12-21 22:08:48",
+        "timezone": "America/Los_Angeles",
+        "precision": "second",
+        "source": "Original implementation date from the maintained inventory"
+      },
+      "retirement_date_source": "Maintained inventory",
+      "retirement_date_unknown_reason": "No retirement date recorded",
+      "evidence_links": [],
+      "internal_reviews": [
+        {
+          "number": 120,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/120",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "review/numeric-class-index",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/review/numeric-class-index",
+          "merged_at": null
+        }
+      ],
+      "dependency": {
+        "assessment": "reviewed_known_graph",
+        "reviewed_source_graph": true,
+        "source_prerequisites": [],
+        "all_source_prerequisites": [],
+        "source_dependents": [],
+        "all_source_dependents": [],
+        "build_dependencies": [],
+        "consumer_dependencies": [],
+        "accidental_history": [],
+        "cleanup_state": "independent-source",
+        "label": "None recorded",
+        "reviewed_head": "74279bee7b8a8bce506aae519270d344087deedb",
+        "reviewed_base": "1f9f1718d1f2ddedeaf39edba172ba4a9a8b13e7",
+        "evidence_links": []
+      },
+      "maintenance": {
+        "group_id": "I-178",
+        "kind": "singleton",
+        "constituent_ids": [
+          "UP-178"
+        ],
+        "maintained_branch": "fix/numeric-class-index",
+        "maintained_head": "74279bee7b8a8bce506aae519270d344087deedb",
+        "up_scoped_source_cut": "74279bee7b8a8bce506aae519270d344087deedb",
+        "source_base": "1f9f1718d1f2ddedeaf39edba172ba4a9a8b13e7",
+        "own_constituent_commits": [
+          "74279bee7b8a8bce506aae519270d344087deedb"
+        ],
+        "original_branch": "fix/numeric-class-index",
+        "original_head": "b3ee7fa9c48d437b869b91f6b4d0e38aa6347b6b",
+        "archive_ref": "refs/archive/flow236/source-initial",
+        "source_carrier_requirements": [],
+        "validation_mode": "Isolated review and combined tests"
+      }
     }
   ],
   "maintenance_summary": {
-    "active_behavior_count": 101,
-    "maintained_head_count": 83,
-    "singleton_count": 74,
+    "active_behavior_count": 113,
+    "maintained_head_count": 95,
+    "singleton_count": 86,
     "group_count": 9,
     "grouped_behavior_count": 27,
     "retired_behavior_count": 11,
     "legacy_group_source_branches_preserved": 27,
-    "source_edge_count": 25,
-    "workspace_source_edge_count": 31,
+    "source_edge_count": 27,
+    "workspace_source_edge_count": 33,
     "maintained_heads_with_open_PR": 3,
-    "maintained_heads_without_PR": 80
+    "maintained_heads_without_PR": 92
   },
   "dependency_policy": "Only source prerequisites form the graph. Build, consumer and accidental history relationships are separate. Empty unreviewed or historical records do not establish independence."
 }
