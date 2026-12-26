@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-22T07:15:41+00:00",
-  "reviewed_at": "2026-12-22T07:15:32+00:00",
-  "inventory_sha256": "a7f8ab9d712dfb2520163b97e530b18f71b66f2a642c186591e453b1aa2c65a6",
-  "evidence_inventory_sha256": "a7f8ab9d712dfb2520163b97e530b18f71b66f2a642c186591e453b1aa2c65a6",
+  "generated_at": "2026-12-26T05:00:43+00:00",
+  "reviewed_at": "2026-12-26T05:00:43+00:00",
+  "inventory_sha256": "64d6239dcf4dbd16bef68ea2adae0d4cd6f006331c719bd090f9a0b09ffca3c2",
+  "evidence_inventory_sha256": "64d6239dcf4dbd16bef68ea2adae0d4cd6f006331c719bd090f9a0b09ffca3c2",
   "inventory_summary_changed": false,
-  "state": "Analyzer fork synchronized. UP-175 follow-up in EmmyLua2 build 237.",
+  "state": "UP-179 integrated, UP-180 awaiting approval.",
   "date_policy": "Original implementation date/precision from canonical inventory. Proposal/merge/closed timestamps only actual cached GitHub fields. User correction 2026-10-26: a merged fix retires at the same verified merge event; retirement_date is the Pacific calendar date of cached mergedAt, with no invented time. Unknown mergedAt leaves retirement unknown. Local omission/archive dates are separate evidence. Other dispositions retain explicitly documented retirement dates; closure alone does not retire an unmerged fix. No filemtime or inferred timestamp.",
   "pr_verified_at": [
     "2026-12-14T23:20:12.353717+00:00",
@@ -28,7 +28,8 @@
     "2026-12-22T00:58:13Z",
     "2026-12-22T02:24:46+00:00",
     "2026-12-22T06:38:30+00:00",
-    "2026-12-22T07:15:32+00:00"
+    "2026-12-22T07:15:32+00:00",
+    "2026-12-26T05:00:20+00:00"
   ],
   "statuses": {
     "local_unsubmitted": "No PR",
@@ -191,7 +192,7 @@
         "number": 229,
         "url": "https://github.com/justarandomgeek/vscode-factoriomod-debug/pull/229",
         "state": "OPEN",
-        "verified_at": "2026-12-14T23:20:16.924211+00:00",
+        "verified_at": "2026-12-26T05:00:20+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -1474,7 +1475,7 @@
         "url": "https://github.com/EmmyLuaLs/emmylua-analyzer-rust/pull/1345",
         "state": "OPEN",
         "ready_at": "2026-10-27T05:54:29Z",
-        "verified_at": "2026-12-22T07:15:32+00:00",
+        "verified_at": "2026-12-26T05:00:20+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -3833,7 +3834,7 @@
         "url": "https://github.com/EmmyLua/Intellij-EmmyLua2/pull/67",
         "state": "OPEN",
         "ready_at": "2026-12-08T03:58:04Z",
-        "verified_at": "2026-12-14T23:20:16.361275+00:00",
+        "verified_at": "2026-12-26T05:00:20+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -7933,7 +7934,7 @@
         "url": "https://github.com/EmmyLuaLs/emmylua-analyzer-rust/pull/1346",
         "state": "OPEN",
         "ready_at": "2026-10-28T00:43:48Z",
-        "verified_at": "2026-12-22T07:15:32+00:00",
+        "verified_at": "2026-12-26T05:00:20+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -9381,7 +9382,7 @@
         "url": "https://github.com/EmmyLuaLs/emmylua-analyzer-rust/pull/1347",
         "state": "OPEN",
         "ready_at": "2026-10-28T00:44:24Z",
-        "verified_at": "2026-12-22T07:15:32+00:00",
+        "verified_at": "2026-12-26T05:00:20+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -13254,12 +13255,158 @@
         "source_carrier_requirements": [],
         "validation_mode": "Isolated review and combined tests"
       }
+    },
+    {
+      "id": "UP-179",
+      "repository": "Analyzer",
+      "title": "Resolve imported table iterator keys and values in the defining file",
+      "normalized_status": "local_unsubmitted",
+      "status_label": "No PR",
+      "proposal_at": null,
+      "merged_at": null,
+      "pr_closed_at": null,
+      "retirement_date": null,
+      "local_retention_label": null,
+      "source_prerequisite_count": 0,
+      "pr_filter": "none",
+      "branch": "fix/imported-iterator-fields",
+      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/imported-iterator-fields",
+      "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
+      "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
+      "creation": {
+        "value": "2026-12-25 20:38:53",
+        "timezone": "America/Los_Angeles",
+        "precision": "second",
+        "source": "Original implementation date from the maintained inventory"
+      },
+      "retirement_date_source": "Maintained inventory",
+      "retirement_date_unknown_reason": "No retirement date recorded",
+      "evidence_links": [],
+      "internal_reviews": [
+        {
+          "number": 123,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/123",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "review/up-179-iterator-fields",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/review/up-179-iterator-fields",
+          "merged_at": null
+        }
+      ],
+      "dependency": {
+        "assessment": "reviewed_known_graph",
+        "reviewed_source_graph": true,
+        "source_prerequisites": [],
+        "all_source_prerequisites": [],
+        "source_dependents": [],
+        "all_source_dependents": [],
+        "build_dependencies": [],
+        "consumer_dependencies": [],
+        "accidental_history": [],
+        "cleanup_state": "independent-source",
+        "label": "None recorded",
+        "reviewed_head": "b8736f4d286cd36951d2648c4dd7983403283c8b",
+        "reviewed_base": "9b5f88eb64039eb6056578de435217cfa49d5c0b",
+        "evidence_links": []
+      },
+      "maintenance": {
+        "group_id": "I-179",
+        "kind": "singleton",
+        "constituent_ids": [
+          "UP-179"
+        ],
+        "maintained_branch": "fix/imported-iterator-fields",
+        "maintained_head": "b8736f4d286cd36951d2648c4dd7983403283c8b",
+        "up_scoped_source_cut": "b8736f4d286cd36951d2648c4dd7983403283c8b",
+        "source_base": "9b5f88eb64039eb6056578de435217cfa49d5c0b",
+        "own_constituent_commits": [
+          "b8736f4d286cd36951d2648c4dd7983403283c8b"
+        ],
+        "original_branch": "fix/imported-iterator-fields",
+        "original_head": "6bf79fdaf9f0a1036860e0c11279c2a9d6b00ee4",
+        "archive_ref": "refs/archive/dollies238/pairs-initial",
+        "source_carrier_requirements": [],
+        "validation_mode": "Work-based review, standalone and combined suites"
+      }
+    },
+    {
+      "id": "UP-180",
+      "repository": "Analyzer",
+      "title": "Keep widening casts on declared fields until a matching guard",
+      "normalized_status": "local_unsubmitted",
+      "status_label": "No PR",
+      "proposal_at": null,
+      "merged_at": null,
+      "pr_closed_at": null,
+      "retirement_date": null,
+      "local_retention_label": null,
+      "source_prerequisite_count": 0,
+      "pr_filter": "none",
+      "branch": "fix/preserve-member-cast-widening",
+      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/preserve-member-cast-widening",
+      "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
+      "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
+      "creation": {
+        "value": "2026-12-25 20:41:35",
+        "timezone": "America/Los_Angeles",
+        "precision": "second",
+        "source": "Original implementation date from the maintained inventory"
+      },
+      "retirement_date_source": "Maintained inventory",
+      "retirement_date_unknown_reason": "No retirement date recorded",
+      "evidence_links": [],
+      "internal_reviews": [
+        {
+          "number": 124,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/124",
+          "state": "OPEN",
+          "draft": false,
+          "branch": "review/up-180-member-cast",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/review/up-180-member-cast",
+          "merged_at": null
+        }
+      ],
+      "dependency": {
+        "assessment": "reviewed_known_graph",
+        "reviewed_source_graph": true,
+        "source_prerequisites": [],
+        "all_source_prerequisites": [],
+        "source_dependents": [],
+        "all_source_dependents": [],
+        "build_dependencies": [],
+        "consumer_dependencies": [],
+        "accidental_history": [],
+        "cleanup_state": "independent-source",
+        "label": "None recorded",
+        "reviewed_head": "e4bd9e29b86364415a8eea706684d474f9ff3465",
+        "reviewed_base": "9b5f88eb64039eb6056578de435217cfa49d5c0b",
+        "evidence_links": []
+      },
+      "maintenance": {
+        "group_id": "I-180",
+        "kind": "singleton",
+        "constituent_ids": [
+          "UP-180"
+        ],
+        "maintained_branch": "fix/preserve-member-cast-widening",
+        "maintained_head": "e4bd9e29b86364415a8eea706684d474f9ff3465",
+        "up_scoped_source_cut": "e4bd9e29b86364415a8eea706684d474f9ff3465",
+        "source_base": "9b5f88eb64039eb6056578de435217cfa49d5c0b",
+        "own_constituent_commits": [
+          "e4bd9e29b86364415a8eea706684d474f9ff3465"
+        ],
+        "original_branch": "fix/preserve-member-cast-widening",
+        "original_head": "e4bd9e29b86364415a8eea706684d474f9ff3465",
+        "archive_ref": "refs/archive/dollies238/cast-initial",
+        "source_carrier_requirements": [],
+        "validation_mode": "Isolated checks"
+      }
     }
   ],
   "maintenance_summary": {
-    "active_behavior_count": 113,
-    "maintained_head_count": 95,
-    "singleton_count": 86,
+    "active_behavior_count": 115,
+    "maintained_head_count": 97,
+    "singleton_count": 88,
     "group_count": 9,
     "grouped_behavior_count": 27,
     "retired_behavior_count": 11,
@@ -13267,7 +13414,7 @@
     "source_edge_count": 27,
     "workspace_source_edge_count": 33,
     "maintained_heads_with_open_PR": 3,
-    "maintained_heads_without_PR": 92
+    "maintained_heads_without_PR": 94
   },
   "dependency_policy": "Only source prerequisites form the graph. Build, consumer and accidental history relationships are separate. Empty unreviewed or historical records do not establish independence."
 }
