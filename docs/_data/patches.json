@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-26T05:00:43+00:00",
-  "reviewed_at": "2026-12-26T05:00:43+00:00",
-  "inventory_sha256": "64d6239dcf4dbd16bef68ea2adae0d4cd6f006331c719bd090f9a0b09ffca3c2",
-  "evidence_inventory_sha256": "64d6239dcf4dbd16bef68ea2adae0d4cd6f006331c719bd090f9a0b09ffca3c2",
+  "generated_at": "2026-12-26T06:51:21+00:00",
+  "reviewed_at": "2026-12-26T06:51:19+00:00",
+  "inventory_sha256": "55bc08bbedddbda9398c927b20fd8982d35c293c5960401b7535408be2acb2d7",
+  "evidence_inventory_sha256": "55bc08bbedddbda9398c927b20fd8982d35c293c5960401b7535408be2acb2d7",
   "inventory_summary_changed": false,
-  "state": "UP-179 integrated, UP-180 awaiting approval.",
+  "state": "UP-179 and UP-180 in EmmyLua2 build 238.",
   "date_policy": "Original implementation date/precision from canonical inventory. Proposal/merge/closed timestamps only actual cached GitHub fields. User correction 2026-10-26: a merged fix retires at the same verified merge event; retirement_date is the Pacific calendar date of cached mergedAt, with no invented time. Unknown mergedAt leaves retirement unknown. Local omission/archive dates are separate evidence. Other dispositions retain explicitly documented retirement dates; closure alone does not retire an unmerged fix. No filemtime or inferred timestamp.",
   "pr_verified_at": [
     "2026-12-14T23:20:12.353717+00:00",
@@ -29,7 +29,7 @@
     "2026-12-22T02:24:46+00:00",
     "2026-12-22T06:38:30+00:00",
     "2026-12-22T07:15:32+00:00",
-    "2026-12-26T05:00:20+00:00"
+    "2026-12-26T06:51:19+00:00"
   ],
   "statuses": {
     "local_unsubmitted": "No PR",
@@ -192,7 +192,7 @@
         "number": 229,
         "url": "https://github.com/justarandomgeek/vscode-factoriomod-debug/pull/229",
         "state": "OPEN",
-        "verified_at": "2026-12-26T05:00:20+00:00",
+        "verified_at": "2026-12-26T06:51:19+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -1475,7 +1475,7 @@
         "url": "https://github.com/EmmyLuaLs/emmylua-analyzer-rust/pull/1345",
         "state": "OPEN",
         "ready_at": "2026-10-27T05:54:29Z",
-        "verified_at": "2026-12-26T05:00:20+00:00",
+        "verified_at": "2026-12-26T06:51:19+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -3834,7 +3834,7 @@
         "url": "https://github.com/EmmyLua/Intellij-EmmyLua2/pull/67",
         "state": "OPEN",
         "ready_at": "2026-12-08T03:58:04Z",
-        "verified_at": "2026-12-26T05:00:20+00:00",
+        "verified_at": "2026-12-26T06:51:19+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -7934,7 +7934,7 @@
         "url": "https://github.com/EmmyLuaLs/emmylua-analyzer-rust/pull/1346",
         "state": "OPEN",
         "ready_at": "2026-10-28T00:43:48Z",
-        "verified_at": "2026-12-26T05:00:20+00:00",
+        "verified_at": "2026-12-26T06:51:19+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -9382,7 +9382,7 @@
         "url": "https://github.com/EmmyLuaLs/emmylua-analyzer-rust/pull/1347",
         "state": "OPEN",
         "ready_at": "2026-10-28T00:44:24Z",
-        "verified_at": "2026-12-26T05:00:20+00:00",
+        "verified_at": "2026-12-26T06:51:19+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -13359,7 +13359,7 @@
         {
           "number": 124,
           "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/124",
-          "state": "OPEN",
+          "state": "CLOSED",
           "draft": false,
           "branch": "review/up-180-member-cast",
           "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/review/up-180-member-cast",
@@ -13378,7 +13378,7 @@
         "accidental_history": [],
         "cleanup_state": "independent-source",
         "label": "None recorded",
-        "reviewed_head": "e4bd9e29b86364415a8eea706684d474f9ff3465",
+        "reviewed_head": "539bfbda018704d7a877896ad27996800386d779",
         "reviewed_base": "9b5f88eb64039eb6056578de435217cfa49d5c0b",
         "evidence_links": []
       },
@@ -13389,17 +13389,17 @@
           "UP-180"
         ],
         "maintained_branch": "fix/preserve-member-cast-widening",
-        "maintained_head": "e4bd9e29b86364415a8eea706684d474f9ff3465",
-        "up_scoped_source_cut": "e4bd9e29b86364415a8eea706684d474f9ff3465",
+        "maintained_head": "539bfbda018704d7a877896ad27996800386d779",
+        "up_scoped_source_cut": "539bfbda018704d7a877896ad27996800386d779",
         "source_base": "9b5f88eb64039eb6056578de435217cfa49d5c0b",
         "own_constituent_commits": [
-          "e4bd9e29b86364415a8eea706684d474f9ff3465"
+          "539bfbda018704d7a877896ad27996800386d779"
         ],
         "original_branch": "fix/preserve-member-cast-widening",
         "original_head": "e4bd9e29b86364415a8eea706684d474f9ff3465",
         "archive_ref": "refs/archive/dollies238/cast-initial",
         "source_carrier_requirements": [],
-        "validation_mode": "Isolated checks"
+        "validation_mode": "Work-based review, standalone and combined suites"
       }
     }
   ],
