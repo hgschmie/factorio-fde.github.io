@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-26T06:51:21+00:00",
-  "reviewed_at": "2026-12-26T06:51:19+00:00",
-  "inventory_sha256": "55bc08bbedddbda9398c927b20fd8982d35c293c5960401b7535408be2acb2d7",
-  "evidence_inventory_sha256": "55bc08bbedddbda9398c927b20fd8982d35c293c5960401b7535408be2acb2d7",
+  "generated_at": "2026-12-26T07:15:21+00:00",
+  "reviewed_at": "2026-12-26T07:15:16+00:00",
+  "inventory_sha256": "04da11b2a19f3e496485b291c6de12def6989584efef6f2d5d82128a3312c2fb",
+  "evidence_inventory_sha256": "04da11b2a19f3e496485b291c6de12def6989584efef6f2d5d82128a3312c2fb",
   "inventory_summary_changed": false,
-  "state": "UP-179 and UP-180 in EmmyLua2 build 238.",
+  "state": "EmmyLua2 build 238 and FDE verified with LSP4IJ 0.31.1. UP-181 is an upstream draft.",
   "date_policy": "Original implementation date/precision from canonical inventory. Proposal/merge/closed timestamps only actual cached GitHub fields. User correction 2026-10-26: a merged fix retires at the same verified merge event; retirement_date is the Pacific calendar date of cached mergedAt, with no invented time. Unknown mergedAt leaves retirement unknown. Local omission/archive dates are separate evidence. Other dispositions retain explicitly documented retirement dates; closure alone does not retire an unmerged fix. No filemtime or inferred timestamp.",
   "pr_verified_at": [
     "2026-12-14T23:20:12.353717+00:00",
@@ -29,7 +29,8 @@
     "2026-12-22T02:24:46+00:00",
     "2026-12-22T06:38:30+00:00",
     "2026-12-22T07:15:32+00:00",
-    "2026-12-26T06:51:19+00:00"
+    "2026-12-26T06:51:19+00:00",
+    "2026-12-26T07:15:16+00:00"
   ],
   "statuses": {
     "local_unsubmitted": "No PR",
@@ -13400,6 +13401,57 @@
         "archive_ref": "refs/archive/dollies238/cast-initial",
         "source_carrier_requirements": [],
         "validation_mode": "Work-based review, standalone and combined suites"
+      }
+    },
+    {
+      "id": "UP-181",
+      "repository": "LSP4IJ",
+      "title": "Scroll the language server tree in LSP Consoles",
+      "normalized_status": "open_pr",
+      "status_label": "Open PR",
+      "proposal_at": "2026-12-26T07:13:36Z",
+      "merged_at": null,
+      "pr_closed_at": null,
+      "retirement_date": null,
+      "local_retention_label": null,
+      "source_prerequisite_count": 0,
+      "pr_filter": "draft",
+      "branch": "fix/console-server-tree-scroll",
+      "branch_url": "https://github.com/hgschmie/lsp4ij/tree/fix/console-server-tree-scroll",
+      "disposition_reason": "Proposed upstream. See the pull request for its current discussion.",
+      "status_description": "Proposed upstream. See the pull request for its current discussion.",
+      "creation": {
+        "value": "2026-12-25 23:13:13",
+        "timezone": "America/Los_Angeles",
+        "precision": "second",
+        "source": "Original implementation date from the maintained inventory"
+      },
+      "retirement_date_source": "Maintained inventory",
+      "retirement_date_unknown_reason": "No retirement date recorded",
+      "evidence_links": [],
+      "internal_reviews": [],
+      "pr": {
+        "number": 2882,
+        "url": "https://github.com/redhat-developer/lsp4ij/pull/2882",
+        "state": "OPEN",
+        "verified_at": "2026-12-26T07:15:16+00:00",
+        "source": "GitHub"
+      },
+      "dependency": {
+        "assessment": "reviewed",
+        "reviewed_source_graph": true,
+        "source_prerequisites": [],
+        "all_source_prerequisites": [],
+        "source_dependents": [],
+        "all_source_dependents": [],
+        "build_dependencies": [],
+        "consumer_dependencies": [],
+        "accidental_history": [],
+        "cleanup_state": "clean",
+        "label": "None recorded",
+        "reviewed_head": "bcba70f0e914e2a15b0e7d40304c44b531d032af",
+        "reviewed_base": "8402e860cf5608f956bd3648063801277baa1dc9",
+        "evidence_links": []
       }
     }
   ],
