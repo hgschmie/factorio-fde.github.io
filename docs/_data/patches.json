@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-26T07:15:21+00:00",
-  "reviewed_at": "2026-12-26T07:15:16+00:00",
-  "inventory_sha256": "04da11b2a19f3e496485b291c6de12def6989584efef6f2d5d82128a3312c2fb",
-  "evidence_inventory_sha256": "04da11b2a19f3e496485b291c6de12def6989584efef6f2d5d82128a3312c2fb",
+  "generated_at": "2026-12-26T07:38:43+00:00",
+  "reviewed_at": "2026-12-26T07:38:41+00:00",
+  "inventory_sha256": "199def3c08f701b97e0e589c243713929e9c59be28395cc9a176193d71b85835",
+  "evidence_inventory_sha256": "199def3c08f701b97e0e589c243713929e9c59be28395cc9a176193d71b85835",
   "inventory_summary_changed": false,
-  "state": "EmmyLua2 build 238 and FDE verified with LSP4IJ 0.31.1. UP-181 is an upstream draft.",
+  "state": "UP-182 in local EmmyLua2 build 239.",
   "date_policy": "Original implementation date/precision from canonical inventory. Proposal/merge/closed timestamps only actual cached GitHub fields. User correction 2026-10-26: a merged fix retires at the same verified merge event; retirement_date is the Pacific calendar date of cached mergedAt, with no invented time. Unknown mergedAt leaves retirement unknown. Local omission/archive dates are separate evidence. Other dispositions retain explicitly documented retirement dates; closure alone does not retire an unmerged fix. No filemtime or inferred timestamp.",
   "pr_verified_at": [
     "2026-12-14T23:20:12.353717+00:00",
@@ -30,7 +30,7 @@
     "2026-12-22T06:38:30+00:00",
     "2026-12-22T07:15:32+00:00",
     "2026-12-26T06:51:19+00:00",
-    "2026-12-26T07:15:16+00:00"
+    "2026-12-26T07:38:41+00:00"
   ],
   "statuses": {
     "local_unsubmitted": "No PR",
@@ -193,7 +193,7 @@
         "number": 229,
         "url": "https://github.com/justarandomgeek/vscode-factoriomod-debug/pull/229",
         "state": "OPEN",
-        "verified_at": "2026-12-26T06:51:19+00:00",
+        "verified_at": "2026-12-26T07:38:41+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -1476,7 +1476,7 @@
         "url": "https://github.com/EmmyLuaLs/emmylua-analyzer-rust/pull/1345",
         "state": "OPEN",
         "ready_at": "2026-10-27T05:54:29Z",
-        "verified_at": "2026-12-26T06:51:19+00:00",
+        "verified_at": "2026-12-26T07:38:41+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -3835,7 +3835,7 @@
         "url": "https://github.com/EmmyLua/Intellij-EmmyLua2/pull/67",
         "state": "OPEN",
         "ready_at": "2026-12-08T03:58:04Z",
-        "verified_at": "2026-12-26T06:51:19+00:00",
+        "verified_at": "2026-12-26T07:38:41+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -7935,7 +7935,7 @@
         "url": "https://github.com/EmmyLuaLs/emmylua-analyzer-rust/pull/1346",
         "state": "OPEN",
         "ready_at": "2026-10-28T00:43:48Z",
-        "verified_at": "2026-12-26T06:51:19+00:00",
+        "verified_at": "2026-12-26T07:38:41+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -9383,7 +9383,7 @@
         "url": "https://github.com/EmmyLuaLs/emmylua-analyzer-rust/pull/1347",
         "state": "OPEN",
         "ready_at": "2026-10-28T00:44:24Z",
-        "verified_at": "2026-12-26T06:51:19+00:00",
+        "verified_at": "2026-12-26T07:38:41+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -13415,7 +13415,7 @@
       "retirement_date": null,
       "local_retention_label": null,
       "source_prerequisite_count": 0,
-      "pr_filter": "draft",
+      "pr_filter": "open",
       "branch": "fix/console-server-tree-scroll",
       "branch_url": "https://github.com/hgschmie/lsp4ij/tree/fix/console-server-tree-scroll",
       "disposition_reason": "Proposed upstream. See the pull request for its current discussion.",
@@ -13434,7 +13434,8 @@
         "number": 2882,
         "url": "https://github.com/redhat-developer/lsp4ij/pull/2882",
         "state": "OPEN",
-        "verified_at": "2026-12-26T07:15:16+00:00",
+        "ready_at": "2026-12-26T07:16:52Z",
+        "verified_at": "2026-12-26T07:38:41+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -13453,12 +13454,85 @@
         "reviewed_base": "8402e860cf5608f956bd3648063801277baa1dc9",
         "evidence_links": []
       }
+    },
+    {
+      "id": "UP-182",
+      "repository": "Analyzer",
+      "title": "Invalidate local alias suggestions after writes to the receiver",
+      "normalized_status": "local_unsubmitted",
+      "status_label": "No PR",
+      "proposal_at": null,
+      "merged_at": null,
+      "pr_closed_at": null,
+      "retirement_date": null,
+      "local_retention_label": null,
+      "source_prerequisite_count": 0,
+      "pr_filter": "none",
+      "branch": "fix/invalidate-alias-on-receiver-write",
+      "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/fix/invalidate-alias-on-receiver-write",
+      "disposition_reason": "Maintained in the fork. No open upstream proposal is recorded.",
+      "status_description": "Maintained in the fork. No open upstream proposal is recorded.",
+      "creation": {
+        "value": "2026-12-25 23:30:01",
+        "timezone": "America/Los_Angeles",
+        "precision": "second",
+        "source": "Original implementation date from the maintained inventory"
+      },
+      "retirement_date_source": "Maintained inventory",
+      "retirement_date_unknown_reason": "No retirement date recorded",
+      "evidence_links": [],
+      "internal_reviews": [
+        {
+          "number": 125,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/125",
+          "state": "CLOSED",
+          "draft": false,
+          "branch": "review/up-182-receiver-write",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/review/up-182-receiver-write",
+          "merged_at": null
+        }
+      ],
+      "dependency": {
+        "assessment": "reviewed_known_graph",
+        "reviewed_source_graph": true,
+        "source_prerequisites": [],
+        "all_source_prerequisites": [],
+        "source_dependents": [],
+        "all_source_dependents": [],
+        "build_dependencies": [],
+        "consumer_dependencies": [],
+        "accidental_history": [],
+        "cleanup_state": "independent-source",
+        "label": "None recorded",
+        "reviewed_head": "2e1e14a82f1fb7a8dcea935b47b1d96e3f7c5df0",
+        "reviewed_base": "9b5f88eb64039eb6056578de435217cfa49d5c0b",
+        "evidence_links": []
+      },
+      "maintenance": {
+        "group_id": "I-182",
+        "kind": "singleton",
+        "constituent_ids": [
+          "UP-182"
+        ],
+        "maintained_branch": "fix/invalidate-alias-on-receiver-write",
+        "maintained_head": "2e1e14a82f1fb7a8dcea935b47b1d96e3f7c5df0",
+        "up_scoped_source_cut": "2e1e14a82f1fb7a8dcea935b47b1d96e3f7c5df0",
+        "source_base": "9b5f88eb64039eb6056578de435217cfa49d5c0b",
+        "own_constituent_commits": [
+          "2e1e14a82f1fb7a8dcea935b47b1d96e3f7c5df0"
+        ],
+        "original_branch": "fix/invalidate-alias-on-receiver-write",
+        "original_head": "2ad51b2a58a366f0dd3d0ede3ecba3b9f2f2dd0f",
+        "archive_ref": "refs/archive/dollies239/fix-initial",
+        "source_carrier_requirements": [],
+        "validation_mode": "Work-based review, standalone and combined suites"
+      }
     }
   ],
   "maintenance_summary": {
-    "active_behavior_count": 115,
-    "maintained_head_count": 97,
-    "singleton_count": 88,
+    "active_behavior_count": 116,
+    "maintained_head_count": 98,
+    "singleton_count": 89,
     "group_count": 9,
     "grouped_behavior_count": 27,
     "retired_behavior_count": 11,
@@ -13466,7 +13540,7 @@
     "source_edge_count": 27,
     "workspace_source_edge_count": 33,
     "maintained_heads_with_open_PR": 3,
-    "maintained_heads_without_PR": 94
+    "maintained_heads_without_PR": 95
   },
   "dependency_policy": "Only source prerequisites form the graph. Build, consumer and accidental history relationships are separate. Empty unreviewed or historical records do not establish independence."
 }
