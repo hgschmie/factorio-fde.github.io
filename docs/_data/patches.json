@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-26T07:38:43+00:00",
-  "reviewed_at": "2026-12-26T07:38:41+00:00",
-  "inventory_sha256": "199def3c08f701b97e0e589c243713929e9c59be28395cc9a176193d71b85835",
-  "evidence_inventory_sha256": "199def3c08f701b97e0e589c243713929e9c59be28395cc9a176193d71b85835",
+  "generated_at": "2026-12-27T02:34:47+00:00",
+  "reviewed_at": "2026-12-27T02:34:40+00:00",
+  "inventory_sha256": "9bf9df9385f2321946c17cd407e762dcd859816039a7395356f2828ed9227d91",
+  "evidence_inventory_sha256": "9bf9df9385f2321946c17cd407e762dcd859816039a7395356f2828ed9227d91",
   "inventory_summary_changed": false,
-  "state": "UP-182 in local EmmyLua2 build 239.",
+  "state": "UP-061 numeric loop amendment awaiting approval.",
   "date_policy": "Original implementation date/precision from canonical inventory. Proposal/merge/closed timestamps only actual cached GitHub fields. User correction 2026-10-26: a merged fix retires at the same verified merge event; retirement_date is the Pacific calendar date of cached mergedAt, with no invented time. Unknown mergedAt leaves retirement unknown. Local omission/archive dates are separate evidence. Other dispositions retain explicitly documented retirement dates; closure alone does not retire an unmerged fix. No filemtime or inferred timestamp.",
   "pr_verified_at": [
     "2026-12-14T23:20:12.353717+00:00",
@@ -30,7 +30,8 @@
     "2026-12-22T06:38:30+00:00",
     "2026-12-22T07:15:32+00:00",
     "2026-12-26T06:51:19+00:00",
-    "2026-12-26T07:38:41+00:00"
+    "2026-12-26T07:38:41+00:00",
+    "2026-12-27T02:34:40+00:00"
   ],
   "statuses": {
     "local_unsubmitted": "No PR",
@@ -193,7 +194,7 @@
         "number": 229,
         "url": "https://github.com/justarandomgeek/vscode-factoriomod-debug/pull/229",
         "state": "OPEN",
-        "verified_at": "2026-12-26T07:38:41+00:00",
+        "verified_at": "2026-12-27T02:34:40+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -1476,7 +1477,7 @@
         "url": "https://github.com/EmmyLuaLs/emmylua-analyzer-rust/pull/1345",
         "state": "OPEN",
         "ready_at": "2026-10-27T05:54:29Z",
-        "verified_at": "2026-12-26T07:38:41+00:00",
+        "verified_at": "2026-12-27T02:34:40+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -3835,7 +3836,7 @@
         "url": "https://github.com/EmmyLua/Intellij-EmmyLua2/pull/67",
         "state": "OPEN",
         "ready_at": "2026-12-08T03:58:04Z",
-        "verified_at": "2026-12-26T07:38:41+00:00",
+        "verified_at": "2026-12-27T02:34:40+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -4958,6 +4959,15 @@
           "draft": false,
           "branch": "review/up-061-typed-accumulators",
           "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/review/up-061-typed-accumulators",
+          "merged_at": null
+        },
+        {
+          "number": 126,
+          "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/126",
+          "state": "OPEN",
+          "draft": false,
+          "branch": "review/up-061-numeric-loop-call",
+          "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/review/up-061-numeric-loop-call",
           "merged_at": null
         }
       ],
@@ -7935,7 +7945,7 @@
         "url": "https://github.com/EmmyLuaLs/emmylua-analyzer-rust/pull/1346",
         "state": "OPEN",
         "ready_at": "2026-10-28T00:43:48Z",
-        "verified_at": "2026-12-26T07:38:41+00:00",
+        "verified_at": "2026-12-27T02:34:40+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -9383,7 +9393,7 @@
         "url": "https://github.com/EmmyLuaLs/emmylua-analyzer-rust/pull/1347",
         "state": "OPEN",
         "ready_at": "2026-10-28T00:44:24Z",
-        "verified_at": "2026-12-26T07:38:41+00:00",
+        "verified_at": "2026-12-27T02:34:40+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -13407,35 +13417,35 @@
       "id": "UP-181",
       "repository": "LSP4IJ",
       "title": "Scroll the language server tree in LSP Consoles",
-      "normalized_status": "open_pr",
-      "status_label": "Open PR",
+      "normalized_status": "merged",
+      "status_label": "Merged",
       "proposal_at": "2026-12-26T07:13:36Z",
-      "merged_at": null,
-      "pr_closed_at": null,
-      "retirement_date": null,
+      "merged_at": "2026-12-26T10:34:00Z",
+      "pr_closed_at": "2026-12-26T10:34:00Z",
+      "retirement_date": "2026-12-26",
       "local_retention_label": null,
       "source_prerequisite_count": 0,
-      "pr_filter": "open",
+      "pr_filter": "merged",
       "branch": "fix/console-server-tree-scroll",
       "branch_url": "https://github.com/hgschmie/lsp4ij/tree/fix/console-server-tree-scroll",
-      "disposition_reason": "Proposed upstream. See the pull request for its current discussion.",
-      "status_description": "Proposed upstream. See the pull request for its current discussion.",
+      "disposition_reason": "Merged upstream.",
+      "status_description": "Merged upstream.",
       "creation": {
         "value": "2026-12-25 23:13:13",
         "timezone": "America/Los_Angeles",
         "precision": "second",
         "source": "Original implementation date from the maintained inventory"
       },
-      "retirement_date_source": "Maintained inventory",
+      "retirement_date_source": "Verified upstream merge",
       "retirement_date_unknown_reason": "No retirement date recorded",
       "evidence_links": [],
       "internal_reviews": [],
       "pr": {
         "number": 2882,
         "url": "https://github.com/redhat-developer/lsp4ij/pull/2882",
-        "state": "OPEN",
+        "state": "MERGED",
         "ready_at": "2026-12-26T07:16:52Z",
-        "verified_at": "2026-12-26T07:38:41+00:00",
+        "verified_at": "2026-12-27T02:34:40+00:00",
         "source": "GitHub"
       },
       "dependency": {
