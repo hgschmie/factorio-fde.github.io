@@ -25,6 +25,8 @@
       path: /guides/profile.html
     - title: Package a mod
       path: /guides/package.html
+- title: Factorio Development Tips
+  path: /factorio-development-tips.html
 - title: Lua analyzer improvements
   path: /analysis.html
 - title: Changelog
