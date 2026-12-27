@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-27T02:34:47+00:00",
-  "reviewed_at": "2026-12-27T02:34:40+00:00",
-  "inventory_sha256": "9bf9df9385f2321946c17cd407e762dcd859816039a7395356f2828ed9227d91",
-  "evidence_inventory_sha256": "9bf9df9385f2321946c17cd407e762dcd859816039a7395356f2828ed9227d91",
+  "generated_at": "2026-12-27T03:07:19+00:00",
+  "reviewed_at": "2026-12-27T03:07:17+00:00",
+  "inventory_sha256": "920c38a040df2875921ba7c881123f4ab807b9912eba10672be02203d63ec6b9",
+  "evidence_inventory_sha256": "920c38a040df2875921ba7c881123f4ab807b9912eba10672be02203d63ec6b9",
   "inventory_summary_changed": false,
-  "state": "UP-061 numeric loop amendment awaiting approval.",
+  "state": "UP-061 in local EmmyLua2 build 240.",
   "date_policy": "Original implementation date/precision from canonical inventory. Proposal/merge/closed timestamps only actual cached GitHub fields. User correction 2026-10-26: a merged fix retires at the same verified merge event; retirement_date is the Pacific calendar date of cached mergedAt, with no invented time. Unknown mergedAt leaves retirement unknown. Local omission/archive dates are separate evidence. Other dispositions retain explicitly documented retirement dates; closure alone does not retire an unmerged fix. No filemtime or inferred timestamp.",
   "pr_verified_at": [
     "2026-12-14T23:20:12.353717+00:00",
@@ -31,7 +31,8 @@
     "2026-12-22T07:15:32+00:00",
     "2026-12-26T06:51:19+00:00",
     "2026-12-26T07:38:41+00:00",
-    "2026-12-27T02:34:40+00:00"
+    "2026-12-27T02:34:40+00:00",
+    "2026-12-27T03:07:17+00:00"
   ],
   "statuses": {
     "local_unsubmitted": "No PR",
@@ -194,7 +195,7 @@
         "number": 229,
         "url": "https://github.com/justarandomgeek/vscode-factoriomod-debug/pull/229",
         "state": "OPEN",
-        "verified_at": "2026-12-27T02:34:40+00:00",
+        "verified_at": "2026-12-27T03:07:17+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -1477,7 +1478,7 @@
         "url": "https://github.com/EmmyLuaLs/emmylua-analyzer-rust/pull/1345",
         "state": "OPEN",
         "ready_at": "2026-10-27T05:54:29Z",
-        "verified_at": "2026-12-27T02:34:40+00:00",
+        "verified_at": "2026-12-27T03:07:17+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -2530,8 +2531,8 @@
           {
             "id": "UP-061",
             "base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
-            "cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0",
-            "previous_cut": "a10561551cb1d931323e3664632c420729c82800"
+            "cut": "60000c90c0f11776ce50c81545612b36a9ee2359",
+            "previous_cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0"
           },
           {
             "id": "UP-148",
@@ -2894,8 +2895,8 @@
           {
             "id": "UP-061",
             "base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
-            "cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0",
-            "previous_cut": "a10561551cb1d931323e3664632c420729c82800"
+            "cut": "60000c90c0f11776ce50c81545612b36a9ee2359",
+            "previous_cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0"
           },
           {
             "id": "UP-148",
@@ -3836,7 +3837,7 @@
         "url": "https://github.com/EmmyLua/Intellij-EmmyLua2/pull/67",
         "state": "OPEN",
         "ready_at": "2026-12-08T03:58:04Z",
-        "verified_at": "2026-12-27T02:34:40+00:00",
+        "verified_at": "2026-12-27T03:07:17+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -4838,8 +4839,8 @@
           {
             "id": "UP-061",
             "base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
-            "cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0",
-            "previous_cut": "a10561551cb1d931323e3664632c420729c82800"
+            "cut": "60000c90c0f11776ce50c81545612b36a9ee2359",
+            "previous_cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0"
           },
           {
             "id": "UP-148",
@@ -4964,7 +4965,7 @@
         {
           "number": 126,
           "url": "https://github.com/hgschmie/emmylua-analyzer-rust/pull/126",
-          "state": "OPEN",
+          "state": "CLOSED",
           "draft": false,
           "branch": "review/up-061-numeric-loop-call",
           "branch_url": "https://github.com/hgschmie/emmylua-analyzer-rust/tree/review/up-061-numeric-loop-call",
@@ -4989,7 +4990,7 @@
         "accidental_history": [],
         "cleanup_state": "refreshed-on-current-upstream",
         "label": "None recorded",
-        "reviewed_head": "0860fe4a511db9f221942c82821e76d8b5f8bbd0",
+        "reviewed_head": "60000c90c0f11776ce50c81545612b36a9ee2359",
         "reviewed_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "evidence_links": []
       },
@@ -5000,17 +5001,17 @@
           "UP-061"
         ],
         "maintained_branch": "fix/loop-carried-literal-types",
-        "maintained_head": "0860fe4a511db9f221942c82821e76d8b5f8bbd0",
-        "up_scoped_source_cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0",
+        "maintained_head": "60000c90c0f11776ce50c81545612b36a9ee2359",
+        "up_scoped_source_cut": "60000c90c0f11776ce50c81545612b36a9ee2359",
         "source_base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
         "own_constituent_commits": [
-          "0860fe4a511db9f221942c82821e76d8b5f8bbd0"
+          "60000c90c0f11776ce50c81545612b36a9ee2359"
         ],
         "original_branch": "fix/loop-carried-literal-types",
         "original_head": "f8f897026bd7ca415036170ec024d44bb3e85b83",
         "archive_ref": "refs/archive/consolidation-20261027/up-061",
         "source_carrier_requirements": [],
-        "validation_mode": "Isolated crate checks and combined analysis crate suite with strict-index language server tests",
+        "validation_mode": "Amendment on the maintained fix, standalone and combined suites",
         "source_prefix_note": "Independent contribution; original source and archive preserved"
       }
     },
@@ -5693,8 +5694,8 @@
           {
             "id": "UP-061",
             "base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
-            "cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0",
-            "previous_cut": "a10561551cb1d931323e3664632c420729c82800"
+            "cut": "60000c90c0f11776ce50c81545612b36a9ee2359",
+            "previous_cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0"
           },
           {
             "id": "UP-148",
@@ -5837,8 +5838,8 @@
           {
             "id": "UP-061",
             "base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
-            "cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0",
-            "previous_cut": "a10561551cb1d931323e3664632c420729c82800"
+            "cut": "60000c90c0f11776ce50c81545612b36a9ee2359",
+            "previous_cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0"
           },
           {
             "id": "UP-148",
@@ -6372,8 +6373,8 @@
           {
             "id": "UP-061",
             "base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
-            "cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0",
-            "previous_cut": "a10561551cb1d931323e3664632c420729c82800"
+            "cut": "60000c90c0f11776ce50c81545612b36a9ee2359",
+            "previous_cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0"
           },
           {
             "id": "UP-148",
@@ -6642,8 +6643,8 @@
           {
             "id": "UP-061",
             "base": "c6a64b6da8463cae44065fcdd8b74c37c9feb20e",
-            "cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0",
-            "previous_cut": "a10561551cb1d931323e3664632c420729c82800"
+            "cut": "60000c90c0f11776ce50c81545612b36a9ee2359",
+            "previous_cut": "0860fe4a511db9f221942c82821e76d8b5f8bbd0"
           },
           {
             "id": "UP-148",
@@ -7945,7 +7946,7 @@
         "url": "https://github.com/EmmyLuaLs/emmylua-analyzer-rust/pull/1346",
         "state": "OPEN",
         "ready_at": "2026-10-28T00:43:48Z",
-        "verified_at": "2026-12-27T02:34:40+00:00",
+        "verified_at": "2026-12-27T03:07:17+00:00",
         "source": "GitHub"
       },
       "dependency": {
@@ -9393,7 +9394,7 @@
         "url": "https://github.com/EmmyLuaLs/emmylua-analyzer-rust/pull/1347",
         "state": "OPEN",
         "ready_at": "2026-10-28T00:44:24Z",
-        "verified_at": "2026-12-27T02:34:40+00:00",
+        "verified_at": "2026-12-27T03:07:17+00:00",
         "source": "GitHub"
       },
       "dependency": {
