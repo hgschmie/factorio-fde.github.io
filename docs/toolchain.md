@@ -8,6 +8,29 @@ description: Settings, annotations and commands that matter when using FDE’s p
 ## EmmyLua analyzer
 {: #analyzer}
 
+### Warn about unknown local variable types
+{: #unknown-variable-type}
+
+**Unreleased · EmmyLua2 0.30.0-240.** The `unknown-variable-type` warning is off by default. To turn it on for one mod, add the following setting to `.luarc.json` or `.emmyrc.json` next to `info.json`. If you already have a `diagnostics.enables` list, append the name and keep the other entries.
+
+```json
+{
+  "diagnostics": {
+    "enables": ["unknown-variable-type"]
+  }
+}
+```
+
+To try the warning in a single file, put this directive at the top.
+
+```lua
+---@diagnostic enable: unknown-variable-type
+```
+
+The analyzer checks local and loop variables in source order. Each variable gets at most one warning, at the first unsuppressed read where its type is exactly `unknown`. A read with a known type on one branch can still be followed by a warning on another branch. An assignment or a cast can establish a type before the first read.
+
+The check skips function parameters, globals, names starting with `_`, write-only assignments, `any` and unions containing `unknown`. To skip one read, put `---@diagnostic disable-next-line: unknown-variable-type` above it. A later read can still trigger the warning. See [how an untyped loop variable can hide a bad argument](analysis.html#unknown-variables).
+
 ### `strict.tableIndex` - Treat a missing dictionary key as nil
 
 By default, `strict.tableIndex` is **off**. To enable it, set `tableIndex` to `true` in the `strict` section of your mod’s `.luarc.json`, next to `info.json`.
@@ -65,6 +88,8 @@ Code using a `Slot` can assign `slot.item = "coal"`. A later read has type `Item
 
 We tested FDE 1.1.2 with LSP4IJ 0.31.0 and EmmyLua2 0.30.0-228. These are the minimum versions. FDE also checks that EmmyLua2 can route Lua files to the correct mod. If **Tools → Factorio → Check Factorio Toolchain** reports missing routing support, install the [matching companion ZIP](downloads.html#emmylua) and restart IntelliJ.
 
+For FDE 1.2.0 we tested LSP4IJ 0.31.0 with EmmyLua2 0.30.0-240. The optional breakpoint filter requires build 234 or later. The [new analyzer](analysis.html#unknown-variables) is packaged with the companion. Updating FDE alone leaves the installed analyzer unchanged.
+
 **Configure one mod at a time.** Import each mod as a Factorio module. The companion routes the file you open to that mod’s analyzer. Its working directory is the folder containing `info.json`. Saving a mod’s `.luarc.json` restarts that mod’s analyzer, so you can try `strict.tableIndex` in one mod while its siblings keep their own settings.
 
 **Leave game-specific settings with FDE.** FDE supplies Lua 5.2, the game API definitions, module roots and `__mod-name__` imports. To add another mod as a dependency, use **Tools → Factorio → Configure Factorio Project… → Mod Modules → Edit Module Overrides…**. Put diagnostics, completion and hint preferences in the mod’s analyzer configuration.
@@ -74,7 +99,14 @@ For standalone Lua debugging on Linux, the companion includes EmmyLuaDebugger 1.
 ## Factorio Modding Tool Kit (FMTK)
 {: #fmtk}
 
-Run `node "$FDE_PLUGIN/fmtk/fmtk-cli.js" --version` from an extracted FDE installation to print `2.2.0-15`. The `version` subcommand increments a mod’s version.
+Run `node "$FDE_PLUGIN/fmtk/fmtk-cli.js" --version` from an extracted FDE installation to print `2.2.0-15` with FDE 1.1.2. The `version` subcommand increments a mod’s version.
+
+FDE 1.2.0 bundles [FMTK 2.2.0-18](https://github.com/hgschmie/vscode-factoriomod-debug/commit/1d2a0834ea326ea92f6259eeaff07ecc67a09a78). The version check accepts 2.2.0-16 and later, including builds such as `2.2.0-18+local`. Use the bundled CLI for the nested geometry definitions.
+
+### Game output and accepted input in 1.2.0
+{: #game-geometry}
+
+Use `BoundingBox.struct` for a box read from the game. Each corner is a `MapPosition.struct`, so `box.left_top.x` and `box.right_bottom.y` are numbers. `BoundingBox.read` is an alias. Use `BoundingBox.input` for a named table you construct with corners such as `{0, 0}`. Use `BoundingBox` when accepting either a named table or a pair of corners. Assigning a tuple to a local Lua variable does not convert it into a struct. After writing a tuple to a property, read the property again to get the normalized value. The analyzer can miss an invalid field access immediately after a write.
 
 ### Generate definitions for the patched analyzer
 

@@ -30,12 +30,14 @@ Everything is available from the [downloads page](downloads.html).
 
 ### FDE-specific changes in IntelliJ-EmmyLua2
 
+- In FDE 1.2.0, hide the standalone Lua debugger choice when placing breakpoints in Factorio mods.
 - Route each mod's Lua files to the language server responsible for its IntelliJ module.
 - Apply runtime changes to the appropriate server. A Factorio module keeps its game-specific Lua runtime when the default for other Lua projects changes.
 
 ### FDE-specific changes in the EmmyLua analyzer
 
 - Dictionary lookups and nil guards with `strict.tableIndex`
+- An optional [warning for unknown local types](toolchain.html#unknown-variable-type) in the upcoming EmmyLua2 companion build 240
 - Separate read and write types for API properties
 - More accurate function returns and nested calls
 - Better checking of table-shaped API calls
@@ -46,9 +48,11 @@ Everything is available from the [downloads page](downloads.html).
 
 The analyzer has accumulated more than a hundred patches during the development of this project. I keep rebasing onto the project main branch as the upstream stabilizes.
 
-### FDE-specific changes in the FMTK
+### FDE-specific changes in FMTK
 
+- In FDE 1.2.0, keep named coordinates when reading a game-provided bounding box.
 - Generate separate read and write types for Factorio API properties.
+- Link a prototype or type field directly to its documentation section in FDE 1.2.0.
 - Preserve the return values of typed `remote.call` interfaces, including multiple return values.
 - Make numeric enums usable as integers.
 - Describe Factorio-specific types such as `LocalisedString` and the coordinate forms the game accepts.

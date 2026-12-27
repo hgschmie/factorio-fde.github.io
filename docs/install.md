@@ -42,6 +42,8 @@ Starting from the welcome screen? [Create your first Factorio project](guides/fi
 3. Choose a Steam or standalone **Installation**. If yours is missing, click **Detect installations** or use **Add…** to name it and select the game executable. Under **Project Defaults**, leave **Installation** on **Use IDE default**.
 4. Keep **Services** on **Automatic**, apply, then run **Tools → Factorio → Check Factorio Toolchain**. The Factorio tool window shows the results. If necessary, correct the settings, then choose **Regenerate Factorio API Definitions**. This is also necessary after a game update.
 
+**Coming in 1.2.0.** The toolchain report shows a green check mark or red cross for each check, alongside the detected and expected values. Check the [toolchain details](settings.html#toolchain) if a required tool fails. Git, GPG and the Lua breakpoint filter are optional. Leave **FMTK CLI** blank for the pinned 2.2.0-18 build. A custom CLI must report 2.2.0-16 or later. The version check ignores build metadata such as `+local`.
+
 {% include figure.html
    file="toolchain.webp" width="1600" height="609"
    alt="IntelliJ settings with Factorio selected under IDE Toolchain Defaults and Use IDE default selected under Project Defaults"

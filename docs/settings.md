@@ -1,6 +1,6 @@
 ---
 title: Factorio project settings
-description: Choose the game and toolkit, set defaults for your mods, and configure publishing and debugger output.
+description: Choose the game and FMTK, set defaults for your mods, and configure publishing and debugger output.
 ---
 
 Open **Tools → Factorio → Configure Factorio Project…**. You can also open IntelliJ **Settings** (⌘, on macOS) and search for **Factorio Development Environment**. Choose a default game installation for the IDE, then decide which projects and mods should use a different one.
@@ -40,6 +40,12 @@ These settings apply across projects. FDE looks for Steam and standalone copies 
 On Windows, try `C:\FactorioDev` as **Factorio home** and keep each mod in its own folder under `C:\FactorioDev\mods`. Leave **Mod directory** and **Config file** blank to use that folder. A [custom run profile](guides/debug.html#choose-the-mods-folder) can select another one. On macOS and Linux, you can also [link a checkout](guides/import.html#mod-location) from elsewhere.
 
 Choose **Apply**, then **Tools → Factorio → Check Factorio Toolchain** to see which executables FDE found. To rebuild the Lua definitions from the selected API docs, choose **Tools → Factorio → Regenerate Factorio API Definitions**.
+
+**In FDE 1.2.0**, the toolchain report shows the detected and expected values side by side. It checks the LSP4IJ and EmmyLua2 versions, EmmyLua2 mod routing, Node.js 22.7 or newer, FMTK CLI 2.2.0-16 or newer, Factorio 2.1.x and native `--dap` support. Git, GPG and the Lua breakpoint filter are optional. The log includes the executable paths and full command output.
+
+The 1.2.0 build pins FMTK 2.2.0-18. If you select a custom CLI, FDE checks its minimum version. Build metadata such as `+local` does not affect that comparison. A passing version check cannot guarantee that a custom build includes every FDE patch.
+
+When you regenerate definitions, check the reported game version and documentation folder for each set of API files. Cached definitions also appear in this list. If **View Documentation** opens a broken field link, regenerate the definitions after updating FDE.
 
 ### Recover from a setup error
 {: #recover-setup}

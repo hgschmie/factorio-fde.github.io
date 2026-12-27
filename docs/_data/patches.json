@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-27T03:07:19+00:00",
-  "reviewed_at": "2026-12-27T03:07:17+00:00",
-  "inventory_sha256": "920c38a040df2875921ba7c881123f4ab807b9912eba10672be02203d63ec6b9",
-  "evidence_inventory_sha256": "920c38a040df2875921ba7c881123f4ab807b9912eba10672be02203d63ec6b9",
+  "generated_at": "2026-12-27T03:58:08+00:00",
+  "reviewed_at": "2026-12-27T03:58:04+00:00",
+  "inventory_sha256": "81cef0131f73c110fc1424ad3f49f7a70e417a046417c58e07395954c441793e",
+  "evidence_inventory_sha256": "81cef0131f73c110fc1424ad3f49f7a70e417a046417c58e07395954c441793e",
   "inventory_summary_changed": false,
-  "state": "UP-061 in local EmmyLua2 build 240.",
+  "state": "FDE 1.2.0 preparation. Fork work branches verified for EmmyLua2 240, analyzer 662c4ddb7 and FMTK 2.2.0-18.",
   "date_policy": "Original implementation date/precision from canonical inventory. Proposal/merge/closed timestamps only actual cached GitHub fields. User correction 2026-10-26: a merged fix retires at the same verified merge event; retirement_date is the Pacific calendar date of cached mergedAt, with no invented time. Unknown mergedAt leaves retirement unknown. Local omission/archive dates are separate evidence. Other dispositions retain explicitly documented retirement dates; closure alone does not retire an unmerged fix. No filemtime or inferred timestamp.",
   "pr_verified_at": [
     "2026-12-14T23:20:12.353717+00:00",

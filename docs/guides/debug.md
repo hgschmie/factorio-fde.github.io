@@ -35,6 +35,8 @@ To keep test saves separate while using your development mods, set **Config file
 
 ## Inspect the module as it loads
 
+**Coming in 1.2.0.** The companion hides the standalone EmmyLua breakpoint choice in Factorio mod sources. Existing breakpoints still work. Other debug adapters can still offer their own choices. If both Lua choices appear, check the optional **Lua breakpoint filter** row in **Check Factorio Toolchain**.
+
 To pause without typing a command in-game, put a breakpoint on the line beginning `commands.add_command` before starting the debugger. When Factorio loads the save, the `require` on the preceding line has already returned. Expand `counter` under **Threads & Variables → Locals** to see the imported function.
 
 {% include figure.html

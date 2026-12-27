@@ -7,6 +7,81 @@ The changes below apply to the analyzer packaged for macOS, Linux and Windows on
 
 For settings, annotation syntax and examples, see [Using FDE’s patched tools](toolchain.html#analyzer).
 
+## Coming in FDE 1.2.0
+
+EmmyLua2 0.30.0-240 packages [analyzer 662c4ddb7](https://github.com/hgschmie/emmylua-analyzer-rust/commit/662c4ddb76d5efa52ee08fad019b58bbf81dc1e5) on [upstream main `c6a64b6da`](https://github.com/EmmyLuaLs/emmylua-analyzer-rust/commit/c6a64b6da8463cae44065fcdd8b74c37c9feb20e).
+
+### Finding unknown types in local variables
+{: #unknown-variables}
+
+The optional [unknown-variable-type](toolchain.html#unknown-variable-type) warning helps find missing type information that can hide a bad argument. Consider a function that takes a list of names.
+
+```lua
+---@param name string
+local function show_name(name)
+    print(name)
+end
+
+local function show_children(children)
+    for _, child in ipairs(children) do
+        show_name(child)
+    end
+end
+```
+
+Without a type for `children`, the analyzer can accept `child` as a string because its type is `unknown`. With the warning enabled, it flags `child` at the call. If the list contains records, describe the array and pass the string field.
+
+```lua
+---@param children { name: string }[]
+local function show_children(children)
+    for _, child in ipairs(children) do
+        show_name(child.name)
+    end
+end
+```
+
+The annotation alone makes `show_name(child)` report a parameter mismatch. Passing `child.name` fixes that mismatch. [UP-166](patches.html#fix-UP-166).
+
+### Loop counters and tagged tables
+{: #counters-and-tags}
+
+Integer counters updated in a loop keep their type when a callback returns them in an array. When a tag selects a specific table shape, the analyzer highlights the incompatible field. For example, if a checkbox expects a string for its font, `{ type = "checkbox", font = false }` highlights `false`. [UP-061](patches.html#fix-UP-061), [UP-165](patches.html#fix-UP-165).
+
+### Values in loops and copied methods
+
+A loop over `pairs(constants.distances)` can infer numeric distances even when another file defines the table. A guarded iterator, a copied method or a Boolean expression can also retain its result type. Better inference can expose a real argument or return type error that `unknown` used to hide. An unused `_` can discard a result. Loop-local names go out of scope when the loop ends.
+
+With strict indexing, a write to a separate, freshly constructed output table does not invalidate a bounded input read.
+
+```lua
+---@type { by_id: table<integer, boolean> }
+local output = { by_id = {} }
+for i = 1, #items do
+    output.by_id[items[i].unit_number] = true
+end
+```
+
+If `output.by_id` aliases the input, removing an entry can change a later read. The analyzer also checks whether a cleanup write occurs before or after the guarded read. Numeric accumulators keep their type through loop updates and calls such as `math.max`, including when building localized strings.
+
+### API values that can change
+
+```lua
+local before = entity.bounding_box
+entity.direction = direction
+local after = entity.bounding_box
+local shift = after.left_top.x - before.left_top.x
+```
+
+Changing direction can change the box. The analyzer no longer suggests reusing `before` for the second read. FMTK describes a game-returned box as `BoundingBox.struct` with named coordinates. A named input table can use `BoundingBox.input`, while `BoundingBox` also accepts a pair of corners. See [input and output types](toolchain.html#game-geometry).
+
+An explicit cast that makes a field optional now survives a later field access. This matters in migrations where an older save can lack a field required by the current storage type.
+
+### Numeric keys, enums and partial updates
+
+- A class with `---@field [integer] Item` supplies the item type for `items[i]`. Resetting an annotated dictionary with `items = {}` keeps the declared key and value types.
+- A computed integer passed to a numeric enum parameter can still give the call a known return type. An optional field such as `direction? defines.direction` keeps its enum constraint. Invalid literals still produce a diagnostic.
+- When a nested prototype update uses `meld`, the analyzer checks supplied values and lets the original table supply omitted fields. An intersection type can also use the operators declared by its components.
+
 ## What changes while editing a mod?
 
 ### Dictionary lookups and guards
