@@ -13,14 +13,16 @@ next_title: "Create your first Factorio mod"
 
 ## Get the plugins
 
-**Upgrading from 1.1.1 or 1.0.2?** In **Settings → Plugins**, update LSP4IJ to 0.31.0 or later. Keep EmmyLua2 0.30.0-228, install only the FDE 1.1.2 ZIP from disk and restart IntelliJ.
+**Upgrading from 1.1.2 or earlier?** Install both the EmmyLua2 0.30.0-240 and FDE 1.2.0 ZIPs, then restart IntelliJ. The companion includes the new analyzer and breakpoint filter. Keep LSP4IJ 0.31.0 or later.
 {: .note}
 
 | Plugin | Where to get it |
 | --- | --- |
 | LSP4IJ | Install the official Red Hat plugin from [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/23257-lsp4ij). FDE requires 0.31.0 or later. We tested 0.31.0. |
-| EmmyLua2 | [IntelliJ-EmmyLua2-0.30.0-228.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.1.2/IntelliJ-EmmyLua2-0.30.0-228.zip) |
-| Factorio Development Environment | [intellij-factorio-1.1.2.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.1.2/intellij-factorio-1.1.2.zip) |
+| EmmyLua2 | [IntelliJ-EmmyLua2-0.30.0-240.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.2.0/IntelliJ-EmmyLua2-0.30.0-240.zip) |
+| Factorio Development Environment | [intellij-factorio-1.2.0.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.2.0/intellij-factorio-1.2.0.zip) |
+
+[SHA-256 checksums](https://github.com/hgschmie/intellij-factorio/releases/download/v1.2.0/SHA256SUMS) · [Release notes](changelog.html#version-120---december-26th-2026)
 
 ## Install from disk
 
@@ -31,7 +33,7 @@ next_title: "Create your first Factorio mod"
 {% include figure.html
    file="install-menu.webp" width="1780" height="467"
    alt="IntelliJ Plugins settings showing FDE 1.1.1 enabled and Install Plugin from Disk in the gear menu"
-   caption="This example shows FDE 1.1.1 before the upgrade. Choose **Install Plugin from Disk…** for the 1.1.2 ZIP, even if IntelliJ shows **Cannot update plugin**." %}
+   caption="This example shows FDE 1.1.1 before the upgrade. Choose **Install Plugin from Disk…** for each ZIP, even if IntelliJ shows **Cannot update plugin**." %}
 
 ## Connect Factorio and Node
 
@@ -42,7 +44,7 @@ Starting from the welcome screen? [Create your first Factorio project](guides/fi
 3. Choose a Steam or standalone **Installation**. If yours is missing, click **Detect installations** or use **Add…** to name it and select the game executable. Under **Project Defaults**, leave **Installation** on **Use IDE default**.
 4. Keep **Services** on **Automatic**, apply, then run **Tools → Factorio → Check Factorio Toolchain**. The Factorio tool window shows the results. If necessary, correct the settings, then choose **Regenerate Factorio API Definitions**. This is also necessary after a game update.
 
-**Coming in 1.2.0.** The toolchain report shows a green check mark or red cross for each check, alongside the detected and expected values. Check the [toolchain details](settings.html#toolchain) if a required tool fails. Git, GPG and the Lua breakpoint filter are optional. Leave **FMTK CLI** blank for the pinned 2.2.0-18 build. A custom CLI must report 2.2.0-16 or later. The version check ignores build metadata such as `+local`.
+The toolchain report shows a green check mark or red cross for each check, alongside the detected and expected values. Check the [toolchain details](settings.html#toolchain) if a required tool fails. Git, GPG and the Lua breakpoint filter are optional. Leave **FMTK CLI** blank for the pinned 2.2.0-18 build. A custom CLI must report 2.2.0-16 or later. The version check ignores build metadata such as `+local`.
 
 {% include figure.html
    file="toolchain.webp" width="1600" height="609"

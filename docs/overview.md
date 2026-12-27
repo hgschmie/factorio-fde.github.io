@@ -12,7 +12,7 @@ See [the change log](changelog.html) for dependency versions and patch status fo
 
 - **I develop and test FDE on macOS 27 on Apple silicon (arm64)**. There is some limited testing on Windows and the development tests use Linux in docker containers. Test coverage implies that most of the basic functionality works and is reasonable stable. But there are probably sharp corners and platform-specific bugs. If you test it and find problems, please report them; I'm happy to look at reports and fix bugs to support those platforms.
 - **Factorio 2.1** is the only supported game version. I don't plan to support earlier versions. Upgrading Factorio is free. If you want to develop for Factorio 2.0 or earlier, [FMTK](https://github.com/justarandomgeek/vscode-factoriomod-debug) is an option.
-- **FDE 1.1.2 requires LSP4IJ 0.31.0 or later.** The [installation guide](install.html#get-the-plugins) explains how to upgrade.
+- **FDE 1.2.0 requires LSP4IJ 0.31.0 or later.** The [installation guide](install.html#get-the-plugins) explains how to upgrade.
 - **FDE requires the patched EmmyLua2 IntelliJ plugin.** I don't plan to add support for LuaLS.
 
 Everything is available from the [downloads page](downloads.html).
@@ -37,7 +37,7 @@ Everything is available from the [downloads page](downloads.html).
 ### FDE-specific changes in the EmmyLua analyzer
 
 - Dictionary lookups and nil guards with `strict.tableIndex`
-- An optional [warning for unknown local types](toolchain.html#unknown-variable-type) in the upcoming EmmyLua2 companion build 240
+- An optional [warning for unknown local types](toolchain.html#unknown-variable-type) in EmmyLua2 companion build 240
 - Separate read and write types for API properties
 - More accurate function returns and nested calls
 - Better checking of table-shaped API calls

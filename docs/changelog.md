@@ -2,7 +2,7 @@
 title: Changelog
 ---
 
-## Version 1.2.0 - Unreleased
+## Version 1.2.0 - December 26th, 2026
 
 **Upgrading from 1.1.2?** Install FDE 1.2.0 and EmmyLua2 0.30.0-240 from disk and restart IntelliJ. The companion ZIP contains the new analyzer and breakpoint filter. Keep LSP4IJ 0.31.0 or later.
 
@@ -32,9 +32,13 @@ title: Changelog
 
 ### Installation and platform coverage
 
-For a new installation, install [LSP4IJ from JetBrains Marketplace](https://plugins.jetbrains.com/plugin/23257-lsp4ij), then install both ZIPs from disk and restart IntelliJ. See [installation and configuration](install.html).
+For a new installation, install [LSP4IJ from JetBrains Marketplace](https://plugins.jetbrains.com/plugin/23257-lsp4ij), then install both ZIPs from disk and restart IntelliJ. See [installation and configuration](https://github.com/hgschmie/intellij-factorio/blob/v1.2.0/README.md#install-and-configure).
 
 We tested the plugins with LSP4IJ 0.31.0 on IntelliJ IDEA 2026.2 and 2026.3 on Apple silicon. The six analyzer builds passed smoke tests on macOS, Linux and Windows targets for x86_64 and arm64. We used Rosetta for Intel macOS, Docker for Linux and Wine in Docker for Windows. The Linux analyzer requires glibc 2.34 or newer. We also tested debugger shutdown at a breakpoint with headless Factorio 2.1.28 on Linux ARM64.
+
+[IntelliJ-EmmyLua2-0.30.0-240.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.2.0/IntelliJ-EmmyLua2-0.30.0-240.zip) · [intellij-factorio-1.2.0.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.2.0/intellij-factorio-1.2.0.zip) · [SHA256SUMS](https://github.com/hgschmie/intellij-factorio/releases/download/v1.2.0/SHA256SUMS)
+
+[Source code (ZIP)](https://github.com/hgschmie/intellij-factorio/archive/refs/tags/v1.2.0.zip) · [Source code (tar.gz)](https://github.com/hgschmie/intellij-factorio/archive/refs/tags/v1.2.0.tar.gz)
 
 ## Version 1.1.2 - December 17th, 2026
 

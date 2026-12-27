@@ -6,10 +6,10 @@ next_title: "Install the plugins and connect Factorio"
 next_label: "Installation guide"
 ---
 
-**Upgrading from 1.1.1 or 1.0.2?** Update LSP4IJ to 0.31.0 or later, keep EmmyLua2 0.30.0-228 and install the [FDE 1.1.2 ZIP](#fde). Restart IntelliJ.
+**Upgrading from 1.1.2 or earlier?** Install both the EmmyLua2 0.30.0-240 and FDE 1.2.0 ZIPs, then restart IntelliJ. The companion includes the new analyzer and breakpoint filter. Keep LSP4IJ 0.31.0 or later.
 {: .note}
 
-We tested FDE 1.1.2 with IntelliJ IDEA 2026.2 and 2026.3.1 on macOS with Apple silicon. We also tested stopping the debugger at a breakpoint with headless Factorio on Linux ARM64. See the [release test results](changelog.html#version-112---december-17th-2026).
+We tested FDE 1.2.0 with IntelliJ IDEA 2026.2 and 2026.3.2 on macOS with Apple silicon. We also tested stopping the debugger at a breakpoint with headless Factorio on Linux ARM64. See the [release test results](changelog.html#version-120---december-26th-2026).
 
 ## Install the IntelliJ plugins
 
@@ -24,18 +24,18 @@ Open **Settings → Plugins → Marketplace**, search for LSP4IJ by Red Hat and 
 
 This companion ZIP supplies the Lua editor integration and a language server selected for your platform. The customized analyzer ships with binaries for ARM64 and x86_64 on macOS, Windows and Linux.
 
-[IntelliJ-EmmyLua2-0.30.0-228.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.1.2/IntelliJ-EmmyLua2-0.30.0-228.zip)
+[IntelliJ-EmmyLua2-0.30.0-240.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.2.0/IntelliJ-EmmyLua2-0.30.0-240.zip)
 
 ### 3. Factorio Development Environment
 {: #fde}
 
 The FDE ZIP adds mod projects, the Factorio toolchain, debugging, profiling and packaging to IntelliJ IDEA.
 
-[intellij-factorio-1.1.2.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.1.2/intellij-factorio-1.1.2.zip)
+[intellij-factorio-1.2.0.zip](https://github.com/hgschmie/intellij-factorio/releases/download/v1.2.0/intellij-factorio-1.2.0.zip)
 
-[SHA-256 checksums](https://github.com/hgschmie/intellij-factorio/releases/download/v1.1.2/SHA256SUMS) · [Release notes](changelog.html#version-112---december-17th-2026)
+[SHA-256 checksums](https://github.com/hgschmie/intellij-factorio/releases/download/v1.2.0/SHA256SUMS) · [Release notes](changelog.html#version-120---december-26th-2026)
 
-[Source code (ZIP)](https://github.com/hgschmie/intellij-factorio/archive/refs/tags/v1.1.2.zip) · [Source code (tar.gz)](https://github.com/hgschmie/intellij-factorio/archive/refs/tags/v1.1.2.tar.gz)
+[Source code (ZIP)](https://github.com/hgschmie/intellij-factorio/archive/refs/tags/v1.2.0.zip) · [Source code (tar.gz)](https://github.com/hgschmie/intellij-factorio/archive/refs/tags/v1.2.0.tar.gz)
 
 [All releases](https://github.com/hgschmie/intellij-factorio/releases)
 

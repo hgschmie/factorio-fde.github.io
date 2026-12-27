@@ -3,13 +3,11 @@ title: "Lua analyzer improvements"
 description: "How FDE’s companion analyzer handles guards, API properties and Lua return values, with a complete list of the maintained patches."
 ---
 
-The changes below apply to the analyzer packaged for macOS, Linux and Windows on x86_64 and arm64. Its [source revision](https://github.com/hgschmie/emmylua-analyzer-rust/commit/4eed71eb16c88244358dbf2ba83cf70c81bb6821) includes the maintained patches on [upstream main](https://github.com/EmmyLuaLs/emmylua-analyzer-rust/commit/a8bea03d94cc6c0f8cad9105f92aa68e229e6c76).
+FDE 1.2.0 uses the analyzer packaged with EmmyLua2 0.30.0-240 for macOS, Linux and Windows on x86_64 and arm64. The [packaged revision](https://github.com/hgschmie/emmylua-analyzer-rust/commit/662c4ddb76d5efa52ee08fad019b58bbf81dc1e5) includes the maintained patches on [upstream main `c6a64b6da`](https://github.com/EmmyLuaLs/emmylua-analyzer-rust/commit/c6a64b6da8463cae44065fcdd8b74c37c9feb20e).
 
 For settings, annotation syntax and examples, see [Using FDE’s patched tools](toolchain.html#analyzer).
 
-## Coming in FDE 1.2.0
-
-EmmyLua2 0.30.0-240 packages [analyzer 662c4ddb7](https://github.com/hgschmie/emmylua-analyzer-rust/commit/662c4ddb76d5efa52ee08fad019b58bbf81dc1e5) on [upstream main `c6a64b6da`](https://github.com/EmmyLuaLs/emmylua-analyzer-rust/commit/c6a64b6da8463cae44065fcdd8b74c37c9feb20e).
+## New in FDE 1.2.0
 
 ### Finding unknown types in local variables
 {: #unknown-variables}

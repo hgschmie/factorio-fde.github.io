@@ -11,7 +11,7 @@ description: Settings, annotations and commands that matter when using FDE’s p
 ### Warn about unknown local variable types
 {: #unknown-variable-type}
 
-**Unreleased · EmmyLua2 0.30.0-240.** The `unknown-variable-type` warning is off by default. To turn it on for one mod, add the following setting to `.luarc.json` or `.emmyrc.json` next to `info.json`. If you already have a `diagnostics.enables` list, append the name and keep the other entries.
+The `unknown-variable-type` warning is off by default. To turn it on for one mod, add the following setting to `.luarc.json` or `.emmyrc.json` next to `info.json`. If you already have a `diagnostics.enables` list, append the name and keep the other entries.
 
 ```json
 {
@@ -52,7 +52,7 @@ if version then
 end
 ```
 
-This setting applies to `table<K, V>` and anonymous index signatures such as `{[string]: string}`. A declared, required named field keeps its declared type. Iterating using `pairs` yields values from entries that exist. Assigning `nil` removes an entry. Arrays have a separate setting, `strict.arrayIndex`. [Configuration at the packaged revision](https://github.com/hgschmie/emmylua-analyzer-rust/blob/4eed71eb16c88244358dbf2ba83cf70c81bb6821/docs/config/emmyrc_json_EN.md#strict).
+This setting applies to `table<K, V>` and anonymous index signatures such as `{[string]: string}`. A declared, required named field keeps its declared type. Iterating using `pairs` yields values from entries that exist. Assigning `nil` removes an entry. Arrays have a separate setting, `strict.arrayIndex`. [Configuration at the packaged revision](https://github.com/hgschmie/emmylua-analyzer-rust/blob/662c4ddb76d5efa52ee08fad019b58bbf81dc1e5/docs/config/emmyrc_json_EN.md#strict).
 
 ### `diagnostics.disable.unused-self` - Suppress unused implicit self
 
@@ -66,7 +66,7 @@ A colon method such as `function Counter:reset()` has an implicit `self`. To kee
 }
 ```
 
-For one method, put `---@diagnostic disable-next-line: unused-self` immediately above its declaration. An explicit parameter named `self` in `function Counter.reset(self)` still uses the ordinary `unused` diagnostic. Disabling the parent `unused` suppresses both. [Diagnostic reference at the packaged revision](https://github.com/hgschmie/emmylua-analyzer-rust/blob/4eed71eb16c88244358dbf2ba83cf70c81bb6821/docs/emmylua_doc/annotations_EN/diagnostic.md#unused-variables-and-implicit-self).
+For one method, put `---@diagnostic disable-next-line: unused-self` immediately above its declaration. An explicit parameter named `self` in `function Counter.reset(self)` still uses the ordinary `unused` diagnostic. Disabling the parent `unused` suppresses both. [Diagnostic reference at the packaged revision](https://github.com/hgschmie/emmylua-analyzer-rust/blob/662c4ddb76d5efa52ee08fad019b58bbf81dc1e5/docs/emmylua_doc/annotations_EN/diagnostic.md#unused-variables-and-implicit-self).
 
 ### Define properties whose getter and setter accept different types
 
@@ -81,12 +81,12 @@ When writing a library definition, declare a pair of fields with the same name. 
 ---@field (write) item? string|ItemHandle
 ```
 
-Code using a `Slot` can assign `slot.item = "coal"`. A later read has type `ItemHandle?`.  [EmmyLua2 field syntax and examples](https://github.com/hgschmie/emmylua-analyzer-rust/blob/4eed71eb16c88244358dbf2ba83cf70c81bb6821/docs/emmylua_doc/annotations_EN/field.md#different-read-and-write-types).
+Code using a `Slot` can assign `slot.item = "coal"`. A later read has type `ItemHandle?`.  [EmmyLua2 field syntax and examples](https://github.com/hgschmie/emmylua-analyzer-rust/blob/662c4ddb76d5efa52ee08fad019b58bbf81dc1e5/docs/emmylua_doc/annotations_EN/field.md#different-read-and-write-types).
 
 ## EmmyLua2 in IntelliJ IDEA
 {: #emmylua2}
 
-We tested FDE 1.1.2 with LSP4IJ 0.31.0 and EmmyLua2 0.30.0-228. These are the minimum versions. FDE also checks that EmmyLua2 can route Lua files to the correct mod. If **Tools → Factorio → Check Factorio Toolchain** reports missing routing support, install the [matching companion ZIP](downloads.html#emmylua) and restart IntelliJ.
+FDE requires LSP4IJ 0.31.0 or later and EmmyLua2 0.30.0-228 or later. FDE also checks that EmmyLua2 can route Lua files to the correct mod. If **Tools → Factorio → Check Factorio Toolchain** reports missing routing support, install the [matching companion ZIP](downloads.html#emmylua) and restart IntelliJ.
 
 For FDE 1.2.0 we tested LSP4IJ 0.31.0 with EmmyLua2 0.30.0-240. The optional breakpoint filter requires build 234 or later. The [new analyzer](analysis.html#unknown-variables) is packaged with the companion. Updating FDE alone leaves the installed analyzer unchanged.
 
@@ -99,7 +99,7 @@ For standalone Lua debugging on Linux, the companion includes EmmyLuaDebugger 1.
 ## Factorio Modding Tool Kit (FMTK)
 {: #fmtk}
 
-Run `node "$FDE_PLUGIN/fmtk/fmtk-cli.js" --version` from an extracted FDE installation to print `2.2.0-15` with FDE 1.1.2. The `version` subcommand increments a mod’s version.
+Run `node "$FDE_PLUGIN/fmtk/fmtk-cli.js" --version` from an extracted FDE installation to print `2.2.0-18` with FDE 1.2.0. The `version` subcommand increments a mod’s version.
 
 FDE 1.2.0 bundles [FMTK 2.2.0-18](https://github.com/hgschmie/vscode-factoriomod-debug/commit/1d2a0834ea326ea92f6259eeaff07ecc67a09a78). The version check accepts 2.2.0-16 and later, including builds such as `2.2.0-18+local`. Use the bundled CLI for the nested geometry definitions.
 
