@@ -2,12 +2,6 @@
 title: Changelog
 ---
 
-## Version 1.2.1 - Unreleased
-
-### Bug fixes
-
-- When IntelliJ restores **Problems → Factorio** after a restart, **Automatic** mode now starts diagnostics for all configured mods, even with no files open. You no longer need to click **Start services**.
-
 ## Version 1.2.0 - December 26th, 2026
 
 **Upgrading from 1.1.2?** Install FDE 1.2.0 and EmmyLua2 0.30.0-240 from disk and restart IntelliJ. The companion ZIP contains the new analyzer and breakpoint filter. Keep LSP4IJ 0.31.0 or later.
